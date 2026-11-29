@@ -2,6 +2,19 @@
  "month": "2026-11",
  "items": [
   {
+   "title": "\"하이닉스·삼성전자 입주 협약 다음달 초 예상\"",
+   "link": "https://news.ikbc.co.kr/news/article/view/kbc202611290034",
+   "source": "KBC광주방송",
+   "published": "2026-11-29T12:10:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "924056a5ea4a",
+   "summary": "SK하이닉스와 삼성전자의 국가산단 입주 협약식이 다음달 초쯤 열릴 것으로 보입니다.",
+   "brief": "SK하이닉스와 삼성전자의 국가산단 입주 협약식이 다음달 초쯤 열릴 것으로 보입니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자 첫 휴머노이드, CES서 본다",
    "link": "https://www.khan.co.kr/article/202611292025005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
    "source": "경향신문",
@@ -10,7 +23,7 @@
     "삼성전자"
    ],
    "id": "1b7d596ed8cb",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, TV 넘어 스포츠 콘텐츠 사업 강화…英축구스타 채널 확보",
