@@ -2,6 +2,326 @@
  "month": "2026-11",
  "items": [
   {
+   "title": "삼성전자 구미사업장, '스마트 라이브러리' 조성 지원",
+   "link": "https://www.kbsm.net/news/view.php?idx=543750",
+   "source": "경북신문",
+   "published": "2026-11-29T02:39:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "de9f3e41e343",
+   "summaryTries": 1
+  },
+  {
+   "title": "[단독] 삼성전자, 내년 하반기부터 ‘인간형 로봇’ 공장 투입…두뇌는 엔비디아 칩",
+   "link": "https://www.hani.co.kr/arti/economy/marketing/1289561.html",
+   "source": "한겨레",
+   "published": "2026-11-29T02:39:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7c4b646c3e88",
+   "summary": "삼성전자가 내년 1월 미국 시이에스(CES)에서 공개할 휴머노이드(인간형) 로봇을 내년 하반기 자사 전자 제조·물류 현장에 투입한다. 내년 말엔 양산 모델 개발과 함께 시험 생산 라인도 꾸릴 예정이다.",
+   "brief": "삼성전자가 내년 1월 미국 시이에스(CES)에서 공개할 휴머노이드(인간형) 로봇을 내년 하반기 자사 전자 제조·물류 현장에 투입한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 구미사업장, 지역아동센터 2곳에 스마트도서관 조성 지원",
+   "link": "https://www.kbmaeil.com/article/20261129500270",
+   "source": "경북매일",
+   "published": "2026-11-29T02:39:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "510ad187cb7d",
+   "summary": "삼성전자 구미사업장이 지역 아동·청소년의 독서환경 개선을 위해 지역아동센터와 사회복지기관에 스마트도서관 조성을 지원했다. 구미시는 지난 27일 삼성전자 구미사업장, 구미시사회공헌지원센터와 함께 하늘지역아동센터에서 스마트도서관 조성 지원물품 전달식을 개최했다.",
+   "brief": "삼성전자 구미사업장이 지역 아동·청소년의 독서환경 개선을 위해 지역아동센터와 사회복지기관에 스마트도서관 조성을 지원했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 휴머노이드 내년 1월 CES서 첫선…'일하는 손' 앞으로",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=758790",
+   "source": "ER 이코노믹리뷰",
+   "published": "2026-11-29T02:37:06Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4cdba89532e4",
+   "summary": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 자체 개발한 휴머노이드를 처음 공개한다. 올해 7월 출범한 로봇 전담 조직 RX(Robotics eXperience)사업추진실의 첫 결과물이다.",
+   "brief": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 자체 개발한 휴머노이드를 처음 공개한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CES 2027서 자체 개발 휴머노이드 첫 공개",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447080",
+   "source": "연합인포맥스",
+   "published": "2026-11-29T02:28:56Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "dbf49649bcb6",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 휴머노이드 시장 본격 진출… CES 2027서 ‘일하는 로봇’ 승부수",
+   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159570",
+   "source": "Korea IT Times",
+   "published": "2026-11-29T02:22:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "50bc65ca4171",
+   "summary": "삼성전자가 차세대 성장동력으로 낙점한 로봇 사업에 속도를 내고 있다. 스마트폰과 반도체, 디스플레이 사업에서 축적한 하드웨어 기술에 인공지능(AI)과 로봇 제어 기술을 결합해 자체 휴머노이드 개발에 나선 데 이어 글로벌 무대에서 첫 결과물을 공개한다.",
+   "brief": "삼성전자가 차세대 성장동력으로 낙점한 로봇 사업에 속도를 내고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 자체 휴머노이드 'CES 2027'서 첫선..폴더블 정밀기술 적용",
+   "link": "https://kpenews.com/View.aspx?No=4334323",
+   "source": "한국정경신문",
+   "published": "2026-11-29T02:20:26Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ae61635d1224",
+   "summary": "삼성전자가 전사 로봇 역량을 결집해 자체 휴머노이드 사업화에 속도를 낸다. 29일 업계에 따르면 삼성전자가 내년 1월 라스베이거스 'CES 2027'서 자체 개발한 첫 휴머노이드를 내놓는다.",
+   "brief": "삼성전자가 전사 로봇 역량을 결집해 자체 휴머노이드 사업화에 속도를 낸다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 내년 CES서 휴머노이드 첫 공개…제조 현장 투입 추진",
+   "link": "https://www.mt.co.kr/industry/2026/11/29/2026112909581614979",
+   "source": "머니투데이",
+   "published": "2026-11-29T02:20:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "17b4e5665d3e",
+   "summary": "정교한 손 조작 등 제조 현장에서 실제로 일하는 작업 능력에 초점을 맞춰 로봇 사업화에 속도를 낸다는 계획이다. 29일 전자업계에 따르면 삼성전자 RX(Robotics eXperience)사업추진실은 지난 26일 서울 우면동 서울R&D(연구개발)캠퍼스에서 이사회를 대상으로 휴머노이드 시연을 진행해 개발 성과를 점검받았다.",
+   "brief": "정교한 손 조작 등 제조 현장에서 실제로 일하는 작업 능력에 초점을 맞춰 로봇 사업화에 속도를 낸다는 계획이다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 'CES 2027'서 자체 개발 휴머노이드 공개, 제조 현장 투입 추진",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBdGhRVjNyb2pHa3E4NXhQUDQ0WVpsNmoyc3BzQ2RjdkRvUEtYQ1pqbDZCVk9LS3RnOTYyaHJEZExacTljZllldUwyVUJuZlZYR25vWEtEXzlFb01ieTBHM1cwdXE0S1l4RDljMjN1TkctQTA?oc=5",
+   "source": "비즈니스포스트",
+   "published": "2026-11-29T02:17:31Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5329ebf2ddca",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 내년 CES 2027서 자체 개발 휴머노이드 첫 공개",
+   "link": "https://view.asiae.co.kr/article/2026112911075213472",
+   "source": "아시아경제",
+   "published": "2026-11-29T02:07:52Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "cddb8b49b69e",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 반도체 조직 재정비...SK하이닉스도 AI 메모리 경쟁력 강화 주목",
+   "link": "https://www.m-economynews.com/news/article.html?no=73713",
+   "source": "M이코노미뉴스",
+   "published": "2026-11-29T02:07:22Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ca325cc522c4",
+   "summary": "삼성전자가 메모리 개발 지휘체계를 일원화하는 등 반도체 사업 조직을 재정비한 가운데 정기 임원인사와 조직개편을 앞둔 SK하이닉스의 행보에 관심이 쏠리고 있다. 글로벌 반도체 기술 경쟁이 미세공정을 넘어 로직 설계와 첨단 패키징, 고객 맞춤형 제품 개발 등으로 확대되면서 양사의 조직 운영 전략에도 변화가 나타나고 있다.",
+   "brief": "삼성전자가 메모리 개발 지휘체계를 일원화하는 등 반도체 사업 조직을 재정비한 가운데 정기 임원인사와 조직개편을 앞둔 SK하이닉스의 행보에 관심이 쏠리고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CES 2027서 자체 개발 휴머노이드 첫 공개...로봇 사업 본격화",
+   "link": "https://www.m-economynews.com/news/article.html?no=73712",
+   "source": "M이코노미뉴스",
+   "published": "2026-11-29T02:02:01Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d67e28ab6bd4",
+   "summary": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서 자체 개발한 휴머노이드(인간형 로봇)를 처음으로 공개한다. 지난 7월 대표이사 직속 로봇 전담 조직인 RX(Robotics eXperience)사업추진실을 출범시킨 이후 첫 성과로, 삼성전자의 로봇 사업이 본격화할 전망이다.",
+   "brief": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서 자체 개발한 휴머노이드(인간형 로봇)를 처음으로 공개한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 ‘CES’서 첫 휴머노이드 공개… ‘정교한 손’ 일하는 로봇 초점",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3452999",
+   "source": "천지일보",
+   "published": "2026-11-29T02:02:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e5fb7e3a1a55",
+   "summary": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·IT 전시회 ‘CES 2027’에서 자체 개발한 휴머노이드 로봇을 공개한다.",
+   "brief": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·IT 전시회 ‘CES 2027’에서 자체 개발한 휴머노이드 로봇을 공개한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CES 2027서 자체 개발 휴머노이드 첫 공개…'일하는 로봇'에 초점",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509271",
+   "source": "핀포인트뉴스",
+   "published": "2026-11-29T01:58:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4681ddf9209a",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 휴머노이드 사업화 속도…CES서 정밀 '로봇 손' 공개 추진",
+   "link": "https://www.g-enews.com/article/Industry/2026/11/202611291010504744112616b072_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-11-29T01:49:30Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3db1970ee5ae",
+   "summary": "​ 삼성전자가 갤럭시 폴더블폰에 적용한 초정밀 제조 기술을 휴머노이드(인간형 로봇) 개발에 접목하며 제조 현장 자동화에 속도를 내고 있다.",
+   "brief": "​ 삼성전자가 갤럭시 폴더블폰에 적용한 초정밀 제조 기술을 휴머노이드(인간형 로봇) 개발에 접목하며 제조 현장 자동화에 속도를 내고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 'CES 2027'서 자체 개발 휴머노이드 첫 공개…로봇 사업 본격화",
+   "link": "https://www.ngetnews.com/news/articleView.html?idxno=556373",
+   "source": "뉴스저널리즘",
+   "published": "2026-11-29T01:47:41Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4c9ab99885a9",
+   "summary": "삼성전자가 내년 초 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'에서 자체 개발한 휴머노이드 로봇을 처음 공개한다.",
+   "brief": "삼성전자가 내년 초 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'에서 자체 개발한 휴머노이드 로봇을 처음 공개한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 첫 '휴머노이드' CES 2027 공개...로봇 사업 본격화",
+   "link": "https://www.techm.kr/news/articleView.html?idxno=157895",
+   "source": "테크M",
+   "published": "2026-11-29T01:46:58Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "336b310c42df",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 주가 향방 두고 엇갈린 진단",
+   "link": "https://www.christiandaily.co.kr/news/168229",
+   "source": "기독일보",
+   "published": "2026-11-29T01:41:52Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "368caca1d121",
+   "summary": "삼성전자 주가가 향후 4만원대까지 밀려날 수 있다는 진단이 제기됐다. 이주완 인더스트리 애널리스트는 27일 방송에 나와 인공지능(AI) 시장을 두고 “버블인 것은 확실하다.",
+   "brief": "삼성전자 주가가 향후 4만원대까지 밀려날 수 있다는 진단이 제기됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 로봇 조직 출범 반년 만에 휴머노이드 공개…“제조 현장 공략”",
+   "link": "https://www.donga.com/news/amp/all/20261129/135108590/1",
+   "source": "동아일보",
+   "published": "2026-11-29T01:38:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0cadd8139a34",
+   "summary": "삼성전자가 자체 개발한 휴머노이드 공개를 앞두고 로봇 사업에 속도를 내고 있다. 대표이사 직속 전담 조직을 중심으로 연구개발(R&D) 역량을 결집하는 한편 전문 인력 확보와 연구 인프라 구축에도 힘을 쏟고 있다.",
+   "brief": "삼성전자가 자체 개발한 휴머노이드 공개를 앞두고 로봇 사업에 속도를 내고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 휴머노이드 베일 벗는다…CES서 ‘일하는 로봇’ 최초 공개",
+   "link": "https://biz.heraldcorp.com/article/10952744",
+   "source": "헤럴드경제",
+   "published": "2026-11-29T01:31:45Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ba9f9d081a52",
+   "summary": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 자체 개발한 휴머노이드를 처음 선보인다.",
+   "brief": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 자체 개발한 휴머노이드를 처음 선보인다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 미래로봇추진단 조직 구조. 전자신문 DB",
+   "link": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXR3bThUNHFiVkdUUTR0WjBHSmFBalNBaHM2WEVSRnBNK1ZOaXZIQkdUY2hoY3BrVWs5ZUVkM1dRWmJPY2ZMMi9lQ3oxMW52R3lCWm40L0lqRFlDeTEwdHQ2QUlGTmtzeFJsTzhEZ2ZvWjlkTDFVNW1JUTZjMThiRkJrVCtPa1M0QzRBaVdETXNSOW5OOGFrdmdnZFJQVEpsVmVyOWhaK281cG1OMlNxZElEaTJ3a3UyNTJJVlBTelJnMkNOMnlTYWtxZHhUYXF2ZC9yRGxEQkxUaWdUWHUwZlExT0ZaeCtIR0NBRlpDK1Vrb1ExUTFUM1YrK29mUUJhZE5Vdll1RjB0b05vdktmM3RXUXZ2Z2FYcjhWaFk1NmtITlNNNWRqQk1MSFduaTJFRlJRPQ",
+   "source": "전자신문",
+   "published": "2026-11-29T01:30:30Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7de2a0588071",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 로봇 손에 폴더블 기술 심었다… 에스피지·에스비비테크 주목",
+   "link": "https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=509252",
+   "source": "핀포인트뉴스",
+   "published": "2026-11-29T01:28:29Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "003f4539e581",
+   "summary": "SK그룹이 국내외 인공지능(AI) 기업 연합체인 K-AI 얼라이언스를 회원사 100개, 기업가치 100조원 규모로 키우겠다는 청사진을 제시하면서 국내 AI 산업 전반에 새로운 성장 동력이 될지 주목된다.",
+   "brief": "SK그룹이 국내외 인공지능(AI) 기업 연합체인 K-AI 얼라이언스를 회원사 100개, 기업가치 100조원 규모로 키우겠다는 청사진을 제시하면서 국내 AI 산업 전반에 새로운 성장 동력이 될지 주목된다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "한성숙 총리, 삼성전자와 SK하이닉스에 \"신입사원 많이 뽑아달라\" 당부",
+   "link": "https://monthly.chosun.com/news/articleView.html?idxno=72164",
+   "source": "월간조선",
+   "published": "2026-11-29T01:28:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "da604f384854",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, CES 2027서 인간형 로봇 첫선…제조 현장 혁신 승부수",
+   "link": "http://www.jemin.com/news/articleView.html?idxno=848805",
+   "source": "제민일보",
+   "published": "2026-11-29T01:23:25Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bd473683d1c2",
+   "summary": "삼성전자가 인간형 로봇을 차세대 성장 사업으로 육성하기 위한 행보에 속도를 내고 있다. 29일 업계에 따르면 삼성전자는 내년 초 미국 라스베이거스에서 개최되는 세계 최대 정보기술·가전 전시회 CES 2027을 통해 자체 개발 중인 휴머노이드 로봇을 선보일 방침이다.",
+   "brief": "삼성전자가 인간형 로봇을 차세대 성장 사업으로 육성하기 위한 행보에 속도를 내고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CES서 자체 개발 휴머노이드 첫 공개…‘일하는 로봇’ 승부수",
+   "link": "https://www.etoday.co.kr/news/view/2654288",
+   "source": "이투데이",
+   "published": "2026-11-29T01:12:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3855d4ea0b52",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 내년 CES서 휴머노이드 첫 선…이사회 개발 성과 점검",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011034",
+   "source": "아시아투데이",
+   "published": "2026-11-29T01:10:36Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "84e29a72e918",
+   "summary": "/레인보우로보틱스 삼성전자가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·IT 전시회 'CES 2027'에서 자체 개발한 휴머노이드를 처음 선보인다. 지난 7월 대표이사 직속으로 출범한 RX사업추진실이 내놓는 첫 번째 성과로, 본격적인 사업화를 위한 인재 영입과 인프라 투자에 한층 속도가 붙을 전망이다.",
+   "brief": "/레인보우로보틱스 삼성전자가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·IT 전시회 'CES 2027'에서 자체 개발한 휴머노이드를 처음 선보인다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자 이사회, RX 사업추진실 방문 … '자체 개발' 휴머노이드 CES2027 첫 공개",
    "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/29/2026112950027.html",
    "source": "뉴데일리 경제",
@@ -101,7 +421,7 @@
     "삼성전자"
    ],
    "id": "5bf1127bdc0c",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[단독] 삼성전자 파운드리, 아마존 차세대 서버 CPU 생산 후보로 부상…이르면 내년 하반기 출시",
@@ -112,7 +432,7 @@
     "삼성전자"
    ],
    "id": "4a187d75f5fa",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 반도체 조직 재편…SK하이닉스 AI 경쟁력 강화 주목",
