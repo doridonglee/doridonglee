@@ -2,6 +2,30 @@
  "month": "2026-11",
  "items": [
   {
+   "title": "삼성전자 메모리사업부장 황상준 취임 일성 “호황에 안주 말자”",
+   "link": "https://www.joongang.co.kr/article/25483305",
+   "source": "중앙일보",
+   "published": "2026-11-30T11:08:50Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bce3bc718371",
+   "summary": "황상준 신임 삼성전자 메모리사업부장 사장이 취임 후 첫 메시지에서 근원적 기술 경쟁력 회복을 주문했다.",
+   "brief": "황상준 신임 삼성전자 메모리사업부장 사장이 취임 후 첫 메시지에서 근원적 기술 경쟁력 회복을 주문했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "평택시, 삼성전자 후원금 1억 원으로 복지시설 가스설비 개선",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888794",
+   "source": "한스경제",
+   "published": "2026-11-30T10:24:22Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6fa9294de228",
+   "summaryTries": 1
+  },
+  {
    "title": "스마트폰 시장 줄어드는데…삼성전자, 내년 생산 목표 2억5,000만 대",
    "link": "https://www.solnews.co.kr/news/articleView.html?idxno=85279",
    "source": "솔루션뉴스",
@@ -10,7 +34,7 @@
     "삼성전자"
    ],
    "id": "a5ab22a0b4d1",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 황상준, 취임 첫 메시지 … \"미래 기술 확보에 역량 집중\"",
@@ -104,6 +128,17 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성전자서비스, 12월 1일부터 전국 서비스센터 ‘현금 없는 서비스센터’ 운영",
+   "link": "https://www.ttlnews.com/news/articleView.html?idxno=3167455",
+   "source": "퍼블릭뉴스통신",
+   "published": "2026-11-30T08:36:59Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "328b000e69c7",
+   "summaryTries": 1
+  },
+  {
    "title": "[단독] 마감 10분 만에 501배 옵션 이상 급등…삼성전자 250만주 '사전매매' 의혹",
    "link": "https://www.alphabiz.co.kr/news/articleView.html?idxno=200837",
    "source": "알파경제",
@@ -125,7 +160,7 @@
     "삼성전자"
    ],
    "id": "5f5ea13af3e7",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "“코스피 하루 만에 305포인트 폭등”…외국인 2조9000억 쓸어담자 삼성전자·SK하이닉스 날았다",
@@ -136,7 +171,20 @@
     "삼성전자"
    ],
    "id": "2f714bb46f89",
-   "summaryTries": 1
+   "summaryTries": 2
+  },
+  {
+   "title": "삼성전자서비스, ‘현금 없는 서비스센터’ 전국 확대",
+   "link": "https://www.kfenews.co.kr/news/articleViewAmp.html?idxno=669057",
+   "source": "한국금융경제신문",
+   "published": "2026-11-30T08:28:33Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bf38e4ea316d",
+   "summary": "30일 삼성전자서비스에 따르면 ‘현금 없는 서비스센터’는 삼성페이, 신용카드·체크카드·앱카드, 계좌 이체 등을 결제수단으로 권장한다. 이런 수단을 이용하기 어려운 고객은 현금으로도 낼 수 있다.",
+   "brief": "30일 삼성전자서비스에 따르면 ‘현금 없는 서비스센터’는 삼성페이, 신용카드·체크카드·앱카드, 계좌 이체 등을 결제수단으로 권장한다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자서비스, 12월부터 전국 서비스센터 '현금 없는 매장' 전면 확대",
@@ -779,6 +827,19 @@
    "summaryTries": 2
   },
   {
+   "title": "[속보] 삼성전자 4%, SK하이닉스 8% 넘게 오르며 코스피 매수 사이드카 발동",
+   "link": "https://www.kwnews.co.kr/article/20261130500459",
+   "source": "강원일보",
+   "published": "2026-11-30T03:45:23Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8a918edac8e5",
+   "summary": "◇30일 서울 중구 하나은행 본점 딜링룸에 주가가 표시되고 있다. 이날 코스피는 증권시장안정펀드 기대감에 6% 이상 오르며 4거래일 만에 '5천피'(코스피 5,000) 탈환했다.",
+   "brief": "◇30일 서울 중구 하나은행 본점 딜링룸에 주가가 표시되고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "[속보]코스피 5,100선 돌파…삼성전자·SK하이닉스 급등에 매수 사이드카 발동",
    "link": "https://news.ikbc.co.kr/article/view/kbc202611300030",
    "source": "KBC광주방송",
@@ -798,7 +859,7 @@
     "삼성전자"
    ],
    "id": "3e18fa89fc87",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 휴머노이드 '속도전'",
@@ -964,6 +1025,17 @@
    ],
    "id": "599f2836fb91",
    "summaryTries": 2
+  },
+  {
+   "title": "삼성전자 주가 전망: 상승세 과열 조짐에 횡보 가능성 예상",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXR0bXZRQ2h4Zl9GNDBmaGNzdlNVU2tjb1FkZjZ5b0FkZkRYUzdSSXlaYWRIdWV3aGlaWFBLV1hTSGdyU2hQV24yQkF5S19QZHg0cDhPc0N5X3BhRF93SDZHdEtyQUZQYnZ0QmVIaG5xbmhTTFZPT2cyeWlaN2hULURndElndmZGbkhpQm9kTWx2b2wyZmU1czRR?oc=5",
+   "source": "Traders Union",
+   "published": "2026-11-30T02:07:22Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "efb228acb9b5",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, 美 영상의학회서 AI 초음파 신제품 공개",
