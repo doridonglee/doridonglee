@@ -2,15 +2,82 @@
  "month": "2026-11",
  "items": [
   {
+   "title": "스마트폰 시장 줄어드는데…삼성전자, 내년 생산 목표 2억5,000만 대",
+   "link": "https://www.solnews.co.kr/news/articleView.html?idxno=85279",
+   "source": "솔루션뉴스",
+   "published": "2026-11-30T10:18:01Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a5ab22a0b4d1",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 황상준, 취임 첫 메시지 … \"미래 기술 확보에 역량 집중\"",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050377.html",
+   "source": "뉴데일리 경제",
+   "published": "2026-11-30T09:37:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6ace23d5f3dd",
+   "summary": "황상준 삼성전자 메모리사업부장 사장이 취임 후 첫 임직원 메시지에서 차세대 메모리 기술 확보와 제조 경쟁력 강화를 주문했다.",
+   "brief": "황상준 삼성전자 메모리사업부장 사장이 취임 후 첫 임직원 메시지에서 차세대 메모리 기술 확보와 제조 경쟁력 강화를 주문했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·삼성전기 양매수 1·2위 폭발! 양자보안·로봇 급등장 속 지금 담아야 할 핵심 차트 타점 (11.30)",
+   "link": "https://contents.premium.naver.com/moneykhan/moneykhan1/contents/261130183544409tg",
+   "source": "네이버 프리미엄콘텐츠",
+   "published": "2026-11-30T09:35:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b6ec00fad3e0",
+   "summary": "오늘 국내 증시는 미국 반도체주의 강세와 더불어 금융권이 기존 약정액 10조 7,600억 원 규모의 증권시장안정펀드 출자금 납입에 착수하고 펀드 규모 확대에 합의했다는 소식이 전해지면서 코스피가 장중 +5.12% 급등하는 등 강한 반등장을 기록했습니다.",
+   "brief": "",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CTO 직속 '헬스AI그룹' 신설… 갤럭시 건강 데이터 AI 연구 전담",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=329103",
+   "source": "더퍼블릭",
+   "published": "2026-11-30T09:19:03Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "fd374863d5fc",
+   "summary": "[더퍼블릭=양원모 기자] 삼성전자가 웨어러블 기기로 모은 건강 데이터를 분석하는 인공지능(AI) 연구 조직을 따로 꾸렸다. 30일 재계에 따르면 삼성전자는 최근 조직 개편에서 최고 기술 책임자(CTO) 직속으로 '헬스AI그룹'을 신설했다.",
+   "brief": "[더퍼블릭=양원모 기자] 삼성전자가 웨어러블 기기로 모은 건강 데이터를 분석하는 인공지능(AI) 연구 조직을 따로 꾸렸다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 전영현, 초기업노조와 봉사…\"DS부문 경영 순조로워\"",
+   "link": "http://www.inews24.com/view/2032108",
+   "source": "아이뉴스24",
+   "published": "2026-11-30T09:04:20Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "9ec6976fde50",
+   "summary": "전영현 삼성전자 디바이스솔루션(DS)부문장(부회장)이 초기업노조 집행부와 만나 반도체 사업 현황과 노사관계에 대한 의견을 나눴다. 30일 초기업노조 삼성전자지부에 따르면 전 부회장은 지난 3일 경기 용인시 희망별숲에서 노조 집행부와 봉사활동을 하며 \"올해 DS부문 경영이 순조롭게 이루어지고 있으며 좋은 성과를 낼 수 있도록 노력하고 있다\"고 말했다.",
+   "brief": "전영현 삼성전자 디바이스솔루션(DS)부문장(부회장)이 초기업노조 집행부와 만나 반도체 사업 현황과 노사관계에 대한 의견을 나눴다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "증권사들 \"삼성전자 다시 담아라\" [한경 프리미엄9 TODAY]",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SNkZPV0cta2J5SkxUTjRXUnI0S3hwWF9xSnJOaUktTXp6NnBJTmxvcGozZENhSVR2UGg2SHBhSVVWOUJFNnU1akJuTllwaXlXYUdlM19YRzVvUQ?oc=5",
+   "link": "https://www.hankyung.com/article/2026113099201",
    "source": "한국경제",
    "published": "2026-11-30T08:45:22Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "8cbbf126b620",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "올해가 한 달 남았다. 실질금리가 바꾸는 투자 공식실질금리 변화와 국가별 시장의 특성에 따라 주식시장이 차별화될 것이란 전망이 나온다.",
+   "brief": "올해가 한 달 남았다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 평택 사회복지시설 가스 안전 개선 위해 기금 1억원 전달",
@@ -21,7 +88,7 @@
     "삼성전자"
    ],
    "id": "9c4965d7c486",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "\"게임했더니 삼성전자 주식이?\"…SK증권·넥슨 이색 이벤트",
@@ -37,26 +104,77 @@
    "summaryBy": "lead"
   },
   {
+   "title": "[단독] 마감 10분 만에 501배 옵션 이상 급등…삼성전자 250만주 '사전매매' 의혹",
+   "link": "https://www.alphabiz.co.kr/news/articleView.html?idxno=200837",
+   "source": "알파경제",
+   "published": "2026-11-30T08:32:46Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2a3eda6bb66f",
+   "summary": "국내 파생상품 시장에서 장 마감 10분을 앞두고 투자금이 원금의 501배로 불어나는 초유의 일이 벌어졌다.",
+   "brief": "국내 파생상품 시장에서 장 마감 10분을 앞두고 투자금이 원금의 501배로 불어나는 초유의 일이 벌어졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 평택 사회복지시설 가스 안전망 구축 후원",
+   "link": "https://news.skbroadband.com/news/articleView.html?idxno=244647",
+   "source": "SK브로드밴드 회사소개",
+   "published": "2026-11-30T08:30:32Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5f5ea13af3e7",
+   "summaryTries": 1
+  },
+  {
+   "title": "“코스피 하루 만에 305포인트 폭등”…외국인 2조9000억 쓸어담자 삼성전자·SK하이닉스 날았다",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=9608",
+   "source": "데일리25",
+   "published": "2026-11-30T08:29:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2f714bb46f89",
+   "summaryTries": 1
+  },
+  {
    "title": "삼성전자서비스, 12월부터 전국 서비스센터 '현금 없는 매장' 전면 확대",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WblY4RmdfaUFFZ0E0Sk1qM0w2LU1mc2JfcGNqclMtTnhGeHd2dHNpQmItWG5aZFk0QmxXc09oeVZYenF5SmxfdHRBTGU2bE9Bd1RLcXFDMGE5R2RSR1VOY3lFTTlIR3FjUkwxZg?oc=5",
+   "link": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012020",
    "source": "나눔경제뉴스",
    "published": "2026-11-30T08:22:09Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "f42ccd271afc",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 배당금 수입 줄어도 본사 현금만 70조…대규모 M&A 주목",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LMHpNeHhpSFFjZjQ0bXhxOUdyMk45WlhINTllbTI1alI3ZzlUU1g3UGdhTFBkNlRHNENLN2RSRnJMa0Z1TTMydms3S0VlMnNBbEZrRk5pby1ydG1OalFpSm1fcUhlMldJQVpOS0xn?oc=5",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011653",
    "source": "아시아투데이",
    "published": "2026-11-30T08:17:56Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "6cb02b53f04f",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자가 계열사 등으로부터 받은 배당금이 1년 새 8조원 이상 줄어든 것으로 나타났다. 그동안 반도체 설비 투자와 주주환원에 필요한 재원을 마련하는 데 배당금 수입이 주된 역할을 해왔지만 올해 인공지능(AI) 호황에 따라 자체적인 현금 창출력이 크게 높아졌다.",
+   "brief": "삼성전자가 계열사 등으로부터 받은 배당금이 1년 새 8조원 이상 줄어든 것으로 나타났다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자도 휴머노이드 출사표...2027년 韓 로봇산업 분수령 되나",
+   "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89446",
+   "source": "이코리아",
+   "published": "2026-11-30T08:17:08Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "25d03746d05d",
+   "summary": "삼성전자가 내년 초 자체 개발한 휴머노이드 로봇 공개를 추진하는 등 국내 주요 기업들의 휴머노이드 시장 진출이 본격화되고 있다.",
+   "brief": "삼성전자가 내년 초 자체 개발한 휴머노이드 로봇 공개를 추진하는 등 국내 주요 기업들의 휴머노이드 시장 진출이 본격화되고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자서비스, 전국 서비스센터 디지털 결제 확대",
@@ -67,7 +185,7 @@
     "삼성전자"
    ],
    "id": "40453a32e748",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 내년 CES서 첫 휴머노이드 공개…현대차 ‘아틀라스’와 차이는?",
@@ -156,7 +274,7 @@
     "삼성전자"
    ],
    "id": "9f2ce14bd9cb",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 평택 사회복지시설 가스 안전망 구축 1억 후원",
@@ -180,7 +298,20 @@
     "삼성전자"
    ],
    "id": "7ac333a3e11b",
-   "summaryTries": 1
+   "summaryTries": 2
+  },
+  {
+   "title": "‘자사주 매입 2배’ SK하이닉스 주가 급등···삼성전자와 차별화 본격화?",
+   "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425421",
+   "source": "시사저널e",
+   "published": "2026-11-30T07:12:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ded990ce72ca",
+   "summary": "[시사저널e=이승용 기자] SK하이닉스가 자사주 일일 매수 주문량을 두 배로 확대하겠다고 발표하자 주가가 급등했다. 특히 추가 주주환원 방안 결정을 내년으로 미룬 삼성전자와 주가 상승률 격차가 돋보였다.",
+   "brief": "[시사저널e=이승용 기자] SK하이닉스가 자사주 일일 매수 주문량을 두 배로 확대하겠다고 발표하자 주가가 급등했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 평택 사회복지시설 가스 안전망 구축 1억 후원",
@@ -269,7 +400,7 @@
     "삼성전자"
    ],
    "id": "95cbd1f81fc3",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "코스피 6.21% 급등한 5221.17 마감... 삼성전자 7%, SK하이닉스 11% 폭등",
@@ -319,7 +450,7 @@
     "삼성전자"
    ],
    "id": "f980119baaa0",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자서비스, 12월부터 전국 ‘현금 없는 서비스센터’ 전환",
@@ -657,6 +788,17 @@
    ],
    "id": "e6ceee41cb5e",
    "summaryTries": 2
+  },
+  {
+   "title": "코스피 5,100선 돌파…삼성전자·SK하이닉스 급등에 매수 사이드카 발동",
+   "link": "https://news.ikbc.co.kr/article/view/kbc202611300030",
+   "source": "KBC광주방송",
+   "published": "2026-11-30T03:38:07Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3e18fa89fc87",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자 휴머노이드 '속도전'",
