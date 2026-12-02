@@ -2,6 +2,52 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자 75조 주주환원, 자사주 소각 길 넓어졌다",
+   "link": "https://www.theonetv.kr/news/articleView.html?idxno=256603",
+   "source": "OBC 뉴스",
+   "published": "2026-12-02T16:11:05Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "66035742974c",
+   "summary": "삼성전자가 최대 75조 원에 달하는 잔여 주주환원 재원을 놓고 현금배당과 자사주 소각 비중을 조정할 수 있는 길이 넓어졌습니다.",
+   "brief": "삼성전자가 최대 75조 원에 달하는 잔여 주주환원 재원을 놓고 현금배당과 자사주 소각 비중을 조정할 수 있는 길이 넓어졌습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 7만원·SK하이닉스 25만원 때와 닮았다?…美서 포착된 반도체 호황 신호",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=9727",
+   "source": "데일리25",
+   "published": "2026-12-02T15:30:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a92856a52513",
+   "summaryTries": 1
+  },
+  {
+   "title": "엔비디아, HBM 안 쓰는 AI 반도체 기업과 손잡았다…삼성전자·SK하이닉스 긴장할 새 변수",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=9731",
+   "source": "데일리25",
+   "published": "2026-12-02T15:10:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b8ba7bd093b8",
+   "summaryTries": 1
+  },
+  {
+   "title": "‘삼성전자 기술 유출 연루’ 혐의 대형로펌 대표변호사 구속",
+   "link": "https://news.jtbc.co.kr/article/NB12331059",
+   "source": "JTBC",
+   "published": "2026-12-02T14:27:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "675ed0fa62b2",
+   "summaryTries": 1
+  },
+  {
    "title": "'삼성전자 반도체기술 유출 가담' 로펌 대표변호사 구속…\"증거인멸 염려\"",
    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874958&plink=ORI&cooper=RSS",
    "source": "news.sbs.co.kr",
@@ -10,6 +56,19 @@
     "삼성전자"
    ],
    "id": "e815ce7dd788",
+   "summary": "삼성전자 직원들이 자회사의 반도체 기술을 빼돌리는 데 가담한 혐의를 받는 대형 로펌 대표변호사가 오늘(2일) 구속됐습니다. 서울중앙지법 부동식 영장전담 부장판사는 오늘 오전 산업기술보호법 위반 등 혐의를 받는 반도체 회사 공동대표 김모 변호사에 대한 구속 전 피의자 심문(영장실질심사)을 연 뒤 \"증거인멸 염려가 있다\"며 영장을 발부했습니다.",
+   "brief": "삼성전자 직원들이 자회사의 반도체 기술을 빼돌리는 데 가담한 혐의를 받는 대형 로펌 대표변호사가 오늘(2일) 구속됐습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "'삼성전자 반도체기술 유출 가담' 로펌 대표변호사 구속…\"증거인멸 염려\"",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874958",
+   "source": "SBS 뉴스",
+   "published": "2026-12-02T13:40:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8e65e904fafb",
    "summary": "삼성전자 직원들이 자회사의 반도체 기술을 빼돌리는 데 가담한 혐의를 받는 대형 로펌 대표변호사가 오늘(2일) 구속됐습니다. 서울중앙지법 부동식 영장전담 부장판사는 오늘 오전 산업기술보호법 위반 등 혐의를 받는 반도체 회사 공동대표 김모 변호사에 대한 구속 전 피의자 심문(영장실질심사)을 연 뒤 \"증거인멸 염려가 있다\"며 영장을 발부했습니다.",
    "brief": "삼성전자 직원들이 자회사의 반도체 기술을 빼돌리는 데 가담한 혐의를 받는 대형 로펌 대표변호사가 오늘(2일) 구속됐습니다는 기사",
    "summaryBy": "lead"
@@ -153,6 +212,32 @@
    "id": "8387dfe0936e",
    "summary": "1일(현지시간) 향년 96세로 별세한 워런 버핏 버크셔해서웨이 명예회장이 생전 삼성전자 주식을 주당 2만원(액면분할 환산 기준) 선에 매입해 막대한 수익을 올리는 등 한국 증시에서 남긴 가치투자 행적이 다시 주목받고 있다.",
    "brief": "",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 '500단'·SK하이닉스 '375단'…'틈새' 공략하는 키옥시아 ISSCC서 격돌",
+   "link": "https://www.newsis.com/view/NISX20261201_0003890136",
+   "source": "뉴시스",
+   "published": "2026-12-02T08:57:06Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c872ae70cb7d",
+   "summary": "[서울=뉴시스] 염준호 기자 = 글로벌 낸드 시장을 주도하는 삼성전자·SK하이닉스·키옥시아가 차세대 인공지능(AI) 데이터 저장 패권을 두고 맞붙는다. AI 시대를 맞아 폭증하는 데이터 저장·처리 수요를 겨냥해 삼성은 '초고적층', SK하이닉스는 '저전력'을, 키옥시아는 '초고속 응답성'이라는 승부수를 꺼내들며 차세대 낸드 시장을 공략하는 모양새다.",
+   "brief": "[서울=뉴시스] 염준호 기자 = 글로벌 낸드 시장을 주도하는 삼성전자·SK하이닉스·키옥시아가 차세대 인공지능(AI) 데이터 저장 패권을 두고 맞붙는다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "엔비디아·세레브라스 동맹…삼성전자·SK하이닉스 'HBM 독주'에 제동 걸리나",
+   "link": "https://www.newsis.com/view/NISX20261202_0003892145",
+   "source": "뉴시스",
+   "published": "2026-12-02T08:56:24Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ee2810fb1a9c",
+   "summary": "[서울=뉴시스] 염준호 기자 = 엔비디아가 인공지능(AI) 반도체 경쟁사 세레브라스와 협력하기로 하면서 고대역폭메모리(HBM)을 중심으로 수익성을 확보해 오던 삼성전자와 SK하이닉스에 미칠 영향에 관심이 쏠린다.",
+   "brief": "[서울=뉴시스] 염준호 기자 = 엔비디아가 인공지능(AI) 반도체 경쟁사 세레브라스와 협력하기로 하면서 고대역폭메모리(HBM)을 중심으로 수익성을 확보해 오던 삼성전자와 SK하이닉스에 미칠 영향에 관심이 쏠린다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -314,7 +399,7 @@
     "삼성전자"
    ],
    "id": "a516911217c7",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "“버핏, 삼성전자 2만원에 사들여 수억달러 벌었을 것”…일찌감치 주목했던 이유가",
@@ -584,6 +669,19 @@
    "summaryBy": "lead"
   },
   {
+   "title": "[법정24] 삼성전자 자회사 '세메스 기술유출 가담 혐의'…대형 로펌 대표변호사 구속심사",
+   "link": "https://www.cfnews.kr/mobile/article.html?no=113895",
+   "source": "유교신문",
+   "published": "2026-12-02T05:49:08Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "51576028b4e2",
+   "summary": "삼성전자 자회사 세메스의 반도체 핵심 기술유출 사건이 대형 로펌 대표변호사에 대한 구속영장 청구로 이어졌다. 반도체 장비 설계도면 등을 빼돌린 혐의로 전직 삼성전자 직원 2명이 이미 구속기소된 가운데 해당 기술이 유입된 것으로 지목된 반도체 기업의 지분을 인수하고 공동대표에 오른 변호사까지 수사선상에 올랐다.",
+   "brief": "삼성전자 자회사 세메스의 반도체 핵심 기술유출 사건이 대형 로펌 대표변호사에 대한 구속영장 청구로 이어졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자 주가 ‘20만전자’ 탈환…외인 1조 안팎 샀다",
    "link": "https://www.coinreaders.com/275115",
    "source": "코인리더스",
@@ -594,6 +692,19 @@
    "id": "156392561cc7",
    "summary": "삼성전자 주가가 전 거래일보다 4.30%(8,300원) 오른 20만 1,500원으로 '20만전자'를 되찾았다. 전날 발표된 11월 반도체 수출이 629억 8,000만 달러로 사상 최대를 기록하면서 외국인 매수가 몰렸다.",
    "brief": "삼성전자 주가가 전 거래일보다 4.30%(8,300원) 오른 20만 1,500원으로 '20만전자'를 되찾았다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·삼성디스플레이·삼성메디슨, 신성장동력 확충 '잰걸음'",
+   "link": "https://www.techm.kr/news/articleView.html?idxno=157996",
+   "source": "테크M",
+   "published": "2026-12-02T05:38:55Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8685f19f35bb",
+   "summary": "삼성이 신사업 공략을 강화했다. 삼성전자는 플랫폼 사업 속도를 내고 있다.",
+   "brief": "삼성이 신사업 공략을 강화했다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -645,6 +756,17 @@
    ],
    "id": "72a755abed24",
    "summaryTries": 2
+  },
+  {
+   "title": "삼성전자, ‘삼성TV 플러스’에 세로형 숏폼 드라마 신설…키즈 콘텐츠도 확대",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fUTRCeXh2WUZFWFBkcTBnX3M2TnVLTkRtYVFIbTFBVWxsZEtwU0ZmMXBFaC01TGZyVWx6c24zbVFCZ2lPTFBuQ0J0dW1iemt6TXZseUhwR1ZIRHVKWjBwSngxd2YwUdIBZkFVX3lxTE1fUTRCeXh2WUZFWFBkcTBnX3M2TnVLTkRtYVFIbTFBVWxsZEtwU0ZmMXBFaC01TGZyVWx6c24zbVFCZ2lPTFBuQ0J0dW1iemt6TXZseUhwR1ZIRHVKWjBwSngxd2YwUQ?oc=5",
+   "source": "동아일보",
+   "published": "2026-12-02T05:08:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e4f64b337cba",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자 주가 전망 2026: 증권가 목표주가 27만 ~ 67만 원, 시각차가 벌어진 이유",
