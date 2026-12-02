@@ -2,6 +2,430 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "iM증권 \"반도체 수출 265% 폭증…삼성전자·SK하이닉스 슈퍼사이클 지속\"",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510548",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-02T08:15:57Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "531c088c6fb5",
+   "summary": "11월 반도체 수출액이 630억달러에 육박하며 사상 최대치를 경신한 데다 중국과 미국을 향한 수출도 폭발적으로 증가했다.",
+   "brief": "11월 반도체 수출액이 630억달러에 육박하며 사상 최대치를 경신한 데다 중국과 미국을 향한 수출도 폭발적으로 증가했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "대신증권 \"AI 반등에 외국인 매수세까지…삼성전자·SK하이닉스 다시 날개 달까\"",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510533",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-02T08:03:31Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8d53c1f3f791",
+   "summary": "인공지능(AI) 산업을 둘러싼 투자심리가 회복되면서 국내 증시가 반도체를 중심으로 반등 흐름을 이어가고 있다.",
+   "brief": "인공지능(AI) 산업을 둘러싼 투자심리가 회복되면서 국내 증시가 반도체를 중심으로 반등 흐름을 이어가고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "한화투자증권 \"삼성전자·셀트리온, 이익 전망 개선 중심…글로벌 EPS 상향 흐름 속 韓 기업 부각\"",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510527",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-02T07:59:50Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "fd8c48b50b9c",
+   "summary": "글로벌 증시에서 기업들의 실적 전망을 가늠하는 주당순이익(EPS) 조정 흐름이 국가와 업종별로 엇갈리는 가운데 삼성전자와 셀트리온이 국내 증시의 핵심 이익 모멘텀을 가진 종목으로 부각됐다. 미국에서는 정보기술(IT) 업종의 이익 전망이 개선됐고 영국과 프랑스는 에너지 업종이 강세를 보였다.",
+   "brief": "글로벌 증시에서 기업들의 실적 전망을 가늠하는 주당순이익(EPS) 조정 흐름이 국가와 업종별로 엇갈리는 가운데 삼성전자와 셀트리온이 국내 증시의 핵심 이익 모멘텀을 가진 종목으로 부각됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 휴머노이드에 '2개의 심장'…쉴새없이 일한다",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=66253",
+   "source": "디일렉",
+   "published": "2026-12-02T07:53:28Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3d3f33db0504",
+   "summary": "삼성전자가 내년 공개할 휴머노이드(인간형 로봇)에 2개의 배터리 팩이 탑재된다. 휴머노이드 작동이 멈추지 않도록 스스로 배터리를 교체하는 기능도 내장한다.",
+   "brief": "삼성전자가 내년 공개할 휴머노이드(인간형 로봇)에 2개의 배터리 팩이 탑재된다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "“반도체? 비싸면 덜 쓰지, 뭐”…삼성전자·SK하이닉스 ‘비관론’ 어쩌나요",
+   "link": "https://www.mk.co.kr/news/business/12224124",
+   "source": "매일경제",
+   "published": "2026-12-02T07:51:05Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bac0b6c90eba",
+   "summary": "그동안 반도체 업계가 공급 부족에 대응해 온 방식이다. 하지만 최근 글로벌 반도체 업계에서는 사뭇 다른 움직임이 포착되고 있다.",
+   "brief": "그동안 반도체 업계가 공급 부족에 대응해 온 방식이다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "3주차에 갈린 '폴드8 vs 듀오' 판세…삼성전자 MX 수익성 해법은",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304605",
+   "source": "파이낸셜포스트",
+   "published": "2026-12-02T07:39:45Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a8e97e72317e",
+   "summary": "삼성전자의 '갤럭시 Z 폴드8' 시리즈가 출시 초기 3주간 누적 판매량에서 애플의 '아이폰 듀오'를 2% 앞선 것으로 집계됐다.",
+   "brief": "삼성전자의 '갤럭시 Z 폴드8' 시리즈가 출시 초기 3주간 누적 판매량에서 애플의 '아이폰 듀오'를 2% 앞선 것으로 집계됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 DX, 수익성 개선 총력…경영 효율화·대형 M&A 병행",
+   "link": "https://www.biztribune.co.kr/news/articleView.html?idxno=363611",
+   "source": "비즈트리뷴",
+   "published": "2026-12-02T07:39:07Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "13fbee0c198c",
+   "summary": "삼성전자가 디바이스경험(DX)부문의 수익성 회복을 위해 경영 효율화에 나선다. 부품 가격 상승과 중국 업체의 추격으로 주력 사업의 수익성이 악화하자 인력과 사업 구조를 재정비하는 동시에 대형 인수합병(M&A)을 통한 미래 성장동력 확보에 나서는 모습이다.",
+   "brief": "삼성전자가 디바이스경험(DX)부문의 수익성 회복을 위해 경영 효율화에 나선다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "한국 복귀하는 조상연 삼성전자 사장 “역사적 반등·성장 이뤄…신뢰하는 사람에 바통”",
+   "link": "https://biz.heraldcorp.com/article/10957080",
+   "source": "헤럴드경제",
+   "published": "2026-12-02T07:37:24Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d5035061221d",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 '갤럭시 Z폴드8', '아이폰 듀오'에 첫 3주 누적 판매량 2% 앞서",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92a3FBMThQd0RkN05xMkJSZGFkVmpuRzJ1UzZmcXRKbGdfdTNoTUZKb2pmWFFHdGJSSDl0RjRZTVZGeF95aFJ2X3VzcU5Za2JmdjFKa3RKT3dkcGhRbXNma2NkVW13dTc4NHRvUUR5ZFl1Nzg?oc=5",
+   "source": "비즈니스포스트",
+   "published": "2026-12-02T07:25:11Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f4b0a51d64aa",
+   "summaryTries": 1
+  },
+  {
+   "title": "“버핏, 삼성전자 2만원에 사들여 수억달러 벌었을 것”…일찌감치 주목했던 이유가",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QVDNoUU00Y3hIS19hUDkxaVlvUGFlRnNmNVA4NkRvVG92WEV6U0tHY3VXWUVTV0VuckdWYktxM05wMmE5Wm9fRlRHWmlmUklvdHfSAVNBVV95cUxPRnR6c0pHZ0g4aENUcWhtcklaaG10aXdhRE5rZTZONWM5VHJ1dkg3NzRzUDJqS09USXZyMGdla29CN0ozYzVoLXh4amhaNm9xSXJSUQ?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-02T07:21:38Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4b92efa0639b",
+   "summaryTries": 1
+  },
+  {
+   "title": "[산업 뉴스브리핑] 삼성전자, TV 플러스에 세로형 드라마 채널 신설…키즈 VOD도 확대",
+   "link": "https://www.asiatime.co.kr/article/20261202500371",
+   "source": "아시아타임즈",
+   "published": "2026-12-02T07:20:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "932d214bd7b7",
+   "summary": "삼성전자는 광고 기반 무료 스트리밍(FAST) 서비스 ‘삼성 TV 플러스’에 세로형 숏폼 드라마 전용 채널을 신설하고 어린이용 주문형 비디오(VOD)를 확대한다.",
+   "brief": "삼성전자는 광고 기반 무료 스트리밍(FAST) 서비스 ‘삼성 TV 플러스’에 세로형 숏폼 드라마 전용 채널을 신설하고 어린이용 주문형 비디오(VOD)를 확대한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 맞춤형 콘텐츠 강화…숏폼 드라마 13편·핑크퐁 VOD·씰룩 공개",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SZXJHN3Q1M1FuWFBDTVVMZWlVQ0dGUHFfWnZ0bExtd3VqN2F6MnNidTRZblZpNl9GMnY4S2Y0bHdoTGhzUXQ3dVN2YnMzZFlTRVo2Sw?oc=5",
+   "source": "더밸류뉴스",
+   "published": "2026-12-02T07:17:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6675865dd76b",
+   "summaryTries": 1
+  },
+  {
+   "title": "버핏이 사랑한 韓 기업은...포스코 5.7억달러, 삼성전자도",
+   "link": "https://www.tjb.co.kr/news05/bodo/view/id/106820/version/1",
+   "source": "티제이비",
+   "published": "2026-12-02T07:13:27Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a60460960f33",
+   "summary": "지난 1일(현지시간) 별세한 워런 버핏 버크셔 해서웨이 명예회장은 한국 증시에도 깊은 인연을 남겼습니다. 버핏은 1997년 IMF(외환위기) 이후 저평가된 한국 증시에 주목해 포스코, 대한제분, 삼성전자 등 국내 기업에 투자했습니다.",
+   "brief": "지난 1일(현지시간) 별세한 워런 버핏 버크셔 해서웨이 명예회장은 한국 증시에도 깊은 인연을 남겼습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·코닝, 덴드라이트 잡는 고체 전해질 美 특허 거머쥐었다",
+   "link": "https://www.creditnews.kr/news/articleView.html?idxno=33231",
+   "source": "한국신용신문",
+   "published": "2026-12-02T07:08:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "169d7e559af5",
+   "summary": "삼성전자와 미국 소재 기업 코닝이 미국 특허청(USPTO)에 전고체 배터리의 핵심인 무기 전도층 기반 고체 전해질 공동 특허를 등록했다.",
+   "brief": "삼성전자와 미국 소재 기업 코닝이 미국 특허청(USPTO)에 전고체 배터리의 핵심인 무기 전도층 기반 고체 전해질 공동 특허를 등록했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 장중 20만원·SK하이닉스 133만원 터치…한화證 “내년 코스피 최대 9300”",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=9708",
+   "source": "데일리25",
+   "published": "2026-12-02T07:02:43Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0e273fc22b6f",
+   "summary": "삼성전자와 SK하이닉스가 2일 장중 각각 20만원과 133만원선을 터치하며 반등세를 보였다. 코스피 역시 장중 3%까지 상승하며 5400선을 넘어섰다.",
+   "brief": "삼성전자와 SK하이닉스가 2일 장중 각각 20만원과 133만원선을 터치하며 반등세를 보였다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[단독] 삼성전자, 美 텍사스 테일러 반도체 프로젝트 '완전 공개' 예고…'끝장 소통' 초강수",
+   "link": "https://theguru.co.kr/news/article.html?no=110457",
+   "source": "더구루",
+   "published": "2026-12-02T07:00:09Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "16c8cb4add48",
+   "summary": "[더구루=정예린 기자] 삼성전자가 미국 텍사스주 테일러 반도체 생산거점 구축을 위해 지역사회와의 소통을 강화한다. 사업 추진 과정의 투명성을 높여 주민들의 신뢰를 확보하고 안정적인 사업 운영 기반을 마련한다는 전략이다.",
+   "brief": "[더구루=정예린 기자] 삼성전자가 미국 텍사스주 테일러 반도체 생산거점 구축을 위해 지역사회와의 소통을 강화한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 동반 상승…장중 20만·130만원 회복",
+   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493103",
+   "source": "스페셜타임스",
+   "published": "2026-12-02T06:58:44Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a1da549bb99f",
+   "summary": "삼성전자는 2일 유가증권시장에서 전장 대비 1.19% 오른 19만5천500원에 거래를 마쳤다. SK하이닉스는 2.46% 상승한 129만1천원으로 마감했다.",
+   "brief": "삼성전자는 2일 유가증권시장에서 전장 대비 1.19% 오른 19만5천500원에 거래를 마쳤다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[증시 레이더] 코스피 5거래일 연속 상승⋯삼성전자 장중 20만원 돌파",
+   "link": "https://www.foeconomy.co.kr/news/view.php?no=10088",
+   "source": "포커스온경제",
+   "published": "2026-12-02T06:52:29Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bbfebd193c8a",
+   "summaryTries": 1
+  },
+  {
+   "title": "스마트폰 불황에도 갤럭시 ‘방긋’…삼성전자, 애플·中 공세 뚫었다",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889603",
+   "source": "한스경제",
+   "published": "2026-12-02T06:44:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "07e69b764eb1",
+   "summary": "2일 시장조사업체 옴디아에 따르면 올해 3분기 글로벌 스마트폰 출하량은 2억5470만대로 전년 동기 대비 20% 감소했다. 3분기 기준 2013년 이후 최저치다.",
+   "brief": "2일 시장조사업체 옴디아에 따르면 올해 3분기 글로벌 스마트폰 출하량은 2억5470만대로 전년 동기 대비 20% 감소했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 반등에 안도했는데…12월 증시 ‘세 번의 고비’ 온다",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=9707",
+   "source": "데일리25",
+   "published": "2026-12-02T06:40:36Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c549ed65f8c8",
+   "summary": "지난달 급락했던 국내 증시가 반등에 나섰지만 투자자들이 안심하기에는 이르다는 분석이 나온다.",
+   "brief": "지난달 급락했던 국내 증시가 반등에 나섰지만 투자자들이 안심하기에는 이르다는 분석이 나온다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 2만원, 포스코 수익률 270%…워런 버핏의 남다른 안목",
+   "link": "https://www.fnnews.com/news/202612021527185650",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-02T06:36:39Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5d61171a5a9f",
+   "summary": "[파이낸셜뉴스] '오마하의 현인'으로 불린 워런 버핏 벅셔해서웨이 명예회장이 향년 96세로 별세하면서 생전 한국 기업에 투자해 거둔 성과가 다시 주목받고 있다. 버핏은 2000년대 초반 국내 증시에서 저평가된 기업들을 발굴했으며 삼성전자와 포스코 투자에서도 상당한 수익을 거둔 것으로 알려졌다.",
+   "brief": "[파이낸셜뉴스] '오마하의 현인'으로 불린 워런 버핏 벅셔해서웨이 명예회장이 향년 96세로 별세하면서 생전 한국 기업에 투자해 거둔 성과가 다시 주목받고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "플랙트 품은 지 1년…삼성전자, 빅테크 공조시장 공략 속도",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12MHd2ckZ2TFFmZ3F1bVBad09Fc2tjVkNUR1lUZlFnRWhEYlpSYWxMX0lpc2J0YUs3RE5KTXpwQWZGS0k3RWJBdTlpeUVlUy1LSE8xSzdpQ2oza1BLVkhncnh4Q1c?oc=5",
+   "source": "디지털데일리",
+   "published": "2026-12-02T06:35:38Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ce0c171003d3",
+   "summaryTries": 1
+  },
+  {
+   "title": "배 만드는 삼성중공업, 삼성전자發 매출 1년 새 55배나 급증한 까닭은",
+   "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425477",
+   "source": "시사저널e",
+   "published": "2026-12-02T06:20:55Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "cfe8c46d1735",
+   "summary": "[시사저널e=노경은 기자] 삼성중공업이 조선업 호황에 이어 삼성전자의 반도체 설비투자 확대에 따른 수혜를 누리고 있다. 삼성전자의 평택 반도체 공장 건설에 참여하면서 올해 3분기 삼성전자 대상 건설공사 매출이 전년 동기 대비 약 55배 증가한 것이다.",
+   "brief": "[시사저널e=노경은 기자] 삼성중공업이 조선업 호황에 이어 삼성전자의 반도체 설비투자 확대에 따른 수혜를 누리고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, TV 플러스 콘텐츠 확대… 숏폼·키즈 시청층 공략",
+   "link": "https://www.biztribune.co.kr/news/articleView.html?idxno=363642",
+   "source": "비즈트리뷴",
+   "published": "2026-12-02T06:15:35Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "30e1363dbff6",
+   "summary": "삼성전자가 광고 기반 무료 스트리밍(FAST) 서비스 ‘삼성 TV 플러스’ 콘텐츠 경쟁력을 강화한다. 모바일 시청 환경에 특화된 숏폼 드라마와 어린이 콘텐츠를 확대해 세대별 이용자 수요에 대응한다는 전략이다.",
+   "brief": "삼성전자가 광고 기반 무료 스트리밍(FAST) 서비스 ‘삼성 TV 플러스’ 콘텐츠 경쟁력을 강화한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[산업썰전] 반도체는 초호황인데 스마트폰은 '먹구름'…삼성전자의 딜레마",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510438",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-02T06:14:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e4a67b3ce70b",
+   "summary": "삼성전자의 반도체 사업이 사상 최대 호황을 누리고 있지만 스마트폰 사업에는 먹구름이 드리우고 있다.",
+   "brief": "삼성전자의 반도체 사업이 사상 최대 호황을 누리고 있지만 스마트폰 사업에는 먹구름이 드리우고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 30년 전 사보 속 '미래 생활' 현실이 됐다…S/I/M 기획전",
+   "link": "https://www.newspim.com/news/view/20261202000978",
+   "source": "뉴스핌",
+   "published": "2026-12-02T06:08:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "697510129386",
+   "summary": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. 출처 본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다.",
+   "brief": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 '2만원'에 샀다가 판 버핏…얼마 벌었나 했더니 [분석+]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80eHM4cmdxM1VUUU1uTzhaSGJiWDJXZVJGRy1ka0dqTmNaNHBSeS1BQTVrWkZJN01JQmlyVDhDYTEzTXdrNWYxUXRqckprVjhuRF9Fc01ldXJsUQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-02T05:58:56Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a037166f6bb7",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 30만원 제시한 다올투자증권…과거 전망과 28만원 차이",
+   "link": "https://www.hinews.co.kr/view.php?ud=202612021451369347cd8b879b3c_48",
+   "source": "하이뉴스",
+   "published": "2026-12-02T05:55:30Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "dada6426e5ab",
+   "summaryTries": 1
+  },
+  {
+   "title": "‘가치투자 전설’ 버핏 “삼성전자로 수억달러 벌었을 것”",
+   "link": "https://www.seoul.co.kr/news/economy/finance/2026/12/02/20261202500173",
+   "source": "서울신문",
+   "published": "2026-12-02T05:49:27Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3fbc5755e626",
+   "summary": "동일하게 적용 됩니다. 1일(현지시간) 96세를 일기로 별세한 워런 버핏 버크셔해서웨이 명예회장이 생전 한국 증시에서 거둔 투자 성적에도 관심이 모인다.",
+   "brief": "동일하게 적용 됩니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 주가 ‘20만전자’ 탈환…외인 1조 안팎 샀다",
+   "link": "https://www.coinreaders.com/275115",
+   "source": "코인리더스",
+   "published": "2026-12-02T05:47:30Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "156392561cc7",
+   "summary": "삼성전자 주가가 전 거래일보다 4.30%(8,300원) 오른 20만 1,500원으로 '20만전자'를 되찾았다. 전날 발표된 11월 반도체 수출이 629억 8,000만 달러로 사상 최대를 기록하면서 외국인 매수가 몰렸다.",
+   "brief": "삼성전자 주가가 전 거래일보다 4.30%(8,300원) 오른 20만 1,500원으로 '20만전자'를 되찾았다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 황상준 사장, 낸드 선두 수성…고적층 기술로 원가 경쟁력 모색",
+   "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45869",
+   "source": "S저널",
+   "published": "2026-12-02T05:28:42Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ab3457a91a34",
+   "summary": "삼성전자가 500단급 낸드플래시 연구 성과 공개를 앞두고 있다.",
+   "brief": "삼성전자가 500단급 낸드플래시 연구 성과 공개를 앞두고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "애플 아이폰 16 프로 맥스 vs 삼성전자 갤럭시 S24 울트라 비교 가이드 : 테크/과학",
+   "link": "https://news.jkn.co.kr/post/1140101",
+   "source": "재경일보",
+   "published": "2026-12-02T05:23:24Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1175b5f073bb",
+   "summary": "스마트폰 교체를 앞둔 소비자는 각 제조사의 대표 기종 사이에서 선택을 고민한다. 애플 아이폰 16 프로 맥스와 삼성전자 갤럭시 S24 울트라는 운영체제 생태계와 가격대에서 차이를 보인다.",
+   "brief": "스마트폰 교체를 앞둔 소비자는 각 제조사의 대표 기종 사이에서 선택을 고민한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[삼성전자 굴기] TSMC 1.4나노 선점 맞불…파운드리 '2나노·턴키' 승부수",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=356161",
+   "source": "녹색경제신문",
+   "published": "2026-12-02T05:15:54Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "58cc5a039319",
+   "summary": "TSMC가 1.4나노 공정의 조기 양산을 추진하는 가운데, 삼성전자가 차세대 파운드리 시장에서 기술 경쟁력과 고객사 확보라는 두 가지 과제를 해결할 수 있을지 주목된다. 삼성전자는 2나노 수주 확대와 메모리·패키징을 결합한 턴키 전략으로 대응하고 있지만, 양산 안정성과 생산능력 확보가 향후 경쟁의 분수령이 될 전망이다.",
+   "brief": "TSMC가 1.4나노 공정의 조기 양산을 추진하는 가운데, 삼성전자가 차세대 파운드리 시장에서 기술 경쟁력과 고객사 확보라는 두 가지 과제를 해결할 수 있을지 주목된다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "저가폰 시장서 발 빼는 中…삼성전자, 갤럭시로 신흥국서 기회 잡나",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1jMXdLemVjcG1qZk45SFJaRkg3TG5ydVBsbEQ3X3BiVVB4UHEycjVnRFpoalBwQTVkVFhYT0tCaG1QNjByNFE?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-02T05:12:50Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "72a755abed24",
+   "summaryTries": 1
+  },
+  {
    "title": "“삼성전자 7만원 때와 닮았다”…반도체주에 ‘희소식’",
    "link": "https://www.edaily.co.kr/News/Read?newsId=03014326645674584&mediaCodeNo=257",
    "source": "이데일리",
@@ -11,6 +435,19 @@
    ],
    "id": "bdf526b63a5e",
    "summary": "미국 제조업체들의 신규 주문이 늘어나는 가운데 재고 증가세는 둔화하면서 2차 리스탁킹(재고 확충) 사이클이 도래할 수 있다는 전망이 나왔다. 지난해 반도체 슈퍼사이클이 시작되기 직전과 유사한 흐름이 나타나고 있다는 분석이다.",
+   "brief": "미국 제조업체들의 신규 주문이 늘어나는 가운데 재고 증가세는 둔화하면서 2차 리스탁킹(재고 확충) 사이클이 도래할 수 있다는 전망이 나왔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "“삼성전자 7만원 때와 닮았다”…반도체주에 ‘희소식’",
+   "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=03014326645674584",
+   "source": "마켓인",
+   "published": "2026-12-02T04:37:45Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "cc2a9a4364cb",
+   "summary": "미국 제조업체들의 신규 주문이 늘어나는 가운데 재고 증가세는 둔화하면서 2차 리스탁킹(재고 확충) 사이클이 도래할 수 있다는 전망이 나왔다. 2일 오전 서울 중구 하나은행 딜링룸에 코스피 지수와 삼성전자·SK하이닉스 주가가 표시돼 있다.",
    "brief": "미국 제조업체들의 신규 주문이 늘어나는 가운데 재고 증가세는 둔화하면서 2차 리스탁킹(재고 확충) 사이클이 도래할 수 있다는 전망이 나왔다는 기사",
    "summaryBy": "lead"
   },
@@ -36,7 +473,7 @@
     "삼성전자"
    ],
    "id": "98d35cd74fa2",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, TV 플러스 콘텐츠 확대…숏폼 드라마 13편·키즈 콘텐츠 공개",
@@ -47,7 +484,7 @@
     "삼성전자"
    ],
    "id": "f1cf0bacd1ff",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, ‘삼성 TV 플러스’ 숏폼 드라마·키즈 콘텐츠 확대",
@@ -71,7 +508,7 @@
     "삼성전자"
    ],
    "id": "28fcbaf7f225",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[반도체포커스] 삼성전자·SK하이닉스, 저전력 메모리 수요 늘어난다…엔비디아, 우주용 AI 서버 ‘카이버 갤럭시’ 공개",
@@ -82,7 +519,7 @@
     "삼성전자"
    ],
    "id": "57a159580cd3",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성 KODEX 200커버드콜액티브, 분배금 121원..삼성전자 배당 반영",
@@ -93,7 +530,7 @@
     "삼성전자"
    ],
    "id": "9545f9187dc3",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, TV 플러스에 숏폼 드라마·키즈 콘텐츠 확대",
@@ -159,6 +596,16 @@
    "summary": "[시사저널e=고명훈 기자] 삼성전자가 구글, 퀄컴과 협력해 개발한 첫 인공지능(AI) 안경을 선보이며 메타가 주도해 온 글로벌 스마트안경 시장에 도전장을 내민다. 디스플레이 없이 카메라와 마이크, 스피커를 이용해 사용하는 제품으로, 가격은 국내 기준 60만원대에 이를 것으로 예상된다.",
    "brief": "[시사저널e=고명훈 기자] 삼성전자가 구글, 퀄컴과 협력해 개발한 첫 인공지능(AI) 안경을 선보이며 메타가 주도해 온 글로벌 스마트안경 시장에 도전장을 내민다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "[산업계 동향] 삼성전자ㆍ고려아연ㆍ롯데이노베이트 (12.02)",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByVVdqOUdHNzdoSFVjaVJwVjlnRVRMc2gxbkhyeFBqaE5jTGRJMFhhWjJGUlMyT0dNV1NvU3JZNE5Bd1VaN0RBZ2pIakI1YVhuQzFZN1ZBbGlpbFRyRXlCWFhYMjhNM1V0RDNFd29aUQ?oc=5",
+   "source": "위클리오늘",
+   "published": "2026-12-02T02:24:54Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5680ab94255c"
   },
   {
    "title": "삼성전자·SK하이닉스, D램 가격 인상에 동반 성장…점유율 격차 축소",
@@ -458,6 +905,16 @@
    "summary": "삼성전자의 '5G O-RAN(개방형 무선 접속망) 무선 송수신 장비(O-RU)'가 2026년 TTA 시험인증대상 우수상을 수상했다. 5G 특화망은 기업·기관이 특정 공간에 독립적으로 구축해 쓰는 전용 5G 망으로, 외부와 분리된 보안 환경이 요구되는 분야에서 수요가 늘고 있다.",
    "brief": "삼성전자의 '5G O-RAN(개방형 무선 접속망) 무선 송수신 장비(O-RU)'가 2026년 TTA 시험인증대상 우수상을 수상했다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·아마존·퀄컴, 美 '태싯'에 전략적 투자",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSmNEeTlMdVJCQjJRVDhvS3E3T2NsYnhBZFliUjNQajlkX3VJSXdGcXJDN3k3X0tNeTBRRWt3UmFvcnZSbG1nN3FZWXh0NWdWdWhxeGdKOS0wU3dzZm1CZW9TXzgxTXVLQlE?oc=5",
+   "source": "뉴스웨이브",
+   "published": "2026-12-02T01:00:21Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "fc08edd54a1a"
   },
   {
    "title": "문형남 교수, 삼성전자· SK하이닉스 및 글로벌 빅테크 신간 2종 출간",
@@ -806,6 +1263,16 @@
    ],
    "id": "8ca1b8c154ef",
    "summaryTries": 1
+  },
+  {
+   "title": "[초점] 영업익 88% 급감한 삼성전자 DX…‘1만명 감축·대형 M&A’ 벼랑 끝 판갈이",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14YWxnNDI3MlBJczlkVlUzTUNMVHpTR3NDRHhwdUhGS1FrVXRlWEFycW1obzYxVDdPV0o4amZDdUM2enVVNjY1dmtmY29BMlN4TkxKM2JHRXpOV3lfR05zTm92RjBSUV9hTDNzNVdB?oc=5",
+   "source": "알파경제",
+   "published": "2026-12-01T23:47:48Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b351ce3f01b5"
   },
   {
    "title": "삼성전자 '삼성 TV 플러스', 숏폼 드라마 13편·어린이 콘텐츠 67편 추가",
