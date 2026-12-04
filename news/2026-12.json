@@ -2,6 +2,19 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "[세계의 지도자들] 리사 수의 AMD는 왜 삼성전자와 손잡았나…AI 반도체와 HBM4",
+   "link": "https://www.gangneungnews.kr/news/articleView.html?idxno=70730",
+   "source": "강릉뉴스",
+   "published": "2026-12-04T16:59:46Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "077d2fee0d58",
+   "summary": "AMD가 인공지능(AI) 가속기 시장에서 생산을 확대하면서 삼성전자와의 메모리 협력이 주목받고 있다.",
+   "brief": "AMD가 인공지능(AI) 가속기 시장에서 생산을 확대하면서 삼성전자와의 메모리 협력이 주목받고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "코스피 5.01% 급락 5,241…오픈AI 우려에 삼성전자·SK하이닉스 5%대 하락",
    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633552",
    "source": "CBC뉴스",
@@ -23,7 +36,7 @@
     "삼성전자"
    ],
    "id": "a8938ed87ea4",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[The Numbers] 18만8800원에 마감한 삼성전자…유안타는 왜 ‘69만원’을 고수했나",
@@ -63,6 +76,17 @@
    "summary": "한국무역협회와 산업통상부는 4일 서울 강남구 삼성동 코엑스에서 무역업계‧정부‧유관기관 관계자 등 1000여 명이 참석한 가운데 ‘제63회 무역의 날’ 기념식을 개최했다.",
    "brief": "한국무역협회와 산업통상부는 4일 서울 강남구 삼성동 코엑스에서 무역업계‧정부‧유관기관 관계자 등 1000여 명이 참석한 가운데 ‘제63회 무역의 날’ 기념식을 개최했다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "재명앤재용 #오늘뭐먹지 - 삼성전자편",
+   "link": "https://www.korea.kr/video/index.html?newsId=148975603&pageIndex=1&repCode_S=&pWise=mShorts",
+   "source": "대한민국 정책브리핑",
+   "published": "2026-12-04T10:33:23Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ac205e06e00d",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자·SK하이닉스 6%대 급락했는데…“AI 메모리 재고 열흘치밖에 없다”론에 반론",
