@@ -2,6 +2,208 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "[ET특징주] 오전까진 '불기둥', 오후되자 '털썩'…삼성전자·SK하이닉스 약세 전환",
+   "link": "https://www.etnews.com/20261204000185",
+   "source": "전자신문",
+   "published": "2026-12-04T04:18:21Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6d49f04ab8a8",
+   "summary": "미국발 반도체 훈풍에 장 초반 강세를 보였던 삼성전자와 SK하이닉스가 오후 들어 급격히 하락하고 있다. 챗GPT 개발사 오픈AI의 매출 부진 소식에 인공지능(AI) 산업의 수익성 우려가 재부각되면서 국내 증시 전반의 투자심리가 얼어붙은 것으로 풀이된다.",
+   "brief": "미국발 반도체 훈풍에 장 초반 강세를 보였던 삼성전자와 SK하이닉스가 오후 들어 급격히 하락하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "SKT, 삼성전자와 연말 갤럭시 체험 이벤트…고객 혜택 확대",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890401",
+   "source": "한스경제",
+   "published": "2026-12-04T04:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2abd853a7712",
+   "summary": "를 진행한다고 4일 밝혔다.",
+   "brief": "를 진행한다고 4일 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 3분기 글로벌 낸드 시장 1위…AI 수요에 매출 ‘역대 최대’",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02807686645675240&mediaCodeNo=257",
+   "source": "이데일리",
+   "published": "2026-12-04T03:51:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "318948628277",
+   "summary": "삼성전자가 올해 3분기 글로벌 낸드플래시 시장에서 출하량과 매출 기준 모두 1위를 지켰다. 인공지능(AI) 데이터센터 확대에 따른 고부가가치 제품 수요와 가격 상승에 힘입어 글로벌 낸드 시장 매출은 역대 분기 최고치를 기록했다.",
+   "brief": "삼성전자가 올해 3분기 글로벌 낸드플래시 시장에서 출하량과 매출 기준 모두 1위를 지켰다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "수출 1조 달러 시대 연 한국… 삼성전자 첫 ‘2000억불탑’ 수상",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82NDR6NEY4VDNnVHFvMFF0M1ZBSmJ2VG81NWg4eHNfclNkZXAyNmhmNld2TXNBcUNxRjEzRWp6bEZpV1pjbElndC1hNFU0aVAxb2pDczkyS3NzTEYzTHVEd3ktRG1YZFJPTHc?oc=5",
+   "source": "천지일보",
+   "published": "2026-12-04T03:30:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0d00ce89bbc3",
+   "summaryTries": 1
+  },
+  {
+   "title": "AI 메모리가 끌어올린 수출 1조달러…삼성전자 첫 '2000억불 탑'",
+   "link": "https://www.etnews.com/20261204000169",
+   "source": "전자신문",
+   "published": "2026-12-04T03:16:08Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9db0b626b960",
+   "summary": "인공지능(AI) 메모리 수요를 등에 업고 사상 처음 연간 수출 1조달러를 넘어선 뒤 맞은 첫 무역의 날, 정부가 '제품을 잘 파는 나라'를 넘어 '세계와 함께 성장하는 나라'로 무역 전략을 바꾸겠다고 밝혔다. 반도체에 쏠린 수출 구조를 다변화하고, 수출 성과가 지역과 중소기업, 일자리로 퍼지도록 하겠다는 구상이다.",
+   "brief": "인공지능(AI) 메모리 수요를 등에 업고 사상 처음 연간 수출 1조달러를 넘어선 뒤 맞은 첫 무역의 날, 정부가 '제품을 잘 파는 나라'를 넘어 '세계와 함께 성장하는 나라'로 무역 전략을 바꾸겠다고 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[이슈진단] 수출 1조달러 시대의 명과 암…삼성전자는 2000억불탑, 국민 80%는 “체감 못해”",
+   "link": "https://www.news33.net/news/articleView.html?idxno=119777",
+   "source": "창업일보",
+   "published": "2026-12-04T03:09:16Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "937005f0b5b2",
+   "summary": "대한민국이 사상 처음으로 연간 수출 1조달러 시대를 열었다. 1964년 수출 1억달러를 달성한 이후 62년 만에 이룬 성과다.",
+   "brief": "대한민국이 사상 처음으로 연간 수출 1조달러 시대를 열었다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 김태영 상무, 보통주 95주 신규 보고…소유비율 0.00%",
+   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403603",
+   "source": "파이낸스투데이",
+   "published": "2026-12-04T03:08:09Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "42e8eab75b1c",
+   "summary": "유가증권시장 상장사 삼성전자가 김태영 상무의 보통주 95주 보유 사실이 신규 보고됐다고 4일 공시했다. 이번 공시는 김 상무가 제출한 임원ㆍ주요주주 특정증권등 소유상황보고서에 따른 것이다.",
+   "brief": "유가증권시장 상장사 삼성전자가 김태영 상무의 보통주 95주 보유 사실이 신규 보고됐다고 4일 공시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자부터 코스맥스까지…수출 1조달러 시대 연 주역들[종합]",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EVlVQcUUxTk1lM2pXQ0pKcVdLYkpRb0xSbnF0bl9rbEFyYU5IZDdjQk80MlBwSVVqUmdYWklkbDd3Y0tPOVJzdEFSQQ?oc=5",
+   "source": "아이뉴스24",
+   "published": "2026-12-04T03:02:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "97f2fb3df73e",
+   "summaryTries": 1
+  },
+  {
+   "title": "씨앤지하이테크, 삼성전자와 425억4146만원 규모 반도체 제조장비 공급계약",
+   "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=720630",
+   "source": "디지털투데이",
+   "published": "2026-12-04T02:50:05Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5f50b1bc717a",
+   "summary": "계약금액은 확정 계약금액 425억4146만원으로 조건부 계약에는 해당하지 않으며, 부가가치세 별도 금액으로 기재됐다. 계약상대방인 삼성전자의 주요사업은 반도체 제조 및 판매이며, 2025년말 연결기준 최근 매출액은 333조6059억원으로 보고됐다.",
+   "brief": "계약금액은 확정 계약금액 425억4146만원으로 조건부 계약에는 해당하지 않으며, 부가가치세 별도 금액으로 기재됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "씨앤지하이테크, 삼성전자와 반도체 장비 425억 원 공급계약…매출액 대비 21.68%",
+   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403590",
+   "source": "파이낸스투데이",
+   "published": "2026-12-04T02:36:52Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0b504bd0c025",
+   "summary": "코스닥 상장사 씨앤지하이테크가 삼성전자와 425억 4,146만 원 규모의 반도체 제조장비 공급계약을 체결했다고 4일 공시했다. 계약금액은 부가가치세 별도 금액이며, 최근 매출액 대비 21.68%에 해당한다.",
+   "brief": "코스닥 상장사 씨앤지하이테크가 삼성전자와 425억 4,146만 원 규모의 반도체 제조장비 공급계약을 체결했다고 4일 공시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "전영현 삼성전자 대표이사에게 수츨의 탑 수여하는 이재명 대통령",
+   "link": "https://mobile.newsis.com/photo/NISI20261204_0021555812",
+   "source": "뉴시스",
+   "published": "2026-12-04T02:34:10Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c7632fa925f3",
+   "summary": "이재명 대통령이 4일 서울에서 열린 제63회 무역의 날 기념식에서 전영현 삼성전자 대표이사에게 2천억불 수출의 탑을 수여하고 있다.",
+   "brief": "이재명 대통령이 4일 서울에서 열린 제63회 무역의 날 기념식에서 전영현 삼성전자 대표이사에게 2천억불 수출의 탑을 수여하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "수출 1조달러 시대 개막…삼성전자 사상 첫 ‘2000억불 수출의 탑’",
+   "link": "https://m.ekn.kr/view.php?key=20261204020598825",
+   "source": "에너지경제신문",
+   "published": "2026-12-04T02:25:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "873498762cb2",
+   "summary": "우리나라가 사상 처음으로 연간 수출 1조달러를 달성한 가운데 삼성전자가 단일 기업 최초로 '2000억불 수출의 탑'을 수상한다. 반도체와 조선 등 주력 산업이 수출 성장을 견인한 가운데 전력기기와 K-뷰티, K-푸드 관련 기업들의 약진도 두드러졌다.",
+   "brief": "우리나라가 사상 처음으로 연간 수출 1조달러를 달성한 가운데 삼성전자가 단일 기업 최초로 '2000억불 수출의 탑'을 수상한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 '2000억불 수출의 탑'…SK하이닉스 강진수 금탑훈장",
+   "link": "https://vod.newspim.com/news/view/20261204000518",
+   "source": "뉴스핌",
+   "published": "2026-12-04T02:22:54Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c76e7c5fc7e1",
+   "summaryTries": 1
+  },
+  {
+   "title": "[공시 Pick] 테크윙, 삼성전자와 85억 규모 HBM 검사장비 공급계약에 1%대 상승",
+   "link": "https://www.news2day.co.kr/article/20261204500166",
+   "source": "뉴스투데이",
+   "published": "2026-12-04T02:19:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2bbc24fa7854",
+   "summary": "테크윙이 삼성전자와 고대역폭메모리(HBM) 검사장비 공급계약을 체결했다. 신규 수주에 따른 매출 확대 기대감이 투자심리를 뒷받침하면서 주가는 소폭 오름세를 보이고 있다.",
+   "brief": "테크윙이 삼성전자와 고대역폭메모리(HBM) 검사장비 공급계약을 체결했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 첫 ‘2000억弗 수출의 탑’…수출주역 1847개사 영예",
+   "link": "https://biz.heraldcorp.com/article/10959177",
+   "source": "헤럴드경제",
+   "published": "2026-12-04T02:15:42Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "830e7a1fc05e",
+   "summary": "삼성전자가 단일 기업 최초로 2000억달러 수출의 탑을 수상했다. 또 김재준 삼성전자 부사장과 강진수 SK하이닉스 등 7명이 최고 영예인 금탑산업훈장을 받았다.",
+   "brief": "삼성전자가 단일 기업 최초로 2000억달러 수출의 탑을 수상했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 “美 반도체 공장 11개 지을 땅 있다”…추가 투자 재확인",
+   "link": "https://biz.heraldcorp.com/article/10959163",
+   "source": "헤럴드경제",
+   "published": "2026-12-04T02:13:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2090ae1df0f0",
+   "summary": "삼성전자가 미국 내 파운드리(반도체 위탁생산) 수요 증가에 따라 추가 투자 가능성을 재차 시사했다.",
+   "brief": "삼성전자가 미국 내 파운드리(반도체 위탁생산) 수요 증가에 따라 추가 투자 가능성을 재차 시사했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "반도체 대장 두고 엇갈린 투심…SK하이닉스 담고 삼성전자 팔았다 [주식 초고수는 지금]",
    "link": "https://www.mk.co.kr/news/stock/12226046",
    "source": "매일경제",
@@ -28,6 +230,19 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성전자 2000억달러·SK하이닉스 700억달러…수출 1조달러 주역들",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316970",
+   "source": "스트레이트뉴스",
+   "published": "2026-12-04T02:03:56Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5b2e65a2122f",
+   "summary": "한국 수출이 연간 1조 달러를 돌파하는 과정에서 반도체 기업들이 핵심 동력으로 자리 잡았다. 삼성전자는 단일 기업으로는 처음 2000억 달러 수출의 탑을 받았고, SK하이닉스도 700억 달러 수출의 탑을 수상했다.",
+   "brief": "한국 수출이 연간 1조 달러를 돌파하는 과정에서 반도체 기업들이 핵심 동력으로 자리 잡았다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "SK텔레콤, 삼성전자와 갤럭시 체험 이벤트…최대 30만원 이용권·갤럭시 북 쏜다",
    "link": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012152",
    "source": "나눔경제뉴스",
@@ -49,7 +264,7 @@
     "삼성전자"
    ],
    "id": "3b3168a7fe49",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[속보]SK하이닉스 5%↑, 140만원대 회복…삼성전자도 3%↑",
@@ -99,7 +314,7 @@
     "삼성전자"
    ],
    "id": "7c6dfadb7653",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "이재명 대통령, 삼성전자에 ‘2천억달러 수출의 탑’ 포상",
@@ -110,18 +325,21 @@
     "삼성전자"
    ],
    "id": "cff8d9c7e15d",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "‘수출 1조 달러 시대’ 유공자에 628점 포상…삼성전자·SK하이닉스 부사장 금탑훈장",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54cFBZOE1id1F2UFcwMGVBV0NPM29hVWlTYkh6OUxVZlNpYVhlV0ZrVGJXX2lRZXlwaEcwaDY5a3F0eC1MazcwLU1hVG13MDJGeFJuME1DdkZjZEl2cENQQkJQVVJ4SkthS0lJNUVBdzJCdXpi?oc=5",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026120410182195941",
    "source": "부산일보",
    "published": "2026-12-04T01:51:11Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "f2839322d854",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "이재명 대통령이 4일 오전 서울 강남구 코엑스에서 열린 ‘제63회 무역의 날’ 기념식에서 축사를 하고 있다.",
+   "brief": "이재명 대통령이 4일 오전 서울 강남구 코엑스에서 열린 ‘제63회 무역의 날’ 기념식에서 축사를 하고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "SKT, 삼성전자와 갤럭시 체험 이벤트…\"연말 마케팅 강화\"",
@@ -132,7 +350,7 @@
     "삼성전자"
    ],
    "id": "a8210974383c",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 사상 첫 2000억 달러 수출의 탑…SK하이닉스 700억 달러",
@@ -145,6 +363,19 @@
    "id": "33cc5aab9df2",
    "summary": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. 출처 본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다.",
    "brief": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자는 1.3조 투자, 삼성D는 특허전쟁…中 CSOT와 복잡한 동거",
+   "link": "https://www.newskr.kr/news/articleView.html?idxno=108552",
+   "source": "센트럴경제",
+   "published": "2026-12-04T01:48:48Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "afedea49f5b5",
+   "summary": "[센트럴경제 = 박일한 기자] 삼성전자가 중국 디스플레이 업체 TCL 차이나스타(CSOT) 지분을 1조2718억2100만원에 인수하는 거래를 추진하는 가운데 삼성디스플레이가 미국 법원에 CSOT와 벌이고 있는 특허소송을 전면 중지해 달라고 요청했다. 중국 측이 제기한 소송은 물론 자신이 제기한 반소까지 포함됐다.",
+   "brief": "",
    "summaryBy": "lead"
   },
   {
@@ -208,7 +439,7 @@
     "삼성전자"
    ],
    "id": "5d10eacf2797",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 사상 첫 ‘2000억달러 수출의 탑’…SK하이닉스 700억달러",
@@ -219,7 +450,20 @@
     "삼성전자"
    ],
    "id": "2417fcdfe7f1",
-   "summaryTries": 1
+   "summaryTries": 2
+  },
+  {
+   "title": "[카드] SKT·삼성전자, 연말 갤럭시 체험 행사 열어",
+   "link": "https://www.newsprime.co.kr/news/article/?no=757836",
+   "source": "프라임경제",
+   "published": "2026-12-04T01:34:28Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2576c3e01c91",
+   "summary": ")를 이달 31일까지 진행한다고 4일 밝혔다.",
+   "brief": ")를 이달 31일까지 진행한다고 4일 밝혔다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "AI 반도체 다음은 뉴로모픽…삼성전자와 중소형 설계주 움직인다",
@@ -230,7 +474,7 @@
     "삼성전자"
    ],
    "id": "a2a60c3f75a5",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자가 지분 91.5% 소유한 ‘세메스’ 노동조합 출범식 예고",
@@ -255,6 +499,17 @@
     "삼성전자"
    ],
    "id": "2500a7365ba9",
+   "summaryTries": 2
+  },
+  {
+   "title": "수출 1조 달러 시대 개막...삼성전자, 사상 첫 '2000억불 탑' 수상",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321523",
+   "source": "월요신문",
+   "published": "2026-12-04T01:27:23Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "27c3edc95ae9",
    "summaryTries": 1
   },
   {
@@ -285,14 +540,17 @@
   },
   {
    "title": "대기업 장애인 고용, 삼성전자 '최다'",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KUlBqQWR5c3NvOWFSV0ZnQzMxSk80RkRpYWw0c0RlZGd2blF5ajZwWkc2U1E3ZnBCbk5VeVJ6QUJxcnY3S1pxWGRRa0VQMG5ic0d1WWdEa1lxb3U5MWtpczFmZTBPRkdkTFJXSw?oc=5",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=759608",
    "source": "ER 이코노믹리뷰",
    "published": "2026-12-04T01:25:46Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "c398e3d1d880",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "국내 대기업의 장애인 고용이 2년 연속 늘고 있는 가운데, 증가 폭은 절반 가까이 줄어든 것으로 나타났다. 대상은 공정거래위원회가 올해 지정한 자산 상위 50개 그룹 계열사 가운데 지난해 직원 수가 1000명을 넘는 256곳이다.",
+   "brief": "국내 대기업의 장애인 고용이 2년 연속 늘고 있는 가운데, 증가 폭은 절반 가까이 줄어든 것으로 나타났다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "SKT, 삼성전자와 연말 맞이 갤럭시 체험 행사 진행",
@@ -303,7 +561,7 @@
     "삼성전자"
    ],
    "id": "c4fed8abae3e",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 “美 반도체 공장 11개 지을 부지 있다”…추가 투자 의지 재확인",
@@ -314,7 +572,7 @@
     "삼성전자"
    ],
    "id": "20e9864a0b85",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 사상 첫 ‘2000억 달러 수출의 탑’… AI 반도체가 수출 견인",
@@ -325,7 +583,7 @@
     "삼성전자"
    ],
    "id": "32a4b0c82d4d",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "SK텔레콤, 삼성전자와 갤럭시 체험 이벤트…12월 31일까지",
@@ -336,7 +594,7 @@
     "삼성전자"
    ],
    "id": "4e1441732a42",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "글로벌사우스 공략하고 공급망 넓힌다…삼성전자·현대차·한화오션 '시선집중'",
@@ -347,7 +605,7 @@
     "삼성전자"
    ],
    "id": "cdf302fc450e",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "사상 첫 수출 1조 달러 시대 연 K-무역…삼성전자 2000억불 탑 영예",
@@ -371,7 +629,7 @@
     "삼성전자"
    ],
    "id": "3d56db465838",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "무협, 수출의 탑 1847곳 선정…삼성전자 첫 ‘2000억불’ 달성",
@@ -410,6 +668,19 @@
    "id": "6697c3d8dd75",
    "summary": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. 출처 본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다.",
    "brief": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "SKT, 삼성전자와 갤럭시 체험 이벤트…30만원 이용권 등 제공",
+   "link": "https://www.etnews.com/20261204000078",
+   "source": "전자신문",
+   "published": "2026-12-04T01:12:55Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b3662dba8457",
+   "summary": "를 이달 말까지 진행한다. 미션을 통해 갤럭시 핵심 기능을 체험하게 하고 단말 구매 이용권 등 경품을 제공한다.",
+   "brief": "를 이달 말까지 진행한다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -460,6 +731,17 @@
     "삼성전자"
    ],
    "id": "2773ee47cfcc",
+   "summaryTries": 2
+  },
+  {
+   "title": "수출 1조달러 시대 열었다…삼성전자, 사상 첫 '2000억불탑'",
+   "link": "https://busan.fnnews.com/news/202612041003013726",
+   "source": "부산파이낸셜뉴스",
+   "published": "2026-12-04T01:05:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6d8939f43003",
    "summaryTries": 1
   },
   {
@@ -471,7 +753,17 @@
     "삼성전자"
    ],
    "id": "bb142caa08bb",
-   "summaryTries": 1
+   "summaryTries": 2
+  },
+  {
+   "title": "[특징주] SK하이닉스, 미국 반도체 훈풍에 6%대 강세…삼성전자도 21만원선 회복 시도",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PNnFHY1gwc3F4dVp4SzBOODhyRFJ0WmVhWGtzX2lWNVNDblE5MUFmcEVCSFVWYnUtbUR2SnhPRlBoZUc0LXJ5aVplanI4YV9fWjVYMFg5NlM3LTBLdUlmMEtGWjJHeVhUcnZ0Ng?oc=5",
+   "source": "센머니",
+   "published": "2026-12-04T01:02:27Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "269ee89af53f"
   },
   {
    "title": "수출 1조달러 시대 연 무역인 628명 포상 … 삼성전자 '2000억불 탑'",
@@ -525,6 +817,16 @@
     "삼성전자"
    ],
    "id": "eff859a483ba"
+  },
+  {
+   "title": "갤럭시 기본 앱으로 게임 친구와 대화한다… 삼성전자·넥슨, 새 서비스 '플레이커넥트' 첫 공개",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XcGJHU0lUUl9rOWNXUnpRanZ3M1Rac2VsejR5bm5EZGZaYlctd2kxU0x3TVpaRF9sM0VMYmpjMUxSWFRzbVVnWlJ6ZzFnOTgzLURaS1I0dEFaeW9TQlNvektJV1hVTTTSAWtBVV95cUxNNngtNWxYckZtY0ljZ0l0UGRjdnpfWjlRbWtyenVvNzZ4U283Z0VxQXBHZWtpRndRanBMYm1fWnNhZlVkV1A3QUJ3Z2VqWDhaRjJ0a0tGc3k5MzBsUmZOZEJsQTZXcW9zRG02UQ?oc=5",
+   "source": "에이빙",
+   "published": "2026-12-04T00:52:26Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9a38d217384a"
   },
   {
    "title": "[특징주] 삼성전자·SK하이닉스 4~6%↑⋯골드만삭스發 반도체 훈풍",
@@ -607,6 +909,16 @@
    "id": "7ee3e37fabb1"
   },
   {
+   "title": "삼성전자, 4나노 광엔진 구현…반도체 삼국지 ‘빛의 전쟁’",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OY1dZRGEwNnp1ellWWFF3eEN3bGhsZlBEWmhILUVsOGJLWm5rcDJ0WnVxcWdPNlpsRkZWd0xxU3Izc3VPRzdvWWZidGdFbFJmTzdJT25aQXhUTVk4dWFYZEg1aXVNRFRNNlE?oc=5",
+   "source": "OBC 뉴스",
+   "published": "2026-12-04T00:38:35Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "89daaa4247ab"
+  },
+  {
    "title": "[특징주] 삼성전자·SK하이닉스, 미국 반도체주 랠리.. '강세'",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdzk5RFBGOVltRTR0dFJrY1dGUVNXRGJHRHRDbU1yM2NMdVVoSm94MGVUQnRMQ01OYnpnSnE2LVRVODhrX2tueTdKSi1fa3NNNEVGQk9wbmxTcEs4Ry1JNjVIVXN5REhLQzM1U3p4anI0QVQ0T2hXXy14X1NxY1dpRkJmS1ZpNkEz?oc=5",
    "source": "글로벌이코노믹",
@@ -685,6 +997,16 @@
     "삼성전자"
    ],
    "id": "d46e2f125889"
+  },
+  {
+   "title": "SKT, 삼성전자와 갤럭시 체험 이벤트…연말 고객 혜택 강화",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16ZGEyR1NLVm0yRkpzajc5OE0zN2V2eUJqRlRpOHNqc1g0ZUExRjFISFRDb1loLS1XbEVTcWl4b3R5RzR6U1JOd19YbFdFbDM5Y3J3WEdNWmc5N0dm?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-04T00:22:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c45b1c64cefd"
   },
   {
    "title": "SKT·삼성전자, 연말 갤럭시 체험 행사…30만원 구매권 쏜다",
