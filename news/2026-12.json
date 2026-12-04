@@ -2,6 +2,43 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "코스피 급락에 뉴욕증시 흔들.. 삼성전자·SK하이닉스 안갯속으로",
+   "link": "http://www.gdaily.kr/bbs/board.php?bo_table=news&wr_id=23258",
+   "source": "지데일리",
+   "published": "2026-12-04T22:23:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "94df7d452b11",
+   "summary": "인공지능(AI)이 끌어올린 증시의 질주가 수익성이라는 현실의 벽에 부딪혔다. 막대한 자금을 쏟아부으며 미래 성장성을 선반영했던 AI 산업에서 매출 둔화와 투자 회수에 대한 우려가 잇따르자 글로벌 증시가 일제히 흔들렸다.",
+   "brief": "인공지능(AI)이 끌어올린 증시의 질주가 수익성이라는 현실의 벽에 부딪혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 美 냉각시스템 업체 20조원 인수 임박…한국 기업 역대 최대",
+   "link": "https://www.4th.kr/news/articleView.html?idxno=2123488",
+   "source": "포쓰저널",
+   "published": "2026-12-04T22:19:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "52e81eb9ec33",
+   "summaryTries": 1
+  },
+  {
+   "title": "\"삼성전자, 美 냉각업체 모덱서스 20조원 인수 막바지\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205012700009",
+   "source": "연합뉴스",
+   "published": "2026-12-04T22:16:45Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "50bdad408d78",
+   "summary": "삼성전자가 미국 데이터센터 냉각시스템 업체 모덱서스 솔루션스(Modexus Solutions)를 약 150억달러(약 19조8천억원)에 인수하기 위한 막바지 협상을 진행 중이라고 블룸버그 통신이 복수의 소식통을 인용해 4일(현지시간) 보도했다. 거래가 성사되면 삼성전자의 인수합병(M&A)으로는 2017년 하만(80억달러) 인수를 넘어 사상 최대 규모가 된다.",
+   "brief": "",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자·SK하이닉스 주주들 불안한 주말…美서 터진 또 하나의 악재, 월요일 증시는",
    "link": "https://www.daily25news.com/news/articleView.html?idxno=9834",
    "source": "데일리25",
@@ -10,7 +47,7 @@
     "삼성전자"
    ],
    "id": "6094d201caf4",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "Modexus Solutions, 삼성전자 인수 임박 보도에 토요일 오전 시간외 64.9% 급등",
@@ -21,7 +58,7 @@
     "삼성전자"
    ],
    "id": "3275a3cc50d4",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "Modexus 주가, 삼성전자 150억 달러 인수설에 62% 급등",
@@ -32,7 +69,7 @@
     "삼성전자"
    ],
    "id": "cae9befdbd6a",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[세계의 지도자들] 리사 수의 AMD는 왜 삼성전자와 손잡았나…AI 반도체와 HBM4",
