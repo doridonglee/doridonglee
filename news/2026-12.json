@@ -2,6 +2,54 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자, 美 데이터센터 냉각 업체 모덱서스 150억달러에 인수 임박",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720879",
+   "source": "디지털투데이",
+   "published": "2026-12-05T11:49:45Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6e98d0a216cb",
+   "summary": "보도에 따르면 인수 발표는 이르면 다음 주 나올 수 있다. 인수가 150억달러는 모덱서스 4일 종가 기준 시가총액 약 76억달러보다 두 배 가량 많은 수준이다.",
+   "brief": "보도에 따르면 인수 발표는 이르면 다음 주 나올 수 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 AI 메모리로 수출 2000억달러 첫 돌파, 국내 기업 최초",
+   "link": "http://www.jemin.com/news/articleView.html?idxno=850132",
+   "source": "제민일보",
+   "published": "2026-12-05T11:10:22Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2bc99ef4ca26",
+   "summary": "한국 수출 역사에 새 기록을 남긴 곳은 국내 기업 중 처음으로 수출액 2000억달러를 넘어선 삼성전자다. 제63회 무역의 날 기념식이 전날 서울 코엑스에서 개최된 가운데 삼성전자는 5일 2000억불 수출의 탑을 받았다고 산업통상부가 밝혔다.",
+   "brief": "한국 수출 역사에 새 기록을 남긴 곳은 국내 기업 중 처음으로 수출액 2000억달러를 넘어선 삼성전자다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "역대 최대 빅딜 나선 삼성전자, 美 데이터센터 냉각업체 인수 추진",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=850128",
+   "source": "제민일보",
+   "published": "2026-12-05T11:07:36Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "117561fa03a8",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 美 냉각업체 모덱서스 인수 협상 마무리 단계…역대 최대 M&A 초읽기",
+   "link": "https://www.stvnews.kr/news/articleView.html?idxno=16861",
+   "source": "서울STV뉴스",
+   "published": "2026-12-05T10:54:42Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e0b56d955d02",
+   "summaryTries": 1
+  },
+  {
    "title": "삼성전자, AI 데이터센터 냉각업체 20조원 인수 막바지 협상",
    "link": "https://www.aitimes.com/news/articleView.html?idxno=218144",
    "source": "AI타임스",
@@ -245,6 +293,17 @@
    "summary": "[뉴스토마토 이명신 기자] 삼성전자(005930)가 미국 데이터센터 냉각시스템 업체 모덱서스 솔루션스(Modexus Solutions) 인수를 위한 막바지 협상을 진행 중인 것으로 알려졌습니다. 지난해 독일 공조업체 플랙트그룹에 이어 북미 냉각 기업까지 품으며 인공지능(AI) 데이터센터 냉각 시장 공략에 속도를 내는 모습입니다.",
    "brief": "[뉴스토마토 이명신 기자] 삼성전자(005930)가 미국 데이터센터 냉각시스템 업체 모덱서스 솔루션스(Modexus Solutions) 인수를 위한 막바지 협상을 진행 중인 것으로 알려졌습니다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 美 데이터센터 냉각기업 19조원 인수 추진…역대 최대 M&A 되나",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090195",
+   "source": "전남일보|진일보",
+   "published": "2026-12-05T02:16:18Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c360748dae9b",
+   "summaryTries": 1
   },
   {
    "title": "[속보] 삼성전자 '역대 최대' 승부수...\"모덱서스 인수 임박\"",
