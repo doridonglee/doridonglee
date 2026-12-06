@@ -2,6 +2,29 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "DS 초기업 vs DX 동행·전삼노…삼성전자 노조 '반도체 성과급' 둘러싼 대립 본격화",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305232",
+   "source": "파이낸셜포스트",
+   "published": "2026-12-06T10:36:05Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "2857defd2a2f",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 노조, 반도체 성과급 합의 뒤집기…DS·DX 갈등 노조 재편으로 번져",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WWkNWZXQ0a21DTmpDWlBqZlJvY01ObDdheExfVk1QMnBUMzFUcGxmemdWbEhwb1F1SDlKenJtVTdWMHlpakFqb1RGR3B5UWRqenhMLXFfQnMtbE1GMFJOTzlXaFZlVHJmeFZuZWJB?oc=5",
+   "source": "뉴스인사이드",
+   "published": "2026-12-06T10:23:05Z",
+   "keywords": [
+    "삼성전자 노동조합"
+   ],
+   "id": "c0a070e63b29",
+   "summaryTries": 1
+  },
+  {
    "title": "[심층분석] 삼성전자·넥슨, 게임 계정의 스마트폰 플랫폼화…갤럭시 생태계 확장 전략의 실체",
    "link": "https://www.newsvalue.kr/news/articleView.html?idxno=25201",
    "source": "뉴스밸류",
@@ -51,6 +74,19 @@
    "id": "4ac4d774474b",
    "summary": "태블릿은 문서 작업부터 영상 시청까지 다양한 용도로 활용되는 디지털 기기다. 삼성전자 갤럭시탭 S10 플러스 모델은 256GB와 512GB 용량 옵션을 갖추고 있으며, 문스톤 그레이 색상으로 출시되었다.",
    "brief": "태블릿은 문서 작업부터 영상 시청까지 다양한 용도로 활용되는 디지털 기기다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "DS 성과급 추인 거절…전삼노, DX 위주 노조로 전환 선언",
+   "link": "https://www.segyebiz.com/newsView/20261206508646",
+   "source": "세계비즈",
+   "published": "2026-12-06T07:56:52Z",
+   "keywords": [
+    "삼성전자 노동조합"
+   ],
+   "id": "443d5442a40b",
+   "summary": "전국삼성전자노동조합(전삼노)이 내년 초 지급하기로 한 반도체 부문 특별경영성과급을 전면 부정하고 법적 대응에 나서기로 했다. 성과급을 둔 반도체와 비반도체 간 노노 갈등이 더욱 심화할 것으로 예상된다.",
+   "brief": "전국삼성전자노동조합(전삼노)이 내년 초 지급하기로 한 반도체 부문 특별경영성과급을 전면 부정하고 법적 대응에 나서기로 했다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -358,7 +394,7 @@
     "삼성전자 노동조합"
    ],
    "id": "73b57b241d10",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자·LG CNS 등 中企 AI전환 지원...\"과제당 최대 18억원\"",
