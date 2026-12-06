@@ -2,6 +2,19 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼전 전삼노, ‘반도체 성과급 저지’ 법적 대응",
+   "link": "https://www.khan.co.kr/article/202612062026035",
+   "source": "경향신문",
+   "published": "2026-12-06T11:26:00Z",
+   "keywords": [
+    "삼성전자 노동조합"
+   ],
+   "id": "944a470d841b",
+   "summary": "삼성전자 전국삼성전자노동조합이 내년 초로 예정된 반도체 부문 특별경영성과급 지급을 막기 위해 법적 대응에 나선다. 삼성전자 노사는 지난 5월 사업성과의 10.5%를 재원으로 반도체 부문 특별경영성과급을 신설하기로 합의했다.",
+   "brief": "삼성전자 전국삼성전자노동조합이 내년 초로 예정된 반도체 부문 특별경영성과급 지급을 막기 위해 법적 대응에 나선다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "DS 초기업 vs DX 동행·전삼노…삼성전자 노조 '반도체 성과급' 둘러싼 대립 본격화",
    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305232",
    "source": "파이낸셜포스트",
@@ -11,18 +24,21 @@
     "삼성전자 노동조합"
    ],
    "id": "2857defd2a2f",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 노조, 반도체 성과급 합의 뒤집기…DS·DX 갈등 노조 재편으로 번져",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WWkNWZXQ0a21DTmpDWlBqZlJvY01ObDdheExfVk1QMnBUMzFUcGxmemdWbEhwb1F1SDlKenJtVTdWMHlpakFqb1RGR3B5UWRqenhMLXFfQnMtbE1GMFJOTzlXaFZlVHJmeFZuZWJB?oc=5",
+   "link": "https://www.newsinside.kr/news/articleView.html?idxno=5065509",
    "source": "뉴스인사이드",
    "published": "2026-12-06T10:23:05Z",
    "keywords": [
     "삼성전자 노동조합"
    ],
    "id": "c0a070e63b29",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자 반도체(DS) 부문과 완제품(DX) 부문 사이의 성과급 갈등이 노동조합 내부의 조직 재편과 법적 분쟁으로 확산하고 있다.",
+   "brief": "삼성전자 반도체(DS) 부문과 완제품(DX) 부문 사이의 성과급 갈등이 노동조합 내부의 조직 재편과 법적 분쟁으로 확산하고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[심층분석] 삼성전자·넥슨, 게임 계정의 스마트폰 플랫폼화…갤럭시 생태계 확장 전략의 실체",
@@ -35,6 +51,19 @@
    "id": "0a700c7a51c3",
    "summary": "삼성전자와 넥슨이 게임 계정을 스마트폰 운영체제의 기본 서비스와 연결하는 새로운 사업 모델을 제시했다.",
    "brief": "삼성전자와 넥슨이 게임 계정을 스마트폰 운영체제의 기본 서비스와 연결하는 새로운 사업 모델을 제시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "코스피 반전 나오나.. 삼성전자·SK하이닉스 반등 시험대",
+   "link": "http://gdaily.kr/bbs/board.php?bo_table=news&wr_id=23291",
+   "source": "지데일리",
+   "published": "2026-12-06T09:28:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8b7107d3e8b7",
+   "summary": "코스피가 5500선을 돌파하며 거침없는 상승세를 보이다 하루 만에 5% 넘게 무너졌다. 인공지능(AI) 산업의 성장 기대와 반도체주 강세가 끌어올린 증시가 오픈AI의 수익성 논란과 미국 고용 악화라는 암초를 만난 것이다.",
+   "brief": "코스피가 5500선을 돌파하며 거침없는 상승세를 보이다 하루 만에 5% 넘게 무너졌다는 기사",
    "summaryBy": "lead"
   },
   {
