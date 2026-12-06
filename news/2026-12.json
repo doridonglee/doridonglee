@@ -2,15 +2,31 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "[Tech&]﻿갤럭시 경험은 나누고, 고객 혜택은 더하는 삼성전자 ‘갤럭시 연말 페스타’",
+   "link": "https://www.donga.com/news/Economy/article/all/20261206/135128150/1",
+   "source": "동아일보",
+   "published": "2026-12-06T15:30:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "98605afdab7f",
+   "summary": "한 해를 마무리하는 연말은 새로운 스마트폰으로 일상에 변화를 주거나, 소중한 이들을 위한 선물을 준비하는 시기다. 특히 대학수학능력시험을 마친 수험생에게는 새로운 출발을 앞둔 중요한 시기이기도 하다.",
+   "brief": "한 해를 마무리하는 연말은 새로운 스마트폰으로 일상에 변화를 주거나, 소중한 이들을 위한 선물을 준비하는 시기다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "워트, 삼성전자와 THC 공급계약…매출 대비 7.82%",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ld09FV2RwYnlBWFN0SU5PT0JZVmNzLTBOSTBKZWZjbmVWM09FZUk1WUNTejVQT0cwMDEzcDZKaWlQc0lrWS05VlhFRmxFdUd6TEtLRUtZRXkyQnh4a1RXUHphVjZndw?oc=5",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=417580",
    "source": "비건뉴스",
    "published": "2026-12-06T13:32:31Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "aeff14cf0f54",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "워트(396470)는 삼성전자와 11억9000만원 규모의 초정밀항온항습제어장치(THC) 공급계약을 체결했다고 4일 공시했다. 공급 지역은 기흥·화성사업장이다.",
+   "brief": "워트(396470)는 삼성전자와 11억9000만원 규모의 초정밀항온항습제어장치(THC) 공급계약을 체결했다고 4일 공시했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "중기중앙회, AX선도모델 구축사업 도입기업 모집…삼성전자·LG CNS·메가존 참여",
@@ -271,7 +287,7 @@
     "삼성전자 노동조합"
    ],
    "id": "d55b99542c6a",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "전삼노, DS 특별성과급 재협상 요구…삼성전자 노노갈등 심화",
