@@ -2,6 +2,30 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "워트, 삼성전자와 THC 공급계약…매출 대비 7.82%",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ld09FV2RwYnlBWFN0SU5PT0JZVmNzLTBOSTBKZWZjbmVWM09FZUk1WUNTejVQT0cwMDEzcDZKaWlQc0lrWS05VlhFRmxFdUd6TEtLRUtZRXkyQnh4a1RXUHphVjZndw?oc=5",
+   "source": "비건뉴스",
+   "published": "2026-12-06T13:32:31Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "aeff14cf0f54",
+   "summaryTries": 1
+  },
+  {
+   "title": "중기중앙회, AX선도모델 구축사업 도입기업 모집…삼성전자·LG CNS·메가존 참여",
+   "link": "https://www.etnews.com/20261206000115",
+   "source": "전자신문",
+   "published": "2026-12-06T13:04:53Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "92ff081d514b",
+   "summary": "중소기업중앙회가 삼성전자, LG CNS, 메가존과 함께 '2027년 상생형 AX선도모델 구축사업'에 참여할 도입기업을 내년 6월까지 모집한다고 밝혔다. 접수는 12월 7일부터 내년 1월 6일까지다.",
+   "brief": "중소기업중앙회가 삼성전자, LG CNS, 메가존과 함께 '2027년 상생형 AX선도모델 구축사업'에 참여할 도입기업을 내년 6월까지 모집한다고 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자 주간 9700원 올라…상승률 5.42%",
    "link": "https://www.vegannews.co.kr/news/article.html?no=417553",
    "source": "비건뉴스",
@@ -236,6 +260,18 @@
    ],
    "id": "fd3f4e6210c5",
    "summaryTries": 2
+  },
+  {
+   "title": "전삼노 '반도체 성과급' 거부…삼성전자 노조 둘로 갈려",
+   "link": "https://www.jabon.co.kr/news/articleView.html?idxno=9724",
+   "source": "자본시장뉴스",
+   "published": "2026-12-06T06:48:01Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "d55b99542c6a",
+   "summaryTries": 1
   },
   {
    "title": "전삼노, DS 특별성과급 재협상 요구…삼성전자 노노갈등 심화",
@@ -552,7 +588,7 @@
     "삼성전자 노동조합"
    ],
    "id": "84c79bd27991",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스와 인수 협상",
@@ -600,6 +636,19 @@
    "id": "b525cad9d034",
    "summary": "삼성전자 QLED 4K 75와 LG전자 QNED 75는 각각 제조사가 지향하는 화질 구현 방식과 생태계를 바탕으로 선택지를 구성하고 있다. 이번 가이드에서는 두 제품의 상품명에 명시된 주요 사양과 표시 가격 등을 중심으로 차이점을 정리하여 구매 결정에 도움을 주고자 한다.",
    "brief": "삼성전자 QLED 4K 75와 LG전자 QNED 75는 각각 제조사가 지향하는 화질 구현 방식과 생태계를 바탕으로 선택지를 구성하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "중소기업중앙회 AX 선도모델 43곳 모집…35곳은 삼성전자와",
+   "link": "https://www.smedaily.co.kr/news/articleView.html?idxno=367113",
+   "source": "중소기업신문",
+   "published": "2026-12-06T03:11:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "dc03d123dda2",
+   "summary": "중소기업중앙회가 삼성전자·LG CNS·메가존과 함께 제조 현장에 인공지능 전환(AX)을 적용할 도입기업 43곳 안팎을 7일부터 내년 1월 6일까지 모집한다. 상생기관별 배정은 삼성전자 35곳, 메가존 5곳, LG CNS 3곳이다.",
+   "brief": "중소기업중앙회가 삼성전자·LG CNS·메가존과 함께 제조 현장에 인공지능 전환(AX)을 적용할 도입기업 43곳 안팎을 7일부터 내년 1월 6일까지 모집한다는 기사",
    "summaryBy": "lead"
   },
   {
