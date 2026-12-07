@@ -2,6 +2,428 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자 한정훈 상무, 보통주 1,150주 신규 보고…지분율 0.00%",
+   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404366",
+   "source": "파이낸스투데이",
+   "published": "2026-12-07T08:38:14Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c537f168385f",
+   "summary": "유가증권시장 상장사 삼성전자가 한정훈 상무의 보통주 1,150주 소유 현황이 신규 보고됐다고 7일 공시했다. 한 상무가 제출한 임원ㆍ주요주주 특정증권등 소유상황보고서에 따른 것으로, 보고된 소유비율은 0.00%다.",
+   "brief": "유가증권시장 상장사 삼성전자가 한정훈 상무의 보통주 1,150주 소유 현황이 신규 보고됐다고 7일 공시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 하만 넘어 20조 원 M&A…AI 반도체에서 데이터센터 인프라로 확장",
+   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750179",
+   "source": "폴리뉴스 Polinews",
+   "published": "2026-12-07T08:19:30Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3a9dea6bb5d1",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 중동·아프리카 스마트폰 시장 침체에도 점유율 확대",
+   "link": "http://www.inews24.com/view/2034785",
+   "source": "아이뉴스24",
+   "published": "2026-12-07T08:10:52Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2a89a236025c",
+   "summary": "메모리 공급난으로 중동·아프리카(MEA) 스마트폰 시장이 역대 최대 감소폭을 기록한 가운데 삼성전자가 출하량 감소를 최소화하며 시장 지배력을 확대했다. 7일 카운터포인트리서치에 따르면 올해 3분기 중동·아프리카 스마트폰 출하량은 전년 동기 대비 25% 감소했다.",
+   "brief": "메모리 공급난으로 중동·아프리카(MEA) 스마트폰 시장이 역대 최대 감소폭을 기록한 가운데 삼성전자가 출하량 감소를 최소화하며 시장 지배력을 확대했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "중국 CXMT HBM3E '수율 40%' 경제성 이미 확보, 삼성전자·SK하이닉스 독과점 수성 쉽지 않다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wVnM3emJVVzRma3J4cGlvUlFkbTU4d2dVNTdISjV1NjdOcFpxS1JXM2VYQ3VselpJSndob3RpZFVaRUVvLTRTb0VxVXJYUGtoSXVfSFlpZ2RrZ0pwcVdRZWxzdWJzNmszcUNTOFBMU2pFSkU?oc=5",
+   "source": "비즈니스포스트",
+   "published": "2026-12-07T08:09:59Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e09060756f9f",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 중동·아프리카 스마트폰 점유율 34%...메모리 위기 속 입지 강화",
+   "link": "https://www.m-economynews.com/news/article.html?no=74089",
+   "source": "M이코노미뉴스",
+   "published": "2026-12-07T08:04:50Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a57ac7ec052f",
+   "summary": "글로벌 메모리 공급 위기로 중동·아프리카(MEA) 스마트폰 시장이 역대 최대 낙폭을 기록한 가운데 삼성전자가 안정적인 부품 공급망과 제품 경쟁력을 바탕으로 시장 지배력을 확대했다. 7일 시장조사업체 카운터포인트리서치에 따르면 올해 3분기 중동·아프리카 스마트폰 출하량은 전년 동기 대비 25% 감소하며 역대 최대 하락 폭을 기록했다.",
+   "brief": "글로벌 메모리 공급 위기로 중동·아프리카(MEA) 스마트폰 시장이 역대 최대 낙폭을 기록한 가운데 삼성전자가 안정적인 부품 공급망과 제품 경쟁력을 바탕으로 시장 지배력을 확대했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 아이멕·ASML과 차세대 노광장비 18나노 배선 검증",
+   "link": "https://www.etnews.com/20261207000270",
+   "source": "전자신문",
+   "published": "2026-12-07T08:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "604ac7185f85",
+   "summary": "삼성전자가 벨기에 반도체연구소 아이멕(imec), 네덜란드 ASML, 미국 램리서치와 함께 차세대 노광장비 '하이NA 극자외선(EUV)'으로 18나노미터(㎚) 간격 배선을 한 번의 노광으로 구현하는 데 성공했다.",
+   "brief": "삼성전자가 벨기에 반도체연구소 아이멕(imec), 네덜란드 ASML, 미국 램리서치와 함께 차세대 노광장비 '하이NA 극자외선(EUV)'으로 18나노미터(㎚) 간격 배선을 한 번의 노광으로 구현하는 데 성공했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "트럼프 압박에 TSMC·마이크론 '굴복'···삼성전자, 美 입지 위축 우려",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645137",
+   "source": "서울파이낸스",
+   "published": "2026-12-07T08:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b61da6346bc4",
+   "summary": "TSMC와 마이크론이 미국 내에서 공격적인 투자에 나서면서 삼성전자에게 압박으로 작용하고 있다.",
+   "brief": "TSMC와 마이크론이 미국 내에서 공격적인 투자에 나서면서 삼성전자에게 압박으로 작용하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "“삼성전자 감사합니다”…美 냉각업체 주가 한 달 만에 두 배",
+   "link": "https://www.ekn.kr/web/view.php?key=20261207021029811",
+   "source": "에너지경제신문",
+   "published": "2026-12-07T07:57:49Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8e79b7d4b797",
+   "summary": "삼성전자가 미국 데이터센터용 냉각시스템 제조업체 모덱서스 솔루션스(이하 모덱서스)를 인수하기 위한 협상을 이어가고 있는 것으로 알려졌다.",
+   "brief": "삼성전자가 미국 데이터센터용 냉각시스템 제조업체 모덱서스 솔루션스(이하 모덱서스)를 인수하기 위한 협상을 이어가고 있는 것으로 알려졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 20조 美 데이터센터 냉각업체 인수설…\"미확정\" [공시pick]",
+   "link": "https://m.joseilbo.com/news/view.htm?newsid=581271&class2=&class=3",
+   "source": "조세일보",
+   "published": "2026-12-07T07:51:36Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1a025711c9e4",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자·SK하이닉스 이틀째 하락…AI 성장 우려에 반등 실패",
+   "link": "https://www.sankyungtoday.com/news/articleView.html?idxno=64667",
+   "source": "산경투데이",
+   "published": "2026-12-07T07:51:33Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6b7b58623050",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 전삼노 성과급 재협상 요구 거부…\"기존 합의 유효\"",
+   "link": "http://www.inews24.com/view/2034770",
+   "source": "아이뉴스24",
+   "published": "2026-12-07T07:48:42Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "6a60f872f787",
+   "summary": "삼성전자가 전국삼성전자노동조합(전삼노)의 디바이스솔루션(DS)부문 특별경영성과급 재협상 요구를 공식 거부했다. 7일 업계에 따르면 삼성전자는 이날 전삼노에 공문을 보내 기존 노사 합의가 유효하며 재협상 요구에 응하지 않겠다는 입장을 전달했다.",
+   "brief": "삼성전자가 전국삼성전자노동조합(전삼노)의 디바이스솔루션(DS)부문 특별경영성과급 재협상 요구를 공식 거부했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "중동·아프리카 스마트폰 3대 중 1대는 삼성전자…점유율 상승",
+   "link": "https://www.yna.co.kr/view/AKR20261207130600017",
+   "source": "연합뉴스",
+   "published": "2026-12-07T07:37:05Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5754ff063d99",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 하만 넘어선 초대형 인수…AI 인프라 영토 확장",
+   "link": "https://www.dhdaily.co.kr/news/articleView.html?idxno=30240",
+   "source": "대한데일리",
+   "published": "2026-12-07T07:34:37Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e258d8f42843",
+   "summary": "삼성전자가 미국 데이터센터 냉각 전문업체 모덱서스 솔루션즈(Modexus Solutions) 인수를 추진한다. 역대 최대 규모의 인수합병(M&A)이다.",
+   "brief": "삼성전자가 미국 데이터센터 냉각 전문업체 모덱서스 솔루션즈(Modexus Solutions) 인수를 추진한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 美 데이터센터 냉각업체 인수설에 \"확정된 사항 없다\"",
+   "link": "http://www.inews24.com/view/2034755",
+   "source": "아이뉴스24",
+   "published": "2026-12-07T07:33:48Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "78ab9de736b2",
+   "summary": "삼성전자가 미국 데이터센터 냉각업체 인수 추진 보도와 관련해 아직 확정된 사항이 없다는 입장을 밝혔다. 삼성전자는 7일 한국거래소의 조회공시 요구에 \"아직 확정된 사항은 없다\"며 \"구체적인 내용 확정되는 시점 혹은 1개월 이내 재공시하겠다\"고 답변했다.",
+   "brief": "삼성전자가 미국 데이터센터 냉각업체 인수 추진 보도와 관련해 아직 확정된 사항이 없다는 입장을 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 150억 달러 인수설에 Modexus 야간거래서 53% 급등",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qVE9UdFo2SGsxMEdvRlV0UDNRdHdUQy1Lc1Z4dlVJX3dJYzhwdzBqVmlnMzNYdU1obUtQNlhlR0ZJUUk3WUpPd05vS3NhaTlreDlfVTAyd3pTeVc3M0JwZ1Z4VU5HT0RMdTA3c3hmWnA?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-07T07:33:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "aeb4db3f709a",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 \"전삼노 추인 거절, 효력 없다\"… 반도체 특별성과급 재협상 거부",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=330270",
+   "source": "더퍼블릭",
+   "published": "2026-12-07T07:29:35Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "5f3ded48e88f",
+   "summary": "[더퍼블릭=양원모 기자] 삼성전자가 반도체(DS) 부문 특별경영성과급을 다시 협상하자는 전국삼성전자노동조합(이하 전삼노)의 요구를 공식 거부했다.",
+   "brief": "[더퍼블릭=양원모 기자] 삼성전자가 반도체(DS) 부문 특별경영성과급을 다시 협상하자는 전국삼성전자노동조합(이하 전삼노)의 요구를 공식 거부했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 인수 협상 보도에 Modexus 주가 50% 넘게 급등",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aWC01eGx6Y3Fyb1dTaXVRSnIzUGh4ODBBUWZyZWpZbmtXN2hsa2w4b08xNDYtZ0VGVnJSVzJPbDdZcVhYYUhhNmo5cEtEVWhaWVI3U243M05CRF9sLVJDSDZGZmFXZ0dTcFk4WExJUDU?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-07T07:21:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "098c3adb162b",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 평택·온양, SK하이닉스 용인…반도체 메가투자 본궤도에 '실전 양산' 조직 정비",
+   "link": "https://www.newsis.com/view/NISX20261207_0003898986",
+   "source": "뉴시스",
+   "published": "2026-12-07T07:19:52Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b7a4bd844fb2",
+   "summary": "[서울=뉴시스]박나리 기자 = 삼성전자와 SK하이닉스가 조 단위 초대형 반도체 투자를 뒷받침할 제조 조직 정비에 나섰다. 국내외 핵심 생산거점의 가동 일정을 앞당기면서 단순 공장 건설을 넘어 설비 구축과 수율 안정화 등'실전 양산 체제' 전환에 속도를 내는 모습이다.",
+   "brief": "[서울=뉴시스]박나리 기자 = 삼성전자와 SK하이닉스가 조 단위 초대형 반도체 투자를 뒷받침할 제조 조직 정비에 나섰다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 美 데이터센터 냉각업체 인수설에 “확정된 사항 없어”",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=03253766645676224&mediaCodeNo=257",
+   "source": "이데일리",
+   "published": "2026-12-07T07:18:11Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d932399d9b2d",
+   "summary": "삼성전자는 미국 데이터센터 냉각업체 인수 협상이 막바지에 접어들었다는 보도와 관련해 “아직 확정된 사항은 없다”고 7일 공시했다.",
+   "brief": "삼성전자는 미국 데이터센터 냉각업체 인수 협상이 막바지에 접어들었다는 보도와 관련해 “아직 확정된 사항은 없다”고 7일 공시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "AI 투심 불안에 삼성전자·SK하이닉스 1%대 하락",
+   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=495161",
+   "source": "스페셜타임스",
+   "published": "2026-12-07T07:04:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f0eb96b6cbe0",
+   "summaryTries": 1
+  },
+  {
+   "title": "'AI수익성 우려 지속' 코스피 약보합 FOMC 경계감…삼성전자 1.75%↑",
+   "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367172",
+   "source": "중소기업신문",
+   "published": "2026-12-07T07:03:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1b9cbc7a94d9",
+   "summary": "이날 코스피는 전 거래일 대비 17.61포인트(0.34%) 하락한 5223.94에 거래를 마감했다.",
+   "brief": "이날 코스피는 전 거래일 대비 17.61포인트(0.34%) 하락한 5223.94에 거래를 마감했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "전남광주특별시, 주은기 전 삼성전자 부사장 등 '반도체 전문가' 영입",
+   "link": "http://www.inews24.com/view/2034732",
+   "source": "아이뉴스24",
+   "published": "2026-12-07T07:00:49Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "85c5e316610a",
+   "summary": "전남광주통합특별시 반도체산업지원실장에 주은기 전 삼성전자 부사장이, 과학기술수석에 전용주 전 SK하이닉스 상무가 임명됐다. 민형배 전남광주통합특별시장은 7일 광주청사 접견실에서 호남권 반도체 클러스터 조성과 기업 투자 지원을 이끌 주은기 반도체산업지원실장과 전용주 과학기술수석에게 임용장을 수여했다.",
+   "brief": "전남광주통합특별시 반도체산업지원실장에 주은기 전 삼성전자 부사장이, 과학기술수석에 전용주 전 SK하이닉스 상무가 임명됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 美 냉각업체 모덱서스 인수설에 \"확정된 사항 없어\"",
+   "link": "https://www.newspim.com/news/view/20261207000945",
+   "source": "뉴스핌",
+   "published": "2026-12-07T06:58:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "035e87ad0906",
+   "summary": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. 출처 본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다.",
+   "brief": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "“삼성전자, 美 모덱서스 인수 근접”…성사 땐 최대 규모",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CR1JHdWhMa0NiU1JlU05QM0dMSHpPVlpiVHJ5WGJNZjJXVFBWbU5tT3FiaEp6M1d1T3hsaXQ5TzA3VDFFb0FDTW96dWUtY25YcHBZVzJMR010aFFvRktUclJmWUI?oc=5",
+   "source": "서울경제TV",
+   "published": "2026-12-07T06:58:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6abb1d097eb5",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 美 데이터센터 냉각업체 인수설에 \"확정된 사항 없어\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzZllXOWRGQ3lnVFV2a0pHUTNyR1BhU1p4bjNKYWd1WlctbUh0M2RZNXlOS3N1ZVJ6R1FVd2dZTFlhNGNPRDNzdnpmeG5EZDFuNTVSMw?oc=5",
+   "source": "이투데이",
+   "published": "2026-12-07T06:58:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "347cbf1e7ea5",
+   "summaryTries": 1
+  },
+  {
+   "title": "[거래소 외국인] HMM·대한항공 사고 SK하이닉스·삼성전자 팔았다",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511783",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-07T06:54:18Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7ff0611af20e",
+   "summary": "외국인 투자자들이 7일 유가증권시장에서 HMM과 대한항공, LG에너지솔루션 등을 집중적으로 사들였다. 반면 국내 증시의 대표 반도체주인 SK하이닉스와 삼성전자를 비롯해 삼성전기, LG CNS 등에서는 매도 우위를 나타냈다.",
+   "brief": "외국인 투자자들이 7일 유가증권시장에서 HMM과 대한항공, LG에너지솔루션 등을 집중적으로 사들였다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 냉각 업체 모덱서스 인수설에 \"확정된 사항 없어\"",
+   "link": "https://www.g-enews.com/article/Economy/2026/12/20261207155134554127fa31d75c_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-07T06:53:49Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "dbf7c2cddfd1",
+   "summary": "삼성전자가 미국 데이터센터 냉각시스템 업체 모덱서스 솔루션 인수설에 대해 \"아직 확정된 사항은 없다\"고 공시했다.",
+   "brief": "삼성전자가 미국 데이터센터 냉각시스템 업체 모덱서스 솔루션 인수설에 대해 \"아직 확정된 사항은 없다\"고 공시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 \"美 데이터센터 냉각업체 인수, 아직 확정된 것 없다\"",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645147",
+   "source": "서울파이낸스",
+   "published": "2026-12-07T06:52:35Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4ccd70063cfc",
+   "summary": "삼성전자는 7일 미국 데이터센터 냉각업체인 모덱서스 솔루션즈 인수와 관련해 \"아직 확정된 사항이 없다\"고 공시했다.",
+   "brief": "삼성전자는 7일 미국 데이터센터 냉각업체인 모덱서스 솔루션즈 인수와 관련해 \"아직 확정된 사항이 없다\"고 공시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성중공업, 최대주주 삼성전자 등 주식 1만9789주 감소…삼성생명(특별계정) 장내매수·매도",
+   "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=721137",
+   "source": "디지털투데이",
+   "published": "2026-12-07T06:50:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "89c82ad46970",
+   "summary": "글로벌 조선사 삼성중공업(010140)이 최대주주 삼성전자 등의 보유 주식이 1억8340만4478주에서 1억8338만4689주로 1만9789주 감소했다고 7일 공시했다. 이번 변동의 당사자는 계열사 삼성생명(특별계정)이다.",
+   "brief": "글로벌 조선사 삼성중공업(010140)이 최대주주 삼성전자 등의 보유 주식이 1억8340만4478주에서 1억8338만4689주로 1만9789주 감소했다고 7일 공시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "반도체·완제품 쪼개진 삼성전자 노조…주총 복병은 ‘여론’",
+   "link": "https://www.joongang.co.kr/article/25485305",
+   "source": "중앙일보",
+   "published": "2026-12-07T06:45:16Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "90159a5aeff0",
+   "summary": "삼성전자가 전국삼성전자노동조합(전삼노)의 반도체 부문 특별경영성과급 재협상 요구를 공식 거부했다.",
+   "brief": "삼성전자가 전국삼성전자노동조합(전삼노)의 반도체 부문 특별경영성과급 재협상 요구를 공식 거부했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[단독] 삼성전자 전삼노, DS 성과급 연내 가처분 추진…독자 개편안도 마련",
+   "link": "https://www.dailian.co.kr/news/view/1724120/%EB%8B%A8%EB%8F%85-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%A0%84%EC%82%BC%EB%85%B8-DS-%EC%84%B1%EA%B3%BC%EA%B8%89-%EC%97%B0-2026",
+   "source": "데일리안",
+   "published": "2026-12-07T06:42:00Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "fb8f41c2567f",
+   "summary": "지난 2024년 7월 22일 경기 기흥 삼성 세미콘 스포렉스 안에서 삼성전자 사내 최대 노조 '전삼노'가 집회를 열고 있다. 기자 삼성전자가 전국삼성전자노동조합(전삼노)의 성과급 재협상 요구를 공식 거부한 가운데 전삼노가 반도체(DS)부문 특별경영성과급 지급금지 가처분 신청을 연내 추진한다.",
+   "brief": "지난 2024년 7월 22일 경기 기흥 삼성 세미콘 스포렉스 안에서 삼성전자 사내 최대 노조 '전삼노'가 집회를 열고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·HD현대일렉 담은 초고수...SI 관련주는 차익 실현 [주식 초고수는 지금]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYbVlVYzRmS2h5UnJJN25XLVpDVndBNFB6YnVVZnk1MENISmJGazBYcjZWZWduTUV4VS03RktfdDhCWDVxMm1VTDRpemZfZ1VhRGc?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-07T06:41:07Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5dbfe1e17a98",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자·SK하이닉스, AI 확대에 D램 사업 '선택과 집중'",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432917",
+   "source": "데일리한국",
+   "published": "2026-12-07T06:34:42Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "00284269b34b",
+   "summary": "글로벌 메모리 시장 경쟁이 치열해지면서 삼성전자와 SK하이닉스의 D램 생산 비중에도 직접적인 영향을 미치고 있다.",
+   "brief": "글로벌 메모리 시장 경쟁이 치열해지면서 삼성전자와 SK하이닉스의 D램 생산 비중에도 직접적인 영향을 미치고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "노무라 메모리 호황 2028년까지 지속…삼성전자·SK하이닉스 매수 유지",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42REZ5UWlBbk00eEFPbDNkZEdvRnRvLXFaY3ota0x2aVZ4dHJLYTdQY1A5SEhUdmFxc3g2TG5wMzlReUE0NmdPOUQyX1pVQ1NCRXRoUTljakktZ9IBWEFVX3lxTE9lZC0tSFpYM0dHSXc1TzhpOVlJZ1dVNC1JaWdsNFY2Y1BIbGVlRWpsVEJMdnRoNXhaYWo1Q1hVYXE3WFdOcG1BR0kxQUlXMm9ieUNLeGlISWk?oc=5",
+   "source": "아주경제",
+   "published": "2026-12-07T06:22:03Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e9d991932b50",
+   "summaryTries": 1
+  },
+  {
    "title": "성과급에 갈라진 삼성전자 노조…교섭창구 단일화도 '빨간불'",
    "link": "https://www.ngetnews.com/news/articleView.html?idxno=556701",
    "source": "뉴스저널리즘",
@@ -16,6 +438,30 @@
    "summaryBy": "lead"
   },
   {
+   "title": "[삼성전자] 美 연방법원, 특허침해 소송 접수…특허 6건 분쟁",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734057",
+   "source": "www.ebn.co.kr",
+   "published": "2026-12-07T06:15:01Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "db7500a79355",
+   "summary": "삼성전자가 미국에서 손동작 인식 기술과 관련한 특허침해 소송에 휘말린 것으로 나타났다.",
+   "brief": "삼성전자가 미국에서 손동작 인식 기술과 관련한 특허침해 소송에 휘말린 것으로 나타났다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "전남광주특별시, 삼성전자·SK하이닉스 출신 전문가 영입",
+   "link": "https://www.daeromedia.com/news/articleView.html?idxno=3041",
+   "source": "대로미디어",
+   "published": "2026-12-07T06:11:59Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "29cde5c7b61f",
+   "summaryTries": 1
+  },
+  {
    "title": "삼성전자, SiC·GaN 전력반도체 시장 진출 사실상 접어",
    "link": "https://zdnet.co.kr/view/?no=20261207100607",
    "source": "지디넷코리아",
@@ -26,6 +472,19 @@
    "id": "1f810c5014e9",
    "summary": "삼성전자가 SiC(탄화규소)·GaN(질화갈륨) 등 그동안 모색해 오던 차세대 전력반도체 시장 진출을 사실상 정리한 것으로 알려졌다.",
    "brief": "삼성전자가 SiC(탄화규소)·GaN(질화갈륨) 등 그동안 모색해 오던 차세대 전력반도체 시장 진출을 사실상 정리한 것으로 알려졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 공조사업에 잇단 빅딜…DX 수익구조 바뀌나",
+   "link": "https://www.metroseoul.co.kr/article/20261207500423",
+   "source": "메트로신문",
+   "published": "2026-12-07T06:03:12Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ed62e05c10da",
+   "summary": "삼성전자가 냉난방공조(HVAC) 분야에서 잇따라 대규모 인수합병(M&A)을 추진하면서 수익성 악화에 직면한 디바이스경험(DX)부문의 사업 재편에 속도가 붙을 전망이다. 산업용 냉각장비 생산시설 투자를 확대하고 최근 조직개편을 통해 생활가전과 공조사업을 분리하는 등 기업 간 거래(B2B) 중심의 수익구조 전환을 본격화하고 있다.",
+   "brief": "삼성전자가 냉난방공조(HVAC) 분야에서 잇따라 대규모 인수합병(M&A)을 추진하면서 수익성 악화에 직면한 디바이스경험(DX)부문의 사업 재편에 속도가 붙을 전망이다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -55,15 +514,28 @@
    "summaryBy": "lead"
   },
   {
+   "title": "[공시]코오롱글로벌, 삼성전자와 1110억원 규모 공사계약",
+   "link": "https://www.finomy.com/news/articleView.html?idxno=269130",
+   "source": "현대경제신문",
+   "published": "2026-12-07T05:48:53Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f24d9bea8d07",
+   "summary": "이번 사업은 경기도 평택시 고덕동 일원에 수직구와 전력구를 건설하는 공사다. 계약금액은 지난해 연결 기준 매출액의 4.13%에 해당한다.",
+   "brief": "이번 사업은 경기도 평택시 고덕동 일원에 수직구와 전력구를 건설하는 공사다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "[테크인사이트] 삼성전자, 엔비디아·AMD GPU 간 통신 기술 개발…크래프톤은 0.36%만 오른 구두 발표 논문 선정",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YMEV4Z1FXR1JBWHdkZllnRXZtNUdXWUt1dkx2YUJudWwzMFFyUERqRVFCVjFWX1BoY0hvSVF2UmU5RENibU80UnhlbWY5RGtPQVFVal9Rd0g2ZWs1WFJ3UzV5LUNUVDFpTlBob09JVHBjQ1Bha2o4?oc=5",
+   "link": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904627",
    "source": "이코노미트리뷴",
    "published": "2026-12-07T05:38:32Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "23f6cef8b67e",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "에스티아이, 삼성전자에 965억 규모 반도체 제조장비 공급",
@@ -74,7 +546,27 @@
     "삼성전자"
    ],
    "id": "c5ad191c517f",
-   "summaryTries": 1
+   "summaryTries": 2
+  },
+  {
+   "title": "삼성전자·SK하이닉스 출신 임원 영입… 호남 반도체 유치 전면에",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wWGNCWTluaEVjV2h2UVN3VTRWX0I3clF5Mk9FVjNzNWFEclhkbHBXTGVyaWV3ejhGYThvWWpaY05XejVLaHlXYThvVGpaLW56Q0w5Vnd2ZVV3dVNnc3o3YkxzcEhHcWN3a0pGb9IBb0FVX3lxTE9DZGtETV9NX2lCU2lqdng2MTF4OFNtOEdiOVRRS1ZKc25MNVNXMFlaX1lpbk5aSDBpZnJ4WnBfVjNvY0Q5amo2aXNRS0dMQ1U1U0JCazRkVDdzN2dPcHh3NFZ0YkNpUTBmbTdWX2dadw?oc=5",
+   "source": "남도방송",
+   "published": "2026-12-07T05:34:52Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c52fb299d811"
+  },
+  {
+   "title": "전남광주 ‘반도체 투톱’에 삼성전자·SK하이닉스 출신 임명",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OUFpWTGs2dFExTy1nNUxqRVJ1eXdkMlhMVkRPRmVmS0ZXN1JzWExTXzZOTFAzTGNfVzRpeEZGRUtXWUFiVVhRa3Jjd2syU1ZBRXU1b3cwWTMxcHhlMXowNQ?oc=5",
+   "source": "한겨레",
+   "published": "2026-12-07T05:33:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5259ceb130fa"
   },
   {
    "title": "노노갈등 확산하는 삼성전자, 내년 임단협 난항 우려",
@@ -343,6 +835,16 @@
    "summaryBy": "lead"
   },
   {
+   "title": "'반도체 호황' 삼성전자, 호황後 준비하는 이재용",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SRWpQSDB3ajh6SDJpT2xWVU1yQUZoS0JaNm14eDZzX3ctMndrVEc1MURkUW01QXBqbm85VkVaY0F5SnZaZmNQVHFuamRqaWkxZGJhMlN4bUJXMXNBYUxkY0NkNnhvSFZ4TEHSAW5BVV95cUxQZkYtWXQyQTRVazZiNTdfTkNpekZrcHBqdS1ONGswNm1NWjlNS3p4ZHlkdkRDRTlvOGszajJkeUxjcmdKdU93b01McnA1OVduNkdITGNOMVJoNkdZNWJqS3lIUlgxMU51aGZJZmNWUQ?oc=5",
+   "source": "뉴스드림",
+   "published": "2026-12-07T02:22:33Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f33906af4fd3"
+  },
+  {
    "title": "전남광주시, 반도체산업지원실장에 주은기 전 삼성전자 부사장",
    "link": "https://news.tf.co.kr/read/national/2397643.htm",
    "source": "더팩트",
@@ -472,6 +974,16 @@
    "summaryBy": "lead"
   },
   {
+   "title": "[단독] 삼성전자, 옥외 LED 사업 접는다…프리미엄 사이니지에 집중",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MTmxKTFJBYTM0dm83VmJCTG4tYVM2c290YlBFOTY4LWQ4VTBuaVpkVFRyTklhc1N5b3NfcXdpYzdCN05CbzVxUUlDMENhMkgxNjQ3TjhhTWNiSWpMNUk0eDlCOXFrc21C0gFsQVVfeXFMT3ZGU2Q0bGJSVXB5QWFwWlNZMWxkRHk4MVIzWUVybElNMVhMU0F6ODBURWh6ck5WX2NqUy1XcjRjcXpEUVdqV0FzcTBNMXRGaGQ1R3Ryb0dYVmRWWjZVMHlXa1l3N0owT1M0X0VI?oc=5",
+   "source": "블로터",
+   "published": "2026-12-07T01:46:41Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c0342a6b049e"
+  },
+  {
    "title": "삼성전자·SK하이닉스가 이끄는 韓 경제…내년 성장률 3.9% 전망",
    "link": "https://www.joongangenews.com/news/articleView.html?idxno=569329",
    "source": "중앙이코노미뉴스",
@@ -485,6 +997,16 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성전자 갤럭시 버즈 FE 매일우유 케이스, GP-FPR400HI, 갤럭시 버즈 라이브/버즈 프로/버즈2/버즈2 프로 호환용, 블루, 1개",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1DamU3Z0dtUW9mV01TYXROa2U1Y1B1OXlzMDRzTmJKeXJVOU1iQVdhYnc4X1dyanpVRnY1N20wVXY?oc=5",
+   "source": "toss.im",
+   "published": "2026-12-07T01:43:08Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4856fae57bb4"
+  },
+  {
    "title": "다올투자 \"삼성전자 모덱서스 인수 추진 시너지 날 것, 가격은 높은 수준\"",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ja0lxZEpDTndEd2lhRmlUaFdtbEZmaHNCWVl5NFF3V3BvcnNqYXVPUFdtal9rQXI4MFVLaHdFTXZ1Rl9rWHV4blBmVEdxQk1rRFdOT19SRkVIQll3eWhPRUFBdTIzakl0RUhxelNiWHE4cGs?oc=5",
    "source": "비즈니스포스트",
@@ -494,6 +1016,16 @@
    ],
    "id": "f9dfaf812f18",
    "summaryTries": 2
+  },
+  {
+   "title": "다올투자 \"삼성전자 모덱서스솔루션즈 인수하면 시너지 날 것, 인수가격은 높은 수준\"",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ja0lxZEpDTndEd2lhRmlUaFdtbEZmaHNCWVl5NFF3V3BvcnNqYXVPUFdtal9rQXI4MFVLaHdFTXZ1Rl9rWHV4blBmVEdxQk1rRFdOT19SRkVIQll3eWhPRUFBdTIzakl0RUhxelNiWHE4cGs?oc=5",
+   "source": "비즈니스포스트",
+   "published": "2026-12-07T01:42:55Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "716702a0e3b1"
   },
   {
    "title": "삼성전자 오픈랜 플랫폼, 외부 분석앱 받았다…비아비 rApp 연동 검증",
@@ -1256,6 +1788,16 @@
    ],
    "id": "2c54585261fd",
    "summaryTries": 2
+  },
+  {
+   "title": "삼성전자 전삼노, 반도체 특별 성과급 합의 거부… 법적 대응 시사",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUhaenIwUzctaWZhT0tKbUxTMUtNZ1hNVXFmSV82MGs5ZTJJSDEwZlBMLWZucUl3bm1MTkJjMGJWclFRRGhoWXZuOWVMLXVxTXZsTDRLdy1yc29xWXNteGM0c19zVlEwV2hTUHJVdmJWNVVYa3lWV1lhTVVsSG83LTZFSQ?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-06T15:33:00Z",
+   "keywords": [
+    "삼성전자 노동조합"
+   ],
+   "id": "9aefe9ce55b6"
   },
   {
    "title": "[Tech&]﻿갤럭시 경험은 나누고, 고객 혜택은 더하는 삼성전자 ‘갤럭시 연말 페스타’",
@@ -2461,7 +3003,8 @@
    "source": "news.sbs.co.kr",
    "published": "2026-12-06T00:12:00Z",
    "keywords": [
-    "삼성전자"
+    "삼성전자",
+    "삼성전자 노동조합"
    ],
    "id": "da99ed9fd593",
    "summary": "삼성전자 3대 노조 중 하나인 전국삼성전자노동조합(이하 전삼노)이 내년 초 지급하기로 한 반도체 부문 특별경영성과급을 전면 부정하고 법적 대응을 하기로 하면서 부문 간 갈등이 더욱 심화할 전망입니다.",
