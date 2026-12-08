@@ -2,6 +2,45 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자는 왜 미국 냉각회사 모덱서스를 노리나",
+   "link": "https://www.newsverse.kr/news/articleView.html?idxno=12177",
+   "source": "뉴스버스",
+   "published": "2026-12-08T17:25:19Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "07a0d86ec597",
+   "summary": "삼성전자가 미국 데이터센터 냉각설비업체 모덱서스 솔루션스(옛 모딘 매뉴팩처링) 인수설에 대해 \"아직 확정된 사항은 없다\"고 공시했다. 한국거래소의 조회공시 요구에 부인이 아닌 '미확정' 답변을 내놓으면서 시장의 시선은 협상 타결 가능성과 그 배경으로 쏠리고 있다.",
+   "brief": "삼성전자가 미국 데이터센터 냉각설비업체 모덱서스 솔루션스(옛 모딘 매뉴팩처링) 인수설에 대해 \"아직 확정된 사항은 없다\"고 공시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 평택캠퍼스서 하청 노동자 추락…6m 높이서 떨어져",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776331",
+   "source": "국제뉴스",
+   "published": "2026-12-08T16:34:27Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "86a3249f1ecc",
+   "summary": "경찰은 A 씨의 추락 원인을 중심을 잃었기 때문으로 보고 안전수칙을 작업장에서 지켰는지 등을 조사할 방침이다.",
+   "brief": "경찰은 A 씨의 추락 원인을 중심을 잃었기 때문으로 보고 안전수칙을 작업장에서 지켰는지 등을 조사할 방침이다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 23만 vs 59만원, SK하이닉스 160만 vs 380만원…같은 주식에 왜 이렇게 갈렸나",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=9961",
+   "source": "데일리25",
+   "published": "2026-12-08T15:15:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "28a66c188ffd",
+   "summary": "삼성전자와 SK하이닉스의 미래 주가를 둘러싼 글로벌 투자은행(IB)들의 전망이 극과 극으로 갈리고 있다.",
+   "brief": "삼성전자와 SK하이닉스의 미래 주가를 둘러싼 글로벌 투자은행(IB)들의 전망이 극과 극으로 갈리고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "“폭락해도 사라더니”…월가, 삼성전자·SK하이닉스·코스피 목표치 40% 넘게 낮췄다",
    "link": "https://www.daily25news.com/news/articleView.html?idxno=9959",
    "source": "데일리25",
@@ -23,7 +62,7 @@
     "삼성전자"
    ],
    "id": "e96b084423a9",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "외국어 메뉴판 읽고 동시 통역까지 해결…삼성전자 'AI 안경' 써보니",
@@ -73,18 +112,21 @@
     "삼성전자"
    ],
    "id": "e779ac41ac1b",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 일상용 안경에 AI 입혔다",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ibXNwWl92Vm02YklIY2lBVEsyVGZLQU12dGpwbFdEYVU5cDhWWmhYeHJNTVZxZ09qODVuVUJQa2RrV0tockwtMUZYSldHV3VzdWxjSEN4YmNXbkpuQzNvTHVLRDdQUQ?oc=5",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=66525",
    "source": "디일렉",
    "published": "2026-12-08T15:00:00Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "3c2864d04d2f",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "안경다리를 손가락으로 길게 누르자 인공지능(AI) 서비스 '제미나이'가 실행됐다.",
+   "brief": "안경다리를 손가락으로 길게 누르자 인공지능(AI) 서비스 '제미나이'가 실행됐다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, AI 안경 '커닝' 문제 인지…각국 규제·기관 협력해 규정 준수할 것",
@@ -95,7 +137,7 @@
     "삼성전자"
    ],
    "id": "f2224d3a110a",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "갤럭시 생태계 넓히는 삼성전자 … 구글과 AI 안경 시장 출사표",
@@ -112,14 +154,17 @@
   },
   {
    "title": "[현장] 메뉴판 번역부터 일정 등록까지 '척척'…삼성전자 첫 AI 안경 써보니",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lcmlRN3hGQkpMa3J5QWQ5ekZsWW16Q3VUNWhIdTFOYzhTSU9UQVY3ckpKTGw0T3R3TDllcmZuRXQwckRPMm1IMzFPamhNN0ZIekVNRDNEeWlLb3Fvb1MtaGx6eFIwTXVQc25DWlBXZGxnNU3SAXdBVV95cUxNRnRMcXlpOHU4TUdINmdTSWJPVGw0MUxTZFhfSVo0aVhTUlF6SEdNa2E5X1VESlhzY0VMM0dZM09BSTBibXhuYkowSGFoV1pYMFpCazVONzRKTzhvZ0pRRDlOdWdOYXF2SzVsUktHUkRGM2czazFoaw?oc=5",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512044",
    "source": "핀포인트뉴스",
    "published": "2026-12-08T15:00:00Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "6cabccffb44d",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자가 글로벌 아이웨어 브랜드 젠틀몬스터·워비파커, 구글과 손잡고 첫 인공지능(AI) 안경을 선보인다.",
+   "brief": "삼성전자가 글로벌 아이웨어 브랜드 젠틀몬스터·워비파커, 구글과 손잡고 첫 인공지능(AI) 안경을 선보인다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[써봤다] 스마트안경, '기대'와 '우려' 어디로 갈까...삼성전자 '인텔리전트 아이웨어'",
@@ -130,7 +175,10 @@
     "삼성전자"
    ],
    "id": "eb886748b3fa",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "스마트안경 시대가 열렸다.",
+   "brief": "스마트안경 시대가 열렸다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, AI 안경 대중화 시험대…편의·보안 ‘두 토끼’ 잡는다",
@@ -154,7 +202,7 @@
     "삼성전자"
    ],
    "id": "8b1aed57d005",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[현장] 삼성전자, 첫 AI 안경 '인텔리전트 아이웨어' 출격…\"보안 우려, 규제기관과 풀 것\"",
@@ -167,6 +215,32 @@
    "id": "c04079997223",
    "summary": "삼성전자가 오는 10일 한국·미국에서 첫 AI 스마트 안경 '인텔리전트 아이웨어'를 출시한다. 스마트 안경의 개인정보·보안 우려가 확산하는 상황에서 이뤄진 제품 출시임을 감안, 삼성은 각국 규제기관과 협력하고 제품 개선을 이어가겠다는 입장을 밝혔다.",
    "brief": "삼성전자가 오는 10일 한국·미국에서 첫 AI 스마트 안경 '인텔리전트 아이웨어'를 출시한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[현장] ‘아이언맨 자비스’에 가까워진 삼성전자 AI안경···앱 연동은 숙제",
+   "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425627",
+   "source": "시사저널e",
+   "published": "2026-12-08T15:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "61831808ae0b",
+   "summary": "[시사저널e=고명훈 기자] 일본어로 적힌 식당 메뉴판을 바라보며 “소고기가 들어간 메뉴를 찾아줘”라고 말하자 인공지능(AI)이 곧바로 해당 음식을 찾아줬다. 이어 음식과 어울리는 음료를 추천해달라는 요청에도 자연스럽게 답했다.",
+   "brief": "[시사저널e=고명훈 기자] 일본어로 적힌 식당 메뉴판을 바라보며 “소고기가 들어간 메뉴를 찾아줘”라고 말하자 인공지능(AI)이 곧바로 해당 음식을 찾아줬다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "AI 안경으로 어디까지?…삼성전자, '인텔리전트 아이웨어'",
+   "link": "https://www.goodkyung.com/news/articleView.html?idxno=294307",
+   "source": "굿모닝경제",
+   "published": "2026-12-08T15:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e83375dffbf2",
+   "summary": "인공지능(AI)이 다양한 전자기기에 결합되면서, 빠른 속도로 편리해지는 일상을 경험할 수 있게 됐다. 삼성전자는 일상에서 흔히 쓰이는 물건인 '안경'에도 AI를 적용하는 등 그 영역을 더욱 넓히고 있다.",
+   "brief": "인공지능(AI)이 다양한 전자기기에 결합되면서, 빠른 속도로 편리해지는 일상을 경험할 수 있게 됐다는 기사",
    "summaryBy": "lead"
   },
   {
