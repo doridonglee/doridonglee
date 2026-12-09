@@ -2,6 +2,43 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "“순찰·용접 로봇 투입해 피지컬 AI 실증”..삼성전자, SKT·KT와 기술 검증",
+   "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63420",
+   "source": "데일리카",
+   "published": "2026-12-09T15:30:55Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2076ebcbaa3e",
+   "summary": "삼성전자가 SK텔레콤, KT와 함께 산업 현장에서 피지컬 AI 서비스를 검증했다. 10일 업계에 따르면 삼성전자는 최근 AI RAN을 접목한 5G SA(단독모드) 망을 산업 현장에 깔고 로봇 활용 실증을 진행했다.",
+   "brief": "삼성전자가 SK텔레콤, KT와 함께 산업 현장에서 피지컬 AI 서비스를 검증했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 미 모덱서스 19조 원에 인수‥.AI 냉각 기술 확보",
+   "link": "https://sirens.kr/View.aspx?No=4351272",
+   "source": "사이렌스",
+   "published": "2026-12-09T15:06:33Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "aa39711d7c6a",
+   "summary": "삼성전자가 미국 데이터센터 냉각·공조 설비업체인 모덱서스 솔루션스(Modexus Solutions)를 거금 19조 원을 들여 인수한다. 삼성전자는 9일 임시 이사회를 열어 뉴욕증권거래소 상장사인 모덱서스 지분 100%를 144억 6000만 달러(약 19조 200억 원)에 인수하는 계약을 승인했다.",
+   "brief": "삼성전자가 미국 데이터센터 냉각·공조 설비업체인 모덱서스 솔루션스(Modexus Solutions)를 거금 19조 원을 들여 인수한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 우선주 소각 유력…생명·화재 10% 규제 때문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4NHhjaXpfd29fOEt4UWNnTy1SM2ZEOF80MU05MGFUZkQzVjE2VWt6Y3hUUzY5ME5sNlQwempLVTg2UHhjU2RnbDA0UmJKcFY2ZUVrSVFiR2R2RUIwSktqZVFCV2V0QTBTVEE?oc=5",
+   "source": "OBC 뉴스",
+   "published": "2026-12-09T13:32:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8c836a2e8749",
+   "summaryTries": 1
+  },
+  {
    "title": "삼성 금융계열사 네 곳 모두 노조…삼성카드 설립총회 열어",
    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=9887",
    "source": "자본시장뉴스",
@@ -10,7 +47,7 @@
     "삼성전자 노동조합"
    ],
    "id": "1d88eec0b515",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "中 팹리스 엠로직 \"삼성전자 TV용 SoC 공급망 진입…4분기 양산 개시\"",
@@ -47,7 +84,7 @@
     "삼성전자"
    ],
    "id": "da09f1c93b62",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "연무마이스터고, 윤준서 학생 삼성전자 DS부문 최종 합격",
@@ -58,7 +95,7 @@
     "삼성전자"
    ],
    "id": "679c7b116fa4",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, AI 데이터센터 냉각 시장에 19조 원 투자‥美 모덱서스 인수",
@@ -83,6 +120,17 @@
    ],
    "id": "4c4bdf3dad51",
    "summaryTries": 2
+  },
+  {
+   "title": "삼성전자, SK하닉과 달랐다…'12월 주가 상승' 예측한 이유 [분석+]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzVXczdVJxdUtyT3BSblZwOUpHdU93Tmxhb3FLamt6akVJMWVVbDlCcXVxdEpobUxTVUpVVXM3TnBwY3RYM1ZyUk1VS1pPYWdIaHpPY2ZZQVpvdw?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-09T11:00:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "fcbb22ff5a56",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자가 19조 원 주고 산 미국 기업은?",
@@ -165,14 +213,17 @@
   },
   {
    "title": "‘연매출 4兆’ 공조기업 품은 노태문…삼성전자 DX 성장축 다변화",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mVUx2VFF0d25MVDNjaDBZYVBVejZ3cExkLUMwZUxjVk54d2trakNacXlYZ1MxZTJVSDg1Q3NGV2tUQlBRYm5FQUVhZlZmQkJGM2ZQa0s2TlVETzZ3S1JVLW1iUFRwSzd0UnIxQ2R3?oc=5",
+   "link": "https://www.asiatoday.co.kr/error.php?code=1",
    "source": "아시아투데이",
    "published": "2026-12-09T09:40:02Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "7b9c86d7050b",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "찾으시는 페이지의 주소가 잘못 입력되었거나 변경 또는 삭제되어 사용할 수 없습니다. 입력하신 페이지의 주소를 다시 한 번 확인해 주시기 바랍니다.",
+   "brief": "찾으시는 페이지의 주소가 잘못 입력되었거나 변경 또는 삭제되어 사용할 수 없습니다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 美 모덱서스 인수…AI 시대 미래 신성장 동력 확보",
@@ -279,6 +330,19 @@
    "summaryBy": "lead"
   },
   {
+   "title": "반도체 다음은 냉각…삼성전자 19조 빅딜",
+   "link": "https://www.sedaily.com/article/20124798",
+   "source": "서울경제",
+   "published": "2026-12-09T08:47:05Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "07a8fae68ff5",
+   "summary": "삼성전자(005930)가 미국 데이터센터 냉각 솔루션 기업 모덱서스를 약 19조 원에 인수한다. 북미 빅테크를 주요 고객사로 둔 모덱서스를 인수해 핵심 냉각 기술을 확보하는 동시에 향후 130조 원에 이를 인공지능(AI) 데이터센터 냉각 시장을 선점하는 전략이다.",
+   "brief": "삼성전자(005930)가 미국 데이터센터 냉각 솔루션 기업 모덱서스를 약 19조 원에 인수한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "올해 구글 검색어 1위는 '제미나이'…민생 지원금·삼성전자 등 상위권",
    "link": "https://www.etnews.com/20261209000484",
    "source": "전자신문",
@@ -304,14 +368,14 @@
   },
   {
    "title": "하만의 2배…삼성전자 19조 초대형 M&A",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ILTY2UlduQ3RWSTVRcmxPR1JYM2xKZm9UcV92LWdxNWFkVE9ZVEJEZWNRWVR6dVpnWE9IWkJOQy1NY2xuSDhCZV9rRW5mS1dRM3ZGUFRiQ2JyUQ?oc=5",
+   "link": "https://www.hankyung.com/article/2026120901371",
    "source": "한국경제",
    "published": "2026-12-09T08:45:43Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "8258c2e15f49",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 반도체 넘어 AI 인프라 시장서도 '초격차' 나선다",
@@ -328,14 +392,17 @@
   },
   {
    "title": "삼성전자, 반도체 넘어 AI 인프라 시장서도 '초격차' 노린다",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jUnBDbk9RWXJwVVJJajBhZ18zTndicmhnZGx2YkNiWGZRNk5OZGNpSE9NcTkwNUEyTXk4dnRRbF9OSlM0azN0SDdJbVItTFA3OTMzczlR?oc=5",
+   "link": "https://www.mk.co.kr/news/business/12230226",
    "source": "매일경제",
    "published": "2026-12-09T08:40:20Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "a5f62183b196",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자가 사상 최대 규모인 19조원에 모덱서스 솔루션스를 인수했습니다. DS 반도체에 편중된 사업 구조를 DX부문의 AI 데이터센터 냉각 사업으로 확장해 다변화를 도모합니다.",
+   "brief": "삼성전자가 사상 최대 규모인 19조원에 모덱서스 솔루션스를 인수했습니다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 19조 원에 ‘미국 냉각 공장’ 샀다…AI 데이터센터 ‘열 병목’ 공략",
@@ -359,7 +426,7 @@
     "삼성전자"
    ],
    "id": "1cba3130b6ad",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "AIDC 냉각 시장 승부…삼성전자 19조 풀베팅",
@@ -398,6 +465,19 @@
    "id": "be3f955906ac",
    "summary": "동일하게 적용 됩니다. 9일 유가증권시장에서 삼성공조가 장 초반 상한가를 기록했다.",
    "brief": "동일하게 적용 됩니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[취준생을 위하여(326)] 삼성전자, 노태문 대표의 피지컬 AI 전략을 탐구하라",
+   "link": "https://www.news2day.co.kr/article/20261205500023",
+   "source": "뉴스투데이",
+   "published": "2026-12-09T08:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1da9cffc3687",
+   "summary": "주요기업 인사담당자들은 한결같이 직무능력을 키우라고 조언합니다. 지원 기업이 공략하는 시장, 신제품 그리고 성장전략 등을 탐구하라는 주문입니다.",
+   "brief": "주요기업 인사담당자들은 한결같이 직무능력을 키우라고 조언합니다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -470,7 +550,7 @@
     "삼성전자"
    ],
    "id": "d9789fff42d3",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 19조 원에 미 공조기업 모덱서스 인수...왜",
@@ -497,6 +577,19 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성카드도 38년 만에 첫 노조 … 삼성 금융 4사 '무노조 시대' 막 내려",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950323.html",
+   "source": "뉴데일리 경제",
+   "published": "2026-12-09T07:18:38Z",
+   "keywords": [
+    "삼성전자 노동조합"
+   ],
+   "id": "424af675155e",
+   "summary": "삼성카드에 창사 38년 만에 첫 노동조합이 출범했다. 삼성카드노동조합은 9일 설립총회를 열고 서울 영등포구 한국노총빌딩에서 출범 기자회견을 개최했다.",
+   "brief": "삼성카드에 창사 38년 만에 첫 노동조합이 출범했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성카드도 첫 노조 출범…삼성 금융 4사 모두 결성",
    "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734296",
    "source": "www.ebn.co.kr",
@@ -518,7 +611,7 @@
     "삼성전자"
    ],
    "id": "6526b9eb3513",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "美 관세장벽에 19조원 승부수…삼성전자, 공조 공급망 현지화 가속",
@@ -1655,7 +1748,7 @@
     "삼성전자"
    ],
    "id": "4e5b2ca8bd78",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 휴머노이드 내년 CES 첫선…공장 실전부터 투입",
@@ -1716,7 +1809,7 @@
     "삼성전자"
    ],
    "id": "7bd0ff417857",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 美 데이터센터 냉각 선도기업 ’모덱서스’ 145억 달러에 전격 인수 By 알파경제 alphabiz",
@@ -1801,6 +1894,19 @@
     "삼성전자"
    ],
    "id": "2e3642c415cb",
+   "summary": "삼성전자가 미국 데이터센터(DC) 냉각설비 기업 모덱서스 솔루션스를 인수한다. 메모리에서 벌어들인 자본을 인공지능(AI) 인프라의 또 다른 병목 산업에 재투자하는 동시에 디바이스경험(DX) 부문에 고성장 기업간거래(B2B) 사업을 추가하는 구조로 풀이된다.",
+   "brief": "삼성전자가 미국 데이터센터(DC) 냉각설비 기업 모덱서스 솔루션스를 인수한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 19조 M&A로 AI 인프라 투자…DX 자원배분 속도전",
+   "link": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980053.html",
+   "source": "인베스트조선",
+   "published": "2026-12-09T01:36:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a07e9a99ab18",
    "summary": "삼성전자가 미국 데이터센터(DC) 냉각설비 기업 모덱서스 솔루션스를 인수한다. 메모리에서 벌어들인 자본을 인공지능(AI) 인프라의 또 다른 병목 산업에 재투자하는 동시에 디바이스경험(DX) 부문에 고성장 기업간거래(B2B) 사업을 추가하는 구조로 풀이된다.",
    "brief": "삼성전자가 미국 데이터센터(DC) 냉각설비 기업 모덱서스 솔루션스를 인수한다는 기사",
    "summaryBy": "lead"
@@ -2317,7 +2423,7 @@
     "삼성전자 노동조합"
    ],
    "id": "dd20bfd1567e",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[특징주] 삼성공조, 삼성전자 19조원 공조업체 인수.. '상한가'",
@@ -2347,13 +2453,16 @@
   },
   {
    "title": "삼성전자, 미국 모덱서스 19조 원 인수",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nbm1VbkZWRDl1UUtqMHcxbFUxRTd5SUt6QXdqOHo4d0NPbmJrdkk1QmQyR3o0d2t0anE0NndSWmVGQzgtU3p0MzdXWjdqSUZpSjZaTkdFdVRyaDhpX3fSAWNBVV95cUxNd1hVNjVUWDBha2EtZjRZRko3MUJDMWhQWUdUV2lTLVBuWmlycUxlOFRvV1MtMXFUTS04T19fX1p6bzNqSDVaNnU5dEVLTktjbTFYZjI1V3pUUUZWOXFLZEtyY28?oc=5",
+   "link": "https://ichannela.com/news/detail/000000563603.do",
    "source": "채널A",
    "published": "2026-12-09T00:36:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "58464d29d299"
+   "id": "58464d29d299",
+   "summary": "출처 : 뉴스1임시이사회서 지분 100% 인수 승인AI 데이터센터 냉각 시장 공략 삼성전자가 미국 데이터센터 냉각 설비업체인 모덱서스 솔루션스를 19조 원에 인수합니다. 삼성전자 창사 이래 역대 최대 규모의 인수·합병입니다.",
+   "brief": "출처 : 뉴스1임시이사회서 지분 100% 인수 승인AI 데이터센터 냉각 시장 공략 삼성전자가 미국 데이터센터 냉각 설비업체인 모덱서스 솔루션스를 19조 원에 인수합니다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자·SK하이닉스 장 초반 2% 안팎 하락…하루 만에 약세",
@@ -2363,37 +2472,47 @@
    "keywords": [
     "삼성전자"
    ],
-   "id": "54247e15e892"
+   "id": "54247e15e892",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, 美데이터센터 냉각업체 모덱서스 19조원에 인수…역대최대 M&A",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ncjFJUmpaZExpb3FrSHdfVDBjWDBlbHNaTTM2eWwyZHpLemJqeTBjYWVsbkU4RktlOHJ1aWFReGFETnFuOEJ6eTg3S09USG5nT01fdnFrd1AwcXRPWHlwc1R1SEtxWDlMNVRvNk5aTXlQc1FiOHfSAWZBVV95cUxQUmNWTldfanJVNUxvU2lpQzI3SHAyVjR0SkVVRzBCc0F6RjFuRFZ0RVhzSWNjajVIVkxYSDFLRWpIX3lFTFRkcHZpWWs3V1hNRERZMDhIczVyUUt5NlpmZkZMWXB4OXc?oc=5",
+   "link": "https://www.donga.com/news/Economy/article/all/20261209/135166433/2",
    "source": "동아일보",
    "published": "2026-12-09T00:32:11Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "86772489a37b"
+   "id": "86772489a37b",
+   "summary": "삼성전자가 미국 인공지능(AI) 데이터센터 냉각 전문기업 모덱서스 솔루션스(이하 모덱서스)를 약 19조 원에 인수한다.",
+   "brief": "삼성전자가 미국 인공지능(AI) 데이터센터 냉각 전문기업 모덱서스 솔루션스(이하 모덱서스)를 약 19조 원에 인수한다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자가 19조원에 인수한 美 모덱서스는 어떤 곳?",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZaDdTcEhaV2JJY3ljeVAzOW5OTEc2SjZUM0tvejFMbE8yMEZPTk96WlJsa1VqTl80MC1zSlVHTmV4d2ctWWR5dEJkcTJYQjZRZ29EX0Fpa0dvWTBuaFFJVlNxUTV1c2VsNF9SQ01R?oc=5",
+   "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7538",
    "source": "데일리브리프",
    "published": "2026-12-09T00:31:20Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "7641a69ffc4d"
+   "id": "7641a69ffc4d",
+   "summary": "삼성전자가 M&A(인수합병) 사상 최대 규모인 약 19조원을 들여 인수한 미국 '모덱서스솔루션스(모덱서스)'에 대한 관심이 높다.",
+   "brief": "삼성전자가 M&A(인수합병) 사상 최대 규모인 약 19조원을 들여 인수한 미국 '모덱서스솔루션스(모덱서스)'에 대한 관심이 높다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, Samsung Electronics America, Inc. 지분 19조199억원 취득 결정",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PajlFaHBxRXdteWR1Si1hQ2gzUGhFQ2lPeXNxQi0taHJnTjRwTDF5X2FTak52VU9jeGs0Q3JqVTEtemt5NVZBei1RR0tnaDE0UWk4VjhUUGlpcXhTN3AxTllFanVaRlRQTWFV?oc=5",
+   "link": "https://www.numbers.co.kr/news/articleView.html?idxno=23396",
    "source": "www.numbers.co.kr",
    "published": "2026-12-09T00:30:35Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "1336ffd50118"
+   "id": "1336ffd50118",
+   "summary": "의 주식을 19조198억8214만1651원에 취득하기로 결정했다고 9일 공시했다.",
+   "brief": "의 주식을 19조198억8214만1651원에 취득하기로 결정했다고 9일 공시했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[특징주] 삼성전자 19조 냉각기업 인수에 공조株 급등…삼성공조 상한가",
@@ -2403,137 +2522,167 @@
    "keywords": [
     "삼성전자"
    ],
-   "id": "59c34ff385e2"
+   "id": "59c34ff385e2",
+   "summaryTries": 1
   },
   {
    "title": "[특징주] 삼성전자, 역대 최대 19조원 M&A에도 2%대 '하락'",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVzl6eVhCM19KNzZTNkFzU3RGaHRxelpsRkRoWTdFMWhZOTJEQ2FlOVhDS2lfbUt6dmo4Vjl1dVBtOUJYMnpJdjFwdTN1Y050blQwUVFRZGxFaU9MNWF1SExBS0Zsb2lBSGp1aWwxbzdvcFVwUDFkUGdLMHNwZ2tvQWpmNA?oc=5",
+   "link": "https://www.g-enews.com/article/Economy/2026/12/2026120909173525944093b5d4e_1",
    "source": "글로벌이코노믹",
    "published": "2026-12-09T00:27:20Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "257c21544276"
+   "id": "257c21544276",
+   "summary": "삼성전자가 역대 최대 규모의 인수·합병(M&A) 발표에도 장 초반 2%대 하락하고 있다.",
+   "brief": "삼성전자가 역대 최대 규모의 인수·합병(M&A) 발표에도 장 초반 2%대 하락하고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 19조 쏟아붓는 ‘AI 냉각’…어떤 종목이 뜰까",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xYldqSVQ1Wm52ejNiRjEyaTZfUXZHOGY2Rm0tSy1ib1ZKOFB0SVJwU0lJaFFKMFpTblVCb2gtV3kzTGNKOTNnY0dwcGo2ZVBpdy15aVVRaHVadw?oc=5",
+   "link": "https://www.hankyung.com/article/202612098267i",
    "source": "한국경제",
    "published": "2026-12-09T00:24:54Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "8d2993e2b9c8"
+   "id": "8d2993e2b9c8",
+   "summaryTries": 1
   },
   {
    "title": "삼성카드, 창사 38년 만에 첫 노조 설립…삼성 금융계열사 4곳 모두 결성",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WaERaT2piWHRmNGtldVh6QlpDTzg3R0tMWU5icmNXMktjcDR4MkNmZk05R1pUYXlLN2tpMDNUQ0pUODdjcndJbk5hX1hpdk1CWV82SjN3ZnFkZw?oc=5",
+   "link": "https://www.fnnews.com/news/202612090921470488",
    "source": "파이낸셜뉴스",
    "published": "2026-12-09T00:22:59Z",
    "keywords": [
     "삼성전자 노동조합"
    ],
-   "id": "0c71608a89e8"
+   "id": "0c71608a89e8",
+   "summary": "[파이낸셜뉴스] 삼성카드에 창사 이후 첫 노동조합이 설립된다. 이로써 삼성증권·삼성화재·삼성생명에 이어 삼성의 주요 금융계열사 4곳 모두 노조를 두게 됐다.",
+   "brief": "[파이낸셜뉴스] 삼성카드에 창사 이후 첫 노동조합이 설립된다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 美 냉각업체 모덱서스 19조원에 인수…역대 최대 M&A",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aX0E2LXhRbVI1QXlpcFFZc3oxX09tNzlQdDBLUmJQZXNRbHhOSnNhSjhkdlQ0S2JJWk5jcFhQV1NnVndtcTB0ZUNsRHJxdjBCMThtdHZKekZSa3ZZdl9fVXRwam4?oc=5",
+   "link": "https://www.ddaily.co.kr/page/view/2026120909194662549",
    "source": "디지털데일리",
    "published": "2026-12-09T00:19:56Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "1f16c9a0c59b"
+   "id": "1f16c9a0c59b",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, ‘데이터센터 냉각’ 미국 업체 19조 원에 인수",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EYzM1WXJ3TG5oZ0dDT1RHUjNaY1RiSWFnN0NveHREdnNFcWQ0NmRPa0NmQ09UemZqMG41ckVsbldQanRyVTJSM25qUmlIN1dWY204UHdpa0k4Zlk?oc=5",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733876",
    "source": "KBS 뉴스",
    "published": "2026-12-09T00:17:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "154b38762df8"
+   "id": "154b38762df8",
+   "summary": "﻿삼성전자가 미국 데이터센터 냉각·공조 설비업체 모덱서스 솔루션스를 19조 원에 인수합니다.",
+   "brief": "﻿삼성전자가 미국 데이터센터 냉각·공조 설비업체 모덱서스 솔루션스를 19조 원에 인수합니다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[특징주] 삼성전자, 美 모덱서스 인수 소식에...냉각·공조주 강세",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb081ZF9nLURGZFlnRy1yYXJTemdMeUpMQ3JGVkZCcTFNX2JHUllaMk13aEFGWm1YOXVEZVNmVHYzVFFIblk4dHF0UjlEMlZiQnJBSlE2VS1PTGhEd0N5VkFtaXBrSXo2Vm5YT1k0dTJRb2N3enA5Z0pKcEJoZkJqSm84cWZhN21R0gGcAUFVX3lxTE5tbGVNT3ZmOVYtNXRUeEpQTW5Hdk9yUFZhbzlFWDI3cnBkMlBJQWRBV2NLMmRsa3pmNEtQMEpDNGtkQi1GNWt3SE85WGljS0t4djMxTzBWNUoxUEktd2k3VWg4Yk5YMG1nUjZJb0NFRnpha3E5dHAtQUQzcDJaZVV3c0NUY2EybW1yRDFLdGUzZW1kdkUwams2MDQtQg?oc=5",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/09/OMUM3RLOPFHZVLK5UP7UFGP27I/",
    "source": "Chosunbiz",
    "published": "2026-12-09T00:17:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "f62806859054"
+   "id": "f62806859054",
+   "summary": "삼성전자가 미국 데이터센터 냉각·공조 설비 업체 모덱서스 솔루션스를 인수한다는 소식에 9일 우리 증시에서도 냉각·공조주가 강세다. 이날 오전 9시 13분 기준 삼성공조(006660)는 전 거래일 대비 3190원(29.92%) 오른 1만3850원에 거래되고 있다.",
+   "brief": "삼성전자가 미국 데이터센터 냉각·공조 설비 업체 모덱서스 솔루션스를 인수한다는 소식에 9일 우리 증시에서도 냉각·공조주가 강세다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "'하만 이후 최대 M&A' 삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tMW5uVnQ5T2FBYzFpZjc1ZDRuVHAzTlNqUEpoalJvenQ0V2JWV1RlRWlXRkJ5RUl3Rk16RkQyNjBSU0JaQlFLVHlmc2xibDMyWmRkekM2cW5HY1pKMjRndHhIcGFoVkVrZ3p0ODlyaHROQQ?oc=5",
+   "link": "https://www.opinionnews.co.kr/news/articleView.html?idxno=148092",
    "source": "오피니언뉴스",
    "published": "2026-12-09T00:15:57Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "2278440fdbf8"
+   "id": "2278440fdbf8",
+   "summary": "삼성전자가 미국 데이터센터 냉각·공조 설비업체 모덱서스 솔루션즈를 19조원에 인수한다. 삼성전자는 미국 법인(SEA)을 통해 모덱서스 지분 100%를 144억6000만 달러(한화 약 19조200억원)에 현금 취득하기로 했다고 9일 공시했다.",
+   "brief": "삼성전자가 미국 데이터센터 냉각·공조 설비업체 모덱서스 솔루션즈를 19조원에 인수한다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자가 19조원에 품는 美 기업…대체 뭐 하는 곳이길래",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1URmlYcW45RGYwVGtaWjIzUUVsaWdUX3hLOVdiUVdKbTdDbTlMZngzeFZwa3lmUHdTSVEwbXBYNjNUTUlYN0xRcExDVTBxVkQwZEU5RDl5TFd5U1FWME1F?oc=5",
+   "link": "https://m.joseilbo.com/news/view.htm?newsid=581384",
    "source": "조세일보",
    "published": "2026-12-09T00:13:48Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "2f975e1dcbf8"
+   "id": "2f975e1dcbf8",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자의 19조원 베팅…반도체 넘어 AI 데이터센터 냉각 시장으로",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XRFlWOTd1VzdhakxHdUhUS3hxWnV6REViU2NmeE05ajdVVlNYbm5NZXpZM2xxTnZzYmJPRnhfQUhiaks5eUZlV0ZLU2N0d0Y5b2llMGRhVnZHVGlzTXRJQWp3U2JPbDNKUTg4?oc=5",
+   "link": "https://weekly.chosun.com/news/articleView.html?idxno=60559",
    "source": "주간조선",
    "published": "2026-12-09T00:13:11Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "cb6ab592d4ee"
+   "id": "cb6ab592d4ee",
+   "summary": "삼성전자가 미국 인공지능(AI) 데이터센터 냉각·공조 설비업체 모덱서스 솔루션스를 약 19조원에 인수한다.",
+   "brief": "삼성전자가 미국 인공지능(AI) 데이터센터 냉각·공조 설비업체 모덱서스 솔루션스를 약 19조원에 인수한다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "“삼성전자 배당금 더 늘어날 수 있다”…한국투자證, 연말 매수세 유입 기대",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nUjFEajFXNkxnZURhUUUzZmRvQlZMcjVjTmNJMlkzRE85WTZOVk5LZTVBR2ViQThIa2RHVW4xZ2NwV1k4RnoxM1JucGRGVDBsbDduUGlVbjdoTUI1SkcwWTFnOXk?oc=5",
+   "link": "https://www.ddaily.co.kr/page/view/2026120909052329234",
    "source": "디지털데일리",
    "published": "2026-12-09T00:10:53Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "4e0ea7641481"
+   "id": "4e0ea7641481",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, 美 모덱서스 19조원에 인수…AI 데이터센터 냉각시장 공략",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WaEJaVlBQMnF5azNZTHpHVFF0OHdNeWRjdEJONmtCd3p1SV9zelhiMmRjS1RWanlzYVl4S1JPUjFrUy1heWJKc1ZLSVdzM2Z0ZTZxSlpVMWRDaGlheFVJVDNJd1VxQVZyek1SLTI5NkNRYVnSAXdBVV95cUxPYmdYc0VEb0ZHU1pVSlhVOU9kREh4aFp0cV9mQ3A1dkdmdzg5NFl1c29NbTRBWHNBcUc4MzNxLXRVVkhQQ01CY3paR0xWTDBibEdjdGtoZFVNVzBJVl9JS1p2TkxkaFhMcU5DMFdMbnBpWFdMV0tJVQ?oc=5",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317255",
    "source": "스트레이트뉴스",
    "published": "2026-12-09T00:10:36Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "1921a4eb2767"
+   "id": "1921a4eb2767",
+   "summary": "삼성전자가 미국 데이터센터 냉각·공조 전문기업 모덱서스 솔루션스를 약 19조원에 인수한다. 삼성전자 창사 이후 최대 규모의 인수·합병(M&A)이다.",
+   "brief": "삼성전자가 미국 데이터센터 냉각·공조 전문기업 모덱서스 솔루션스를 약 19조원에 인수한다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성공조, 상한가…삼성전자, 美 AI 공조 업체 인수 소식에 들썩",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVSVlBcUVEUUxrOEFMZ2hOR01BNTF6Zy13U29ZRURvNUF0LXUzOUxPNzhMWk1xcGpVSXlUYzJmZkpfV19PUTUteHJlWkQ2N3FGQ3RPSzZHa1BLb3QzdEZDR1ZsZGE4aUJ30gFuQVVfeXFMTmVGaEcxbEhNX1VYZGdRdTJJdl9QOFZ6Wm5lZGEzNmJIWW54aUt1THlIT2Rna1FrdWtVYS1OMjVoeEZ3aS1Da3dJTVR6ZjgxR1NpLWZGRVVGd0pUclBTMnc0ZnVfWThlSVpVY2prN1E?oc=5",
+   "link": "https://www.mt.co.kr/stock/2026/12/09/2026120909085741533",
    "source": "머니투데이",
    "published": "2026-12-09T00:10:19Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "7dcc3773dcf9"
+   "id": "7dcc3773dcf9",
+   "summary": "삼성전자(182,400원 ▼4,600 -2.46%)가 미국 데이터센터 냉각·공조업체 모덱서스 솔루션스(Modexus Solutions·이하 모덱서스)를 145억달러(약 19조원)에 인수한다는 소식이 영향을 끼친 것으로 보인다. 다만, 삼성공조는 기업명에 삼성이 들어가지만 삼성그룹 계열사가 아니다.",
+   "brief": "",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, AI 데이터센터 냉각기업 145억 달러에 인수…공조사업 키운다",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qNXg0OFJlVE1VZzJMVkRvUjNYdGQta2ZKOGpuQUtsSnIzTDFDNUNubXVQT2JCMDhCWXhMMHNZc2NJVkhtdUE2dWVpQmxUb1Y1NU9TLUtEUE1nWjdvaElDSFYyRDVxd19GeEtzekRrNA?oc=5",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091365",
    "source": "전남일보|진일보",
    "published": "2026-12-09T00:08:15Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "c005cbc51e37"
+   "id": "c005cbc51e37",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, 美 모덱서스 145억달러에 인수…\"신성장 동력 확보\"",
@@ -2544,7 +2693,7 @@
     "삼성전자"
    ],
    "id": "9d16fe58e7c5",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 美 모덱서스 인수로 AI 데이터센터 공조 경쟁력 강화",
