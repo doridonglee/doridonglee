@@ -2,15 +2,44 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "코스피 5.36% 급락 5,064…삼성전자 4.0%·SK하이닉스 5.8% 하락",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635663",
+   "source": "CBC뉴스",
+   "published": "2026-12-11T15:34:21Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "fc49fcb4e656",
+   "summary": "코스피가 11일 전 거래일보다 286.77포인트(5.36%) 내린 5,064.32로 거래를 마쳤다. 이날 코스피는 211.33포인트(3.95%) 내린 5,139.76으로 출발해 장중 5,192.66까지 올랐으나 다시 하락해 5,064.08까지 내려간 끝에 5,064.32에 마감했다.",
+   "brief": "코스피가 11일 전 거래일보다 286.77포인트(5.36%) 내린 5,064.32로 거래를 마쳤다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 17만원대·SK하이닉스 116만원대로 추락…외국인 2.7조 매도, 코스피 5000선 위태",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=10090",
+   "source": "데일리25",
+   "published": "2026-12-11T15:05:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "374e99709c2e",
+   "summary": "국내 증시가 하루 만에 다시 급락했다.",
+   "brief": "국내 증시가 하루 만에 다시 급락했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "코스피 힘겨웠던 하루.. 삼성전자·SK하이닉스 급락에 위축",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DT2tSWndIT0dZNndUTGY1QVEyUkNuMmZqZzhka0hlejRBVFJVcVdyNHNidnp4X0VDTV8ya29mMjVGcW9naHRjV3c1M01yclJoa0c1QzNOS0ZNYWpOT3Z5MFBBSXBaNF9vZU1QQQ?oc=5",
+   "link": "http://www.gdaily.kr/bbs/board.php?bo_table=news&wr_id=23371",
    "source": "지데일리",
    "published": "2026-12-11T12:58:00Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "951eb096f516",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "인공지능(AI) 산업을 향한 낙관론에 균열이 생기자 국내 증시가 직격탄을 맞았다. 미국발 AI 투자 위축 우려와 금리 인상 경계감이 글로벌 증시를 뒤흔든 가운데 외국인 투자자들의 대규모 매도세까지 겹치면서 코스피가 하루 만에 5% 넘게 폭락했다.",
+   "brief": "인공지능(AI) 산업을 향한 낙관론에 균열이 생기자 국내 증시가 직격탄을 맞았다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자 본사 책임도 쟁점…영국 팝스타 두아 리파 199억1550만원 소송 14일 기각 심리",
@@ -77,14 +106,14 @@
   },
   {
    "title": "삼성반도체 자회사 세메스 노동조합, 2천여명 단체협약 출정식 열어",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xbk1PMWZJMWZYTkRKcFMtbFYxaUlLZTBIWHhFNW5lNGVmRU1vZEtpQUk2MzRNX3NleW9ZdnNDdTNaVUVtSWFDNENLMA?oc=5",
+   "link": "https://vop.co.kr/A00001698020.html",
    "source": "민중의소리",
    "published": "2026-12-11T09:56:27Z",
    "keywords": [
     "삼성전자 노동조합"
    ],
    "id": "c5572bb4d087",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "“전국 1위에서 삼성인으로” 영주고 신주원, 삼성전자 최종 합격",
