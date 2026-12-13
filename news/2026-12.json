@@ -2,6 +2,19 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자, 16일부터 글로벌 전략회의…내년 전략 집중 논의",
+   "link": "https://biz.heraldcorp.com/article/10967676",
+   "source": "헤럴드경제",
+   "published": "2026-12-12T23:55:09Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f8b8b62f3dbc",
+   "summary": "삼성전자가 오는 16일부터 하반기 글로벌 전략회의를 열고 내년 사업계획 수립에 나선다.",
+   "brief": "삼성전자가 오는 16일부터 하반기 글로벌 전략회의를 열고 내년 사업계획 수립에 나선다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자, 살 사람이 없다…‘수급 공백’ 풀 열쇠는 1월 말 [왕개미연구소]",
    "link": "https://www.chosun.com/economy/economy_general/2026/12/13/HADPMZ3XAVDWREQS5OE4JJQHDA/",
    "source": "조선일보",
@@ -10,7 +23,23 @@
     "삼성전자"
    ],
    "id": "69b4fc954a47",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자의 주가 부진 원인과 향후 주주환원 정책의 중요성을 분석함. AI 기술의 불확실성과 한국 증시의 지배구조 개선 필요성을 통해 내년 투자 전략과 시장 전망을 제시함.",
+   "brief": "",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 살 사람이 없다…‘수급 공백’ 풀 열쇠는 1월 말",
+   "link": "https://www.chosun.com/economy/economy_general/2026/12/13/HADPMZ3XAVDWREQS5OE4JJQHDA/",
+   "source": "조선일보",
+   "published": "2026-12-12T22:14:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "49c2d7807993",
+   "summary": "삼성전자의 주가 부진 원인과 향후 주주환원 정책의 중요성을 분석함. AI 기술의 불확실성과 한국 증시의 지배구조 개선 필요성을 통해 내년 투자 전략과 시장 전망을 제시함.",
+   "brief": "",
+   "summaryBy": "lead"
   },
   {
    "title": "젠틀몬스터와 삼성전자, 구글이 그려가는 아이웨어의 미래",
@@ -47,7 +76,7 @@
     "삼성전자"
    ],
    "id": "109356e9c890",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자·SK하이닉스 시총 비중 45% 아래로 하락",
@@ -58,7 +87,7 @@
     "삼성전자"
    ],
    "id": "8d7fb7783b61",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자·SK하이닉스 시총 비중, 7개월 만에 최저",
@@ -69,7 +98,7 @@
     "삼성전자"
    ],
    "id": "df3654f77768",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자·그룹, 모덱서스 19조 인수…바이오·로봇 M&A 확장",
@@ -80,7 +109,7 @@
     "삼성전자"
    ],
    "id": "297dfe49c77a",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "같은 연봉인데 성과급 14억 vs 8억…삼성전자 ‘고과 전쟁’",
