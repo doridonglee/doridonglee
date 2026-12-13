@@ -2,6 +2,520 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자, 국내 AI반도체 설계기업 리벨리온 투자 검토",
+   "link": "https://www.yonhapnewstv.co.kr/news/AKR20261213155529Ar8",
+   "source": "연합뉴스TV",
+   "published": "2026-12-13T06:55:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "64c7c3f44799",
+   "summary": "삼성전자가 국내 AI 반도체 설계 기업 리벨리온에 지분 투자를 검토하는 것으로 알려졌습니다. 업계에 따르면 삼성전자는 최근 미국 법인을 통해 리벨리온에 3천억원 안팎 규모를 투자하는 방안을 논의하고 있습니다.",
+   "brief": "삼성전자가 국내 AI 반도체 설계 기업 리벨리온에 지분 투자를 검토하는 것으로 알려졌습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 리벨리온에 3000억 규모 지분 투자 검토",
+   "link": "https://www.newspim.com/news/view/20261213000095",
+   "source": "뉴스핌",
+   "published": "2026-12-13T06:53:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0f402b66e16b",
+   "summary": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. [서울=뉴스핌] 김신영 기자 = 삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 수천억원대 지분 투자를 검토하고 있다.",
+   "brief": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, SK하이닉스 맹추격…HBM 점유율 격차 9%p",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322065",
+   "source": "월요신문",
+   "published": "2026-12-13T06:44:59Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "58425a945fd2",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토",
+   "link": "https://www.etnews.com/20261213000096",
+   "source": "전자신문",
+   "published": "2026-12-13T06:31:24Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "abf4a14b50f6",
+   "summary": "삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 지분 투자를 검토하는 것으로 알려졌다. 13일 업계에 따르면 삼성전자는 최근 미국 법인을 통해 국내 팹리스 기업 리벨리온에 투자하는 방안을 논의 중이다.",
+   "brief": "삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 지분 투자를 검토하는 것으로 알려졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 리벨리온 지분 투자 추진…설계·파운드리·HBM 'AI 원팀'",
+   "link": "https://m.joseilbo.com/news/view.htm?newsid=581693",
+   "source": "조세일보",
+   "published": "2026-12-13T06:29:56Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "cf7507b50cc3",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 리벨리온에 3000억원 규모 지분 투자 검토",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/13/2FRNFXCWN5BT5DIZGOI7CVYYCU/",
+   "source": "Chosunbiz",
+   "published": "2026-12-13T06:27:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a9c792b8ae95",
+   "summary": "삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 3000억원 안팎의 지분 투자를 검토하는 것으로 알려졌다. 13일 업계에 따르면 삼성전자는 최근 미국 법인을 통해 국내 반도체 설계 전문 기업(팹리스) 리벨리온에 투자하는 방안을 논의 중이다.",
+   "brief": "삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 3000억원 안팎의 지분 투자를 검토하는 것으로 알려졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "HBM 시장, SK하이닉스 선두 속 삼성전자와 격차 줄어",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003256",
+   "source": "IT조선",
+   "published": "2026-12-13T06:24:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7811e52a602a",
+   "summary": "SK하이닉스가 선두에 있는 글로벌 HBM(고대역폭메모리) 시장에서 삼성전자의 거센 추격이 이어지고 있다.",
+   "brief": "SK하이닉스가 선두에 있는 글로벌 HBM(고대역폭메모리) 시장에서 삼성전자의 거센 추격이 이어지고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "1년 새 격차 ‘33→9%p’로…삼성전자, HBM 점유율 SK하이닉스 ‘맹추격’",
+   "link": "https://www.mk.co.kr/news/business/12232878",
+   "source": "매일경제",
+   "published": "2026-12-13T06:22:27Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "60402051a345",
+   "summary": "삼성전자가 고대역폭메모리(HBM) 시장에서 SK하이닉스와의 점유율 격차를 한 자릿수로 좁히며 반격에 나섰다. 차세대 제품인 HBM4 매출이 본격적으로 발생하기 시작하면서 내년에는 시장 주도권을 둘러싼 경쟁이 한층 치열해질 전망이다.",
+   "brief": "삼성전자가 고대역폭메모리(HBM) 시장에서 SK하이닉스와의 점유율 격차를 한 자릿수로 좁히며 반격에 나섰다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CES서 702L '비스포크 AI 냉장고' 공개",
+   "link": "https://www.newspim.com/news/view/20261213000072",
+   "source": "뉴스핌",
+   "published": "2026-12-13T06:21:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "81e91b340bca",
+   "summary": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. 삼성전자가 13일 CES 2027에서 702L 냉장고 신제품을 공개한다고 밝혔다.",
+   "brief": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, ‘AI 반도체 설계’ 리벨리온에 지분 투자 검토",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005118",
+   "source": "아시아투데이",
+   "published": "2026-12-13T06:18:19Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4f6405e55367",
+   "summary": "13일 업계에 따르면 삼성전자는 최근 미국 법인을 통해 국내 팹리스 기업 리벨리온에 투자하는 방안을 논의 중으로 전해졌다.",
+   "brief": "13일 업계에 따르면 삼성전자는 최근 미국 법인을 통해 국내 팹리스 기업 리벨리온에 투자하는 방안을 논의 중으로 전해졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 키친핏 냉장고 용량 702ℓ로 확대…단열 기술 혁신",
+   "link": "https://www.kyeonggi.com/article/20261213580163",
+   "source": "경기일보",
+   "published": "2026-12-13T06:14:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6bcb97ec9978",
+   "summary": "삼성전자가 주방 가구장에 딱 맞게 설치하는 키친핏 냉장고의 용량을 700ℓ 이상으로 확대했다. 냉장고 벽면까지 단열재 두께를 줄이는 기술을 적용해 외형은 유지하면서 내부 공간을 넓힌 것으로, 공간 효율과 대용량 수납을 동시에 겨냥했다.",
+   "brief": "삼성전자가 주방 가구장에 딱 맞게 설치하는 키친핏 냉장고의 용량을 700ℓ 이상으로 확대했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 토종 AI 반도체 리벨리온에 3000억 투자 추진",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95SGROekRBZzZCeU9GSnNESUx2STJMaE9ldmdmeHpPQXAyeFQ2emctTlhUTENWNnFxV0dFWGhoWGFJRk50cGFUQzJjVUJERU43empXbTVVRHpILWczcFVhWFBwRzI?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-13T06:13:12Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "620f2bc56474",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 하반기 글로벌 전략협의회 돌입…AI·메드텍·로봇 사업 전략 모색",
+   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631301",
+   "source": "메디컬투데이",
+   "published": "2026-12-13T06:12:08Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5e9415123d1f",
+   "summary": "삼성전자가 하반기 글로벌 전략협의회를 열고 내년도 사업 전략 수립에 나선다.",
+   "brief": "삼성전자가 하반기 글로벌 전략협의회를 열고 내년도 사업 전략 수립에 나선다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449343",
+   "source": "연합인포맥스",
+   "published": "2026-12-13T06:10:23Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9e904e3114ab",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, HBM 점유율 35%…SK하이닉스와 격차 9%p",
+   "link": "https://www.newstomato.com/ReadNews.aspx?no=1323971",
+   "source": "뉴스토마토",
+   "published": "2026-12-13T05:57:46Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ca03de5ac1ea",
+   "summary": "[뉴스토마토 이명신 기자] 삼성전자(005930)가 고대역폭메모리(HBM) 시장 점유율을 끌어올리며 1위 SK하이닉스(000660)와의 격차를 1년 만에 한 자릿수로 좁혔습니다. 올해 3분기 양사의 점유율 차이는 9%포인트(p)로, 지난해 같은 기간 33%p에서 크게 줄었습니다.",
+   "brief": "[뉴스토마토 이명신 기자] 삼성전자(005930)가 고대역폭메모리(HBM) 시장 점유율을 끌어올리며 1위 SK하이닉스(000660)와의 격차를 1년 만에 한 자릿수로 좁혔습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 국내 최대 702L '비스포크 AI 키친핏 냉장고' 공개",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306534",
+   "source": "파이낸셜포스트",
+   "published": "2026-12-13T05:53:43Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "196f550dd80c",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 16일 글로벌 전략협의회…DX 실적 반등 해법 찾는다",
+   "link": "https://www.metroseoul.co.kr/article/20261213500512",
+   "source": "메트로신문",
+   "published": "2026-12-13T05:53:38Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ac1f8dbf4299",
+   "summary": "삼성전자가 오는 16일부터 하반기 글로벌 전략협의회를 열고 인공지능(AI) 기반 프리미엄 제품 판매 확대와 신사업 육성을 통한 디바이스경험(DX)부문의 실적 반등 방안을 모색한다. 13일 업계에 따르면 삼성전자 DX부문은 16일 모바일경험(MX)사업부를 시작으로 17일 영상디스플레이·생활가전사업부, 18일 전사 순으로 경영전략회의를 진행한다.",
+   "brief": "삼성전자가 오는 16일부터 하반기 글로벌 전략협의회를 열고 인공지능(AI) 기반 프리미엄 제품 판매 확대와 신사업 육성을 통한 디바이스경험(DX)부문의 실적 반등 방안을 모색한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "DS 수억 vs DX 600만원⋯ 삼성전자 ‘성과급 갈등’ 법정으로",
+   "link": "https://www.viva100.com/article/20261213500340",
+   "source": "브릿지경제",
+   "published": "2026-12-13T05:47:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a5707b21204a",
+   "summary": "삼성전자 내부 성과급 갈등이 노조 간 분열과 법적 다툼으로 번지고 있다. 실적 호황인 반도체(DS) 부문과 부진을 겪는 가전·모바일(DX) 부문 간 보상 격차가 노조 내부의 이해관계 충돌로 이어지면서다.",
+   "brief": "삼성전자 내부 성과급 갈등이 노조 간 분열과 법적 다툼으로 번지고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CES 2027서 국내 키친핏 최대 용량 '비스포크 AI 냉장고' 공개",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GTUxwdjRpQWlYakg0TG9Xd0ZMSnNORTdFYzlQbVptWDB4dzJRaVV2eE1keFlWZDd1Y2Fab0wxZkFONkRzelhUcHhBaEllcmdFWHdSRlFyQWNLRlM2TW5CQlczZXhHZTFVb09LZHN2dmV0dU0?oc=5",
+   "source": "비즈니스포스트",
+   "published": "2026-12-13T05:34:32Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7f2320f74e09",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, AI반도체 '리벨리온' 지분 투자 검토…규모 3천억원 안팎",
+   "link": "https://www.dhilbo.co.kr/news/articleView.html?idxno=2717",
+   "source": "동행일보",
+   "published": "2026-12-13T05:31:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "cbe3e58e4deb",
+   "summaryTries": 1
+  },
+  {
+   "title": "[단독] 삼성전자, 미래 먹거리로 NPU 낙점…K-AI칩 생태계 키운다",
+   "link": "https://www.sedaily.com/article/20126014",
+   "source": "서울경제",
+   "published": "2026-12-13T05:29:46Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "538c246a7c20",
+   "summary": "삼성전자(005930)가 리벨리온에 2억 달러(약 2655억 원)의 자금을 투입하기로 한 것은 신경망처리장치(NPU)를 미래 성장 동력으로 삼아 국산 인공지능(AI) 반도체 산업을 본격적으로 육성하겠다는 전략적 결단으로 풀이된다.",
+   "brief": "",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[단독] 삼성전자, 리벨리온에 2억 달러 투자한다",
+   "link": "https://www.sedaily.com/article/20126013",
+   "source": "서울경제",
+   "published": "2026-12-13T05:29:33Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b06cba27966a",
+   "summary": "삼성전자(005930)가 국내 인공지능(AI) 반도체 스타트업 리벨리온에 약 2억 달러(약 2655억 원)를 투자한다. 파운드리(반도체 위탁생산)와 메모리반도체 등 핵심 사업에서 시너지를 내는 동시에 국내 AI 반도체 산업을 키워 AI 인프라 경쟁력을 높이려는 행보로 풀이된다.",
+   "brief": "삼성전자(005930)가 국내 인공지능(AI) 반도체 스타트업 리벨리온에 약 2억 달러(약 2655억 원)를 투자한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[반도체포커스] 삼성전자·SK하이닉스, 낸드 증설에 신중…AI용 고부가 제품 중심 재편",
+   "link": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904678",
+   "source": "이코노미트리뷴",
+   "published": "2026-12-13T05:26:49Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2bb7e1e07735",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 16일 글로벌 전략협의회…AI·공조로 성장 모색",
+   "link": "https://www.speconomy.com/news/articleView.html?idxno=420977",
+   "source": "스페셜경제",
+   "published": "2026-12-13T05:23:07Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "49796ba10a5f",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 2027년형 비스포크 AI 키친핏 냉장고 내달 '더 퍼스트룩'서 공개",
+   "link": "http://www.paxetv.com/news/articleView.html?idxno=289302",
+   "source": "팍스경제TV",
+   "published": "2026-12-13T05:21:18Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4daec47dbf06",
+   "summary": "삼성전자가 다음 달 4일(현지시간) 미국 라스베이거스에서 'CES 2027'에 앞서 여는 '더 퍼스트룩' 행사에서 2027년형 '비스포크 AI 키친핏 냉장고'를 선보입니다. 키친핏은 주방 가구장 깊이에 맞춰 설치하는 냉장고입니다.",
+   "brief": "삼성전자가 다음 달 4일(현지시간) 미국 라스베이거스에서 'CES 2027'에 앞서 여는 '더 퍼스트룩' 행사에서 2027년형 '비스포크 AI 키친핏 냉장고'를 선보입니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토",
+   "link": "https://stock.mk.co.kr/news/view/1216338",
+   "source": "매일경제 마켓",
+   "published": "2026-12-13T05:19:58Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "11b1c2037670",
+   "summary": "삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 지분 투자를 검토하는 것으로 알려졌다. 13일 업계에 따르면 삼성전자는 최근 미국 법인을 통해 국내 팹리스 기업 리벨리온에 투자하는 방안을 논의 중이다.",
+   "brief": "삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 지분 투자를 검토하는 것으로 알려졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 시총 비중 45% 붕괴...7개월 만에 최저",
+   "link": "https://www.m-economynews.com/news/article.html?no=74353",
+   "source": "M이코노미뉴스",
+   "published": "2026-12-13T05:19:32Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e83855b7ca26",
+   "summary": "삼성전자와 SK하이닉스의 주가가 잇따라 급락하면서 두 종목의 코스피 내 시가총액 비중이 45% 아래로 떨어졌다. 인공지능(AI) 인프라 투자에 대한 불확실성과 미국의 긴축 기조가 맞물리면서 7개월 만에 최저치를 기록했다.",
+   "brief": "삼성전자와 SK하이닉스의 주가가 잇따라 급락하면서 두 종목의 코스피 내 시가총액 비중이 45% 아래로 떨어졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 키친핏 냉장고 내부 설계 손질…공간 효율 높인다",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2030359",
+   "source": "매일일보",
+   "published": "2026-12-13T05:19:17Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ec14dfc8b007",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 얇은 단열재로 용량 키운 ‘키친핏’ 냉장고 공개",
+   "link": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612131233275730056",
+   "source": "대한경제",
+   "published": "2026-12-13T05:17:44Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ff94ce36ff60",
+   "summary": "삼성전자가 냉장고 벽면 단열재를 얇게 만들어 내부 용량을 702L까지 키운 2027년형 ‘비스포크 AI 키친핏 냉장고’를 공개한다고 13일 밝혔다. 키친핏은 국내 가정의 주방 가구장 깊이를 기준으로 장 안에 꼭 맞게 들어가도록 만든 삼성전자 냉장고 제품군이다.",
+   "brief": "삼성전자가 냉장고 벽면 단열재를 얇게 만들어 내부 용량을 702L까지 키운 2027년형 ‘비스포크 AI 키친핏 냉장고’를 공개한다고 13일 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "HBM 시장 판도 바뀌나…삼성전자-SK하이닉스 격차 9%p",
+   "link": "https://www.news2day.co.kr/article/20261213500074",
+   "source": "뉴스투데이",
+   "published": "2026-12-13T05:17:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3c7ab20ef03b",
+   "summary": "SK하이닉스와 삼성전자의 글로벌 HBM(고대역폭메모리) 시장 점유율 차이가 한 자릿수로 줄어든 것으로 나타났다. 삼성전자 점유율이 빠르게 증가하면서 선두 SK하이닉스와의 경쟁 구도가 한층 치열해지는 모습이다.",
+   "brief": "SK하이닉스와 삼성전자의 글로벌 HBM(고대역폭메모리) 시장 점유율 차이가 한 자릿수로 줄어든 것으로 나타났다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "“내 특허인데 내 것이 아니었네”…UUSI, 삼성전자 상대 11년 특허 소송 최종 패소",
+   "link": "https://www.ipdaily.co.kr/2026/12/13/14/16/20/52492/%EB%82%B4-%ED%8A%B9%ED%97%88%EC%9D%B8%EB%8D%B0-%EB%82%B4-%EA%B2%83%EC%9D%B4-%EC%95%84%EB%8B%88%EC%97%88%EB%84%A4uusi-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%83%81%EB%8C%80/",
+   "source": "IPDaily",
+   "published": "2026-12-13T05:16:20Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5e0a0d5195ea",
+   "summaryTries": 1
+  },
+  {
+   "title": "'CES 2027' 삼성전자, 최대용량 '비스포크 AI 키친핏 냉장고' 공개",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094477",
+   "source": "신아일보",
+   "published": "2026-12-13T05:16:05Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0d381f2e0f6e",
+   "summaryTries": 1
+  },
+  {
+   "title": "대차거래는 같이 줄었는데...삼성전자-SK하이닉스 공매도 왜 이래?",
+   "link": "https://www.fnnews.com/news/202612130857116486",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-13T05:15:31Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4d99a3b053ff",
+   "summary": "[파이낸셜뉴스] 국내 증시가 조정 국면에 접어든 가운데 삼성전자와 SK하이닉스 대차거래-공매도 잔고가 엇갈리고 있다. 두 종목 모두 대차거래가 줄었지만 SK하이닉스는 공매도 잔고가 급반등한 반면 삼성전자는 최근 한달새 최저 수준으로 떨어졌다.",
+   "brief": "[파이낸셜뉴스] 국내 증시가 조정 국면에 접어든 가운데 삼성전자와 SK하이닉스 대차거래-공매도 잔고가 엇갈리고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 16일부터 글로벌 전략회의, AI제품·신사업으로 실적 반등 모색",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NVGc1dm9JUmE3V0hPLXFoaEZkUHI3ckxFX0VPbjhFYTUzRmN4RGtnRDZabUtJZ1h5ZnpoMktGWE5Ya09OZnVZX0s4T3BCMWFjWVY4bEVNWGUzbmc1azdZVExpbnd6Y1huOFNUX3RBWm1HRzA?oc=5",
+   "source": "비즈니스포스트",
+   "published": "2026-12-13T05:12:45Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "970ca9394c9a",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, HBM 시장 맹추격...SK하이닉스와 격차 33%p서 9%p로",
+   "link": "https://www.m-economynews.com/news/article.html?no=74351",
+   "source": "M이코노미뉴스",
+   "published": "2026-12-13T05:06:08Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2e51dd3d65dd",
+   "summary": "글로벌 고대역폭메모리(HBM) 시장에서 삼성전자가 SK하이닉스와의 점유율 격차를 1년 만에 한 자릿수로 좁혔다. 차세대 HBM4 시장이 본격적으로 열리면서 양사의 주도권 경쟁이 더욱 치열해질 전망이다.",
+   "brief": "글로벌 고대역폭메모리(HBM) 시장에서 삼성전자가 SK하이닉스와의 점유율 격차를 1년 만에 한 자릿수로 좁혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 DX, 칩플레이션 뚫고 에이전틱 AI로 반등 노린다…16일 전략협의회",
+   "link": "https://www.wikitree.co.kr/articles/1182833",
+   "source": "위키트리",
+   "published": "2026-12-13T05:03:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ffbef85beac6",
+   "summary": "삼성전자가 내년 신제품 전략의 전면에 에이전틱 AI(스스로 판단하고 실행하는 인공지능)를 내세울 것으로 알려졌다. 메모리 가격 급등으로 수익성 확보에 어려움을 겪은 디바이스경험(DX)부문이 AI 프리미엄 제품과 데이터센터 냉각·로봇 같은 신사업으로 반등을 꾀한다는 구상이다.",
+   "brief": "삼성전자가 내년 신제품 전략의 전면에 에이전틱 AI(스스로 판단하고 실행하는 인공지능)를 내세울 것으로 알려졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 16일부터 내년 전략 집중 논의… 글로벌 전략회의 시작",
+   "link": "https://www.hankookilbo.com/news/article/amp/A2026121313380004867",
+   "source": "한국일보",
+   "published": "2026-12-13T05:02:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c158d5e5c65d",
+   "summary": "삼성전자가 16일부터 하반기 글로벌 전략협의회를 열고 내년 사업계획을 수립한다. 로봇을 비롯한 미래 신성장 사업을 육성하고 인공지능(AI) 프리미엄 제품을 중심으로 실적 반등의 발판을 마련하는 방안을 집중 논의할 것으로 전망된다.",
+   "brief": "삼성전자가 16일부터 하반기 글로벌 전략협의회를 열고 내년 사업계획을 수립한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, SK하이닉스 턱밑까지 추격…HBM 점유율 격차 1년 만에 33→9%포인트",
+   "link": "https://www.joongang.co.kr/article/25487055",
+   "source": "중앙일보",
+   "published": "2026-12-13T05:01:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d25bb5eb3880",
+   "summary": "글로벌 고대역폭 메모리(HBM) 시장에서 삼성전자가 SK하이닉스를 빠르게 추격하면서 양사의 시장 점유율 격차가 한 자릿수로 좁혀졌다. SK하이닉스가 여전히 시장 선두를 지키고 있지만 삼성전자가 점유율을 큰 폭으로 끌어올리면서 글로벌 HBM 시장 판도에 변화가 나타나고 있다.",
+   "brief": "글로벌 고대역폭 메모리(HBM) 시장에서 삼성전자가 SK하이닉스를 빠르게 추격하면서 양사의 시장 점유율 격차가 한 자릿수로 좁혀졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CES서 702L ‘비스포크 AI 키친핏 냉장고’ 공개",
+   "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315272",
+   "source": "FETV",
+   "published": "2026-12-13T05:01:43Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ebeb1c3da05c",
+   "summary": "삼성전자가 외형을 유지하면서 내부 용량을 최대 62L 늘린 키친핏 냉장고를 선보인다. 단열재 두께를 줄이는 기술을 벽면까지 확대 적용해 수납공간을 확보했다는 설명이다.",
+   "brief": "삼성전자가 외형을 유지하면서 내부 용량을 최대 62L 늘린 키친핏 냉장고를 선보인다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, SK하이닉스 턱밑까지 추격…HBM 점유율 격차 1년 만에 33→9%포인트",
+   "link": "https://www.koreadaily.com/article/20261212210234725",
+   "source": "미주중앙일보",
+   "published": "2026-12-13T05:01:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "71e89f194eba",
+   "summary": "글로벌 고대역폭 메모리(HBM) 시장에서 삼성전자가 SK하이닉스를 빠르게 추격하면서 양사의 시장 점유율 격차가 한 자릿수로 좁혀졌다.",
+   "brief": "글로벌 고대역폭 메모리(HBM) 시장에서 삼성전자가 SK하이닉스를 빠르게 추격하면서 양사의 시장 점유율 격차가 한 자릿수로 좁혀졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CES 2027서 702L '비스포크 AI 키친핏 냉장고' 공개",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuS0E0QmZnbFNtckxvTFk1SzVSUGtlckdpU016aWV6R2xTaGU5bm9xVS1xMjBYbnNCajR6MnFTelZLNHdUMXZxbEJscWV0T0dId253TWNHTEVvQ1dXUjM5UERXWEFSUXl2ekZobHFERQ?oc=5",
+   "source": "비즈니스플러스",
+   "published": "2026-12-13T04:59:58Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5a0543af4281"
+  },
+  {
+   "title": "삼성전자, HBM 시장서도 ‘두각’…하이닉스와 점유율 격차 한자릿수로",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lVTlERmxQZlA4c3FJN3FWZC1nZlAzOTRGdzlmV1lFR0VFOTc3S1M2Nmt5OXBlNy1SVWpCYTBkQUJrT1FrRm9fdDRNbHpfVHZmZldzYk1tTDdIRkpvZmw2b1YwNkZmOUwwVVhMdkhWMExmczd4?oc=5",
+   "source": "부산일보",
+   "published": "2026-12-13T04:59:48Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "28f64394ec69"
+  },
+  {
    "title": "단열재 줄여 62L 더…삼성전자 ‘비스포크 AI 키친핏’ 선보인다",
    "link": "https://www.econovill.com/news/articleView.html?idxno=760612",
    "source": "ER 이코노믹리뷰",
@@ -13,6 +527,16 @@
    "summary": "삼성전자가 냉장고 벽면 단열재를 얇게 줄여 키친핏 냉장고 용량을 702L까지 늘린다. 삼성전자는 2027년 1월 4일(현지시간) 미국 라스베이거스 단독 전시관에서 여는 ‘더 퍼스트룩(The First Look)’ 행사에서 이 신제품을 선보인다고 13일 밝혔다.",
    "brief": "삼성전자가 냉장고 벽면 단열재를 얇게 줄여 키친핏 냉장고 용량을 702L까지 늘린다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "SK하이닉스·삼성전자 HBM 점유율 격차 대폭 줄었다",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95dzl2OWtkR0k5c3piZVp4YmlPLWFvT2E0Z1kwM3lfelczWlVjWVdNMVRMcTFka3FYRlpLYlg1RFJDMWdWc0RWREJHVUI1QQ?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-13T04:43:05Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "91a68ba596c5"
   },
   {
    "title": "SK하이닉스·삼성전자 HBM 점유율 격차 33%p→9%p",
@@ -148,6 +672,16 @@
    "summaryTries": 1
   },
   {
+   "title": "삼성전자 702L 키친핏 냉장고 CES 공개",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92YkFTVDU4c1NfM2RZOWp2M2JYX1E1ZFMyNlF2ZkxVVThqMzFNNFhqLWZLa0F2QksweFF0dEJvRTJnOWd0dy1KV05yTFViVEpsVzFXRzA1MnVoWWYyTHl1dzg4eU5URHM1QzAtM29kSQ?oc=5",
+   "source": "전남일보|진일보",
+   "published": "2026-12-13T03:06:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ece9fca5b648"
+  },
+  {
    "title": "기관 '삼성에스디에스'·외인 '삼성SDI'·개인 '삼성전자' 1위 [주간 코스피 순매수- 2026년 12월7일~12월11일]",
    "link": "https://www.fntimes.com/html/view.php?ud=202612121546199677179ad43907_18",
    "source": "한국금융신문",
@@ -207,6 +741,16 @@
    "summary": "삼성전자(005930)가 오는 16일부터 하반기 글로벌 전략회의를 열고 내년 사업 전략을 논의한다. 이번 글로벌 전략협의회에서 디바이스경험(DX) 부문의 인공지능(AI)을 통한 제품 차별화와 수익성 개선 방안을 모색할 것으로 관측된다.",
    "brief": "삼성전자(005930)가 오는 16일부터 하반기 글로벌 전략회의를 열고 내년 사업 전략을 논의한다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, '에이전틱 AI'·로봇 승부수…16일 글로벌 전략회의",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ybXVVNmZVakY3RDU1bkRmU0Y3a09OTk90NVN1cXd1dVlEVzdrNThiWE9weUUtX01iYmdCNk5ybEY0dzBhM2Z2Nk1TQ0t1LV9xNzN4M0VSemxkUQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-13T02:38:43Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d109b625a132"
   },
   {
    "title": "폭락장에 삼성전자 쓸어 담은 부자·초고수…전력·로봇·금융주도 ‘찜’",
@@ -466,6 +1010,16 @@
    "summary": "삼성전자(175,900원 ▼11,000 -5.89%)가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·IT(정보기술) 전시회 'CES 2027'에 앞서 자체 전시회 '더 퍼스트룩'(The First Look)을 열고 '비스포크 AI 키친핏 냉장고' 신제품을 공개한다고 13일 밝혔다.",
    "brief": "",
    "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 702ℓ 키친핏 냉장고 공개…국내 최대 용량 구현",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xMFdQWVN3cHdLa2U4ZUJ2UVdvYV8xNkNXU2JjbW9LUmJsMlBhcVVyQnoyd2F3ZWhRWFdnYm1SckgxUlRodURZTG9jczUzZGNXUnlmRlMwVGRWQU1nSEowVmVSVW9MRjBQYUtJUmsyTdIBc0FVX3lxTFA2RHB1RjQwemNnOEFXdFE5d2JOUXN0cXA1VWNLTDJxMjY2azFFUGlwYlZfV1pCVGlQcmdjcUdrY3RqSWFfRkhjVnM5Z3ZyX0RaZ2NUR1l0YTlSWExYMV9EWkFTc0lzbXl2UUVaRkF4MFl1S3M?oc=5",
+   "source": "뉴스웍스",
+   "published": "2026-12-13T01:37:33Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4066699e299d"
   },
   {
    "title": "삼성전자, CES2027서 최대 용량 구현한 키친핏 냉장고 공개",
@@ -853,6 +1407,16 @@
    ],
    "id": "f843c3b41553",
    "summaryTries": 1
+  },
+  {
+   "title": "키친핏인데 용량 최대로 크게…삼성전자, 비스포크 신제품 공개",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GeFlJUkFWeGJhNk50QVFxdjJRTGFSUU0yVDVDTnByU2pkRXhxZGhpRmhBUWdOR0RPYmxoMW1KNUd3Qm5jV3VPV2oyRGE5R2tLVTNJV2VIVTZra0nSAWBBVV95cUxQTWU0VjlaTENUZHpLaFJtVGpIVXpKR211aExfWlhYdEwtVVNyc2U0U1Q0NjdOTzRmV3IzUE9pQzJzZ2RNSjktQjRFcnRfMEJxWVo2VlJVWTBmYjFfOXZHTWw?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-13T01:00:01Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "534ccfc29e3a"
   },
   {
    "title": "삼성전자, CES 2027서 국내 최대 702L 키친핏 냉장고 공개",
