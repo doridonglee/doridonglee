@@ -2,6 +2,31 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자 자회사 세메스, 노동조합 단체교섭 출정",
+   "link": "https://www.globalnewsagency.kr/news/articleView.html?idxno=510727",
+   "source": "글로벌뉴스통신GNA",
+   "published": "2026-12-13T16:32:10Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "b4406f867913",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자는 사들였는데 SK하이닉스는 4.4조 팔았다…개인·기관까지 돌아선 이유는",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=10163",
+   "source": "데일리25",
+   "published": "2026-12-13T15:05:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a6cda78a1eb1",
+   "summary": "삼성전자와 SK하이닉스를 바라보는 투자자들의 시각이 엇갈리고 있다.",
+   "brief": "삼성전자와 SK하이닉스를 바라보는 투자자들의 시각이 엇갈리고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자, 702리터 용량 ‘2027년형 비스포크 AI 키친핏 냉장고’ 공개..특징은?",
    "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63443",
    "source": "데일리카",
@@ -217,6 +242,19 @@
    "summaryTries": 2
   },
   {
+   "title": "삼성전자, 토종 AI칩 '리벨리온'에 2억 달러 베팅…'K-엔비디아·턴키 동맹' 시동",
+   "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9518",
+   "source": "https://www.moneystorm.kr/",
+   "published": "2026-12-13T10:16:52Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2bcea2415d14",
+   "summary": "삼성전자가 국내 대표 인공지능(AI) 반도체 설계 기업(팹리스) 리벨리온에 약 2억 달러(약 2655억~3000억원 안팎) 규모의 지분 투자를 추진한다.",
+   "brief": "삼성전자가 국내 대표 인공지능(AI) 반도체 설계 기업(팹리스) 리벨리온에 약 2억 달러(약 2655억~3000억원 안팎) 규모의 지분 투자를 추진한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자, ‘에이전틱 AI’로 TV·가전 실적 반등 노린다",
    "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/13/20261213500104",
    "source": "서울신문",
@@ -239,6 +277,17 @@
    ],
    "id": "2523e3314d60",
    "summaryTries": 2
+  },
+  {
+   "title": "삼성전자, 국내 AI반도체기업 리벨리온 투자 검토",
+   "link": "https://www.yna.co.kr/view/MYH20261213013400038",
+   "source": "연합뉴스",
+   "published": "2026-12-13T09:42:01Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0c51cf545d07",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, 국내 AI반도체기업 리벨리온 투자 검토",
@@ -1083,7 +1132,7 @@
     "삼성전자"
    ],
    "id": "71f60a3d3bc7",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "'CES 2027' 삼성전자, 최대용량 '비스포크 AI 키친핏 냉장고' 공개",
@@ -2450,7 +2499,7 @@
     "삼성전자"
    ],
    "id": "292dec372806",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 16일부터 글로벌 전략회의…내년 전략 집중 논의",
@@ -2487,7 +2536,7 @@
     "삼성전자"
    ],
    "id": "0e1753e44433",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 살 사람이 없다…‘수급 공백’ 풀 열쇠는 1월 말 [왕개미연구소]",
