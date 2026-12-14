@@ -2,6 +2,578 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자 3000억까지...돈 급하지 않은 리벨리온, IPO '미적'",
+   "link": "https://www.investchosun.com/site/data/html_dir/2026/12/14/2026121480056.html",
+   "source": "인베스트조선",
+   "published": "2026-12-14T01:42:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0c97baed434d",
+   "summary": "국내 인공지능(AI) 반도체 기업 리벨리온의 기업공개(IPO) 일정이 당초 시장의 예상보다 늦어지고 있다. 올 하반기 상장예비심사 청구가 예상됐으나 연말까지 상장시장과 일정 모두 정해지지 않았다.",
+   "brief": "국내 인공지능(AI) 반도체 기업 리벨리온의 기업공개(IPO) 일정이 당초 시장의 예상보다 늦어지고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 리벨리온에 2655억 투자…국산 AI칩 ‘동맹’ 속도",
+   "link": "https://www.sedaily.com/article/20126301",
+   "source": "서울경제",
+   "published": "2026-12-14T01:36:28Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "29fc72187db1",
+   "summary": "독자 유형별 맞춤 뉴스 6개를 선별해 제공합니다.",
+   "brief": "독자 유형별 맞춤 뉴스 6개를 선별해 제공합니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 반도체 사업장, 스마트글래스 반입 제한… 보안 강화",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3457225",
+   "source": "천지일보",
+   "published": "2026-12-14T01:34:39Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "84afb81bbeb9",
+   "summary": "삼성전자가 반도체 사업장에서 스마트글래스의 사내 반입을 원칙적으로 금지했다.",
+   "brief": "삼성전자가 반도체 사업장에서 스마트글래스의 사내 반입을 원칙적으로 금지했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 코스피 시총 비중 44.59%…반도체주 반등 시험대",
+   "link": "https://www.newsin.co.kr/news/articleView.html?idxno=135597",
+   "source": "뉴스인",
+   "published": "2026-12-14T01:34:25Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5fc84ea23401",
+   "summary": "코스피 상승을 이끌었던 삼성전자와 SK하이닉스의 시가총액 비중이 7개월 만에 최저 수준으로 떨어졌다. 14일 한국거래소에 따르면 직전 거래일인 지난 11일 기준 삼성전자와 SK하이닉스의 합산 시가총액은 1851조7813억원으로 집계됐다.",
+   "brief": "코스피 상승을 이끌었던 삼성전자와 SK하이닉스의 시가총액 비중이 7개월 만에 최저 수준으로 떨어졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 “스마트글래스 반입 제한”…보안 정책 강화",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=760691",
+   "source": "ER 이코노믹리뷰",
+   "published": "2026-12-14T01:29:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "528b8315f51b",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 반도체 부문 \"스마트안경 반입 한시적 제한\"",
+   "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214102813D5P",
+   "source": "연합뉴스TV",
+   "published": "2026-12-14T01:28:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9d242c7eab08",
+   "summary": "삼성전자 반도체 사업을 담당하는 DS부문이 스마트안경의 사내 반입을 한시적으로 제한합니다. 업계에 따르면 삼성전자 DS부문은 사내 공지를 통해 “별도의 반입·사용 기준이 마련될 때까지 스마트안경 반입을 제한한다“고 안내했습니다.",
+   "brief": "삼성전자 반도체 사업을 담당하는 DS부문이 스마트안경의 사내 반입을 한시적으로 제한합니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 토종 AI반도체 리벨리온에 3000억 투자 추진",
+   "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367466",
+   "source": "중소기업신문",
+   "published": "2026-12-14T01:22:25Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7a4e4dbd36be",
+   "summary": "삼성전자가 국내 인공지능(AI) 반도체 설계 전문기업(팹리스) 리벨리온에 3000억원 규모의 지분 투자를 추진한다. 14일 투자은행(IB) 업계에 따르면 삼성전자는 최근 북미 사업을 총괄하는 미국법인을 통해 리벨리온에 3000억원을 투자하는 방안을 논의 중이다.",
+   "brief": "삼성전자가 국내 인공지능(AI) 반도체 설계 전문기업(팹리스) 리벨리온에 3000억원 규모의 지분 투자를 추진한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, AI 스마트글래스 사내 반입 통제…반도체 부문은 원칙적 금지",
+   "link": "https://www.ajunews.com/view/20261214101454645",
+   "source": "아주경제",
+   "published": "2026-12-14T01:22:14Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "393a9b906a1b",
+   "summary": "삼성전자가 인공지능(AI) 스마트글래스를 통한 사내 기밀 유출을 막기 위해 사업장 내 반입·보안 규정을 대폭 강화했다. 14일 업계에 따르면 삼성전자 반도체 (DS)부문은 이날 사내 공지를 통해 \"별도 관리 기준이 마련될 때까지 모든 스마트글래스의 사업장 반입을 제한한다\"고 안내했다.",
+   "brief": "삼성전자가 인공지능(AI) 스마트글래스를 통한 사내 기밀 유출을 막기 위해 사업장 내 반입·보안 규정을 대폭 강화했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 16일 글로벌 전략회의 돌입…'실적 반등·신성장' 총력전",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91419",
+   "source": "인더스트리뉴스",
+   "published": "2026-12-14T01:20:24Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5575ceb68955",
+   "summaryTries": 1
+  },
+  {
+   "title": "[특징주] SV인베스트먼트, 삼성전자 리벨리온 3000억 투자 검토.. '급등'",
+   "link": "https://www.g-enews.com/article/Economy/2026/12/20261214100439358144093b5d4e_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-14T01:15:17Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d8037c1c9df5",
+   "summary": "SV인베스트먼트가 장 초반 25% 넘게 급등하고 있다.",
+   "brief": "SV인베스트먼트가 장 초반 25% 넘게 급등하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 반도체 부문, 스마트안경 반입 금지…기술 유출 우려",
+   "link": "https://www.joongang.co.kr/article/25487261",
+   "source": "중앙일보",
+   "published": "2026-12-14T01:13:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f537f72f88ff",
+   "summary": "이재용 삼성전자 회장이 지난해 12월 22일 삼성전자 기흥캠퍼스 내 첨단 복합 반도체 연구개발(R&D) 센터인 NRD-K 클린룸 시설을 살펴보고 있다.",
+   "brief": "이재용 삼성전자 회장이 지난해 12월 22일 삼성전자 기흥캠퍼스 내 첨단 복합 반도체 연구개발(R&D) 센터인 NRD-K 클린룸 시설을 살펴보고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 반도체 부문, 스마트안경 반입 금지…기술 유출 우려",
+   "link": "https://www.koreadaily.com/article/20261213171347884",
+   "source": "미주중앙일보",
+   "published": "2026-12-14T01:13:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8d37ce106631",
+   "summary": "삼성전자가 반도체 사업장의 핵심 기술 유출을 방지하기 위해 스마트글래스(스마트안경)의 사내 반입을 원칙적으로 금지하는 등 보안 강화에 나섰다.",
+   "brief": "삼성전자가 반도체 사업장의 핵심 기술 유출을 방지하기 위해 스마트글래스(스마트안경)의 사내 반입을 원칙적으로 금지하는 등 보안 강화에 나섰다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, HBM서 하이닉스 턱밑 추격에도 목표주가 하향 이유는? [칩칩폭폭]",
+   "link": "https://m.joseilbo.com/news/view.htm?newsid=581724",
+   "source": "조세일보",
+   "published": "2026-12-14T01:11:41Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4db3d55b4cbd",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 DS 스마트글래스 반입 전면 제한…사내 반입 규정 마련",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIOF9yWk50c2dQcTNVN0ZjanRYZEhMMWY1RWpfZThvUnl4ZkJObGZkMGxuVVVrUF92TExtSnkzLTF6V1hjRnFNYnM2LUF2MkRhNExfNk51cEVhQ010aG9ObVNuOUY?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-14T01:11:37Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4330563fbb97",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 반도체 부문 \"모든 스마트글래스 사내 반입 제한\" 보안 강화",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450077.html",
+   "source": "뉴데일리 경제",
+   "published": "2026-12-14T01:11:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "390207ec5d00",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자·SK하이닉스 HBM 패권 경쟁 격화…AI 메모리 시장 판도 변화 주목",
+   "link": "http://www.jemin.com/news/articleView.html?idxno=851811",
+   "source": "제민일보",
+   "published": "2026-12-14T01:09:44Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2059c1383e73",
+   "summary": "삼성전자가 인공지능(AI) 반도체의 핵심 부품인 고대역폭메모리(HBM) 시장에서 빠르게 입지를 확대하고 있다. 13일 공개된 시장조사업체 카운터포인트리서치의 조사 자료를 보면 올해 3분기 세계 HBM 매출에서 삼성전자가 차지한 비중은 35%로 집계됐다.",
+   "brief": "삼성전자가 인공지능(AI) 반도체의 핵심 부품인 고대역폭메모리(HBM) 시장에서 빠르게 입지를 확대하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 702L로 커진 ‘비스포크 AI 키친핏 냉장고’ CES 2027서 첫선",
+   "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55886",
+   "source": "코리아리포트",
+   "published": "2026-12-14T01:07:26Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3299d8296323",
+   "summaryTries": 1
+  },
+  {
+   "title": "[특징주] 삼성전자·SK하이닉스, 美 기술주 반등에 동반 '강세'",
+   "link": "https://www.g-enews.com/article/Economy/2026/12/20261214100046666044093b5d4e_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-14T01:06:26Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0cb554f70e31",
+   "summary": "삼성전자와 SK하이닉스가 장 초반 동반 상승하고 있다. 14일 한국거래소에 따르면 오전 10시 현재 삼성전자는 전 거래일 대비 2700원(1.53%) 오른 17만8600원에 거래되고 있다.",
+   "brief": "삼성전자와 SK하이닉스가 장 초반 동반 상승하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 목표주가 27만 원으로 낮춘 키움증권…범용 메모리 수요 둔화 변수",
+   "link": "http://www.jemin.com/news/articleView.html?idxno=851810",
+   "source": "제민일보",
+   "published": "2026-12-14T01:05:52Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "868358f18384",
+   "summary": "삼성전자의 메모리 반도체 사업을 둘러싼 증권가의 실적 전망이 보수적으로 바뀌고 있다. 키움증권은 14일 삼성전자에 대한 적정 주가를 종전 29만 원에서 27만 원으로 수정했다.",
+   "brief": "삼성전자의 메모리 반도체 사업을 둘러싼 증권가의 실적 전망이 보수적으로 바뀌고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 4분기 실적 기대치 하회 예상...목표주가 27만원 '하향'",
+   "link": "https://www.alphabiz.co.kr/news/articleView.html?idxno=203415",
+   "source": "알파경제",
+   "published": "2026-12-14T01:00:45Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6fe17a4cd387",
+   "summary": "삼성전자가 4분기 시장 기대치를 밑도는 실적을 기록할 전망이다.",
+   "brief": "삼성전자가 4분기 시장 기대치를 밑도는 실적을 기록할 전망이다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 키친핏 냉장고 702L로 확대…CES 2027 앞서 공개",
+   "link": "https://www.mydaily.co.kr/page/view/2026121408235749238",
+   "source": "마이데일리",
+   "published": "2026-12-14T01:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "13feeb09f5aa",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 반도체 사업장, 스마트글래스 반입 제한...국내외 주요 기업 확산",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=207562",
+   "source": "생생비즈플러스",
+   "published": "2026-12-14T00:57:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3d9a031edd46",
+   "summaryTries": 1
+  },
+  {
+   "title": "[특징주] 삼성전자 '리벨리온 투자' 검토 소식에 관련주 급등",
+   "link": "https://www.yna.co.kr/view/AKR20261214049100008",
+   "source": "연합뉴스",
+   "published": "2026-12-14T00:54:44Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6f3dfb7c880b",
+   "summaryTries": 1
+  },
+  {
+   "title": "메시지 듣고 말로 답장…삼성전자 'AI 안경'에 카카오톡 탑재",
+   "link": "https://news.tf.co.kr/read/economy/2400518.htm",
+   "source": "더팩트",
+   "published": "2026-12-14T00:53:45Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b137c580080e",
+   "summary": "카카오가 구글과 손잡고 삼성전자의 인공지능(AI) 안경에 카카오톡을 탑재했다. 14일 카카오는 삼성전자가 구글, 젠틀몬스터와 공동 개발한 안드로이드 확장현실(XR) 기반 '인텔리전트 아이웨어'에 카카오톡 메시지 답장과 통화 기능을 적용했다고 밝혔다.",
+   "brief": "카카오가 구글과 손잡고 삼성전자의 인공지능(AI) 안경에 카카오톡을 탑재했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 반도체, 스마트글래스 사내 반입 전면 제한",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/14/VCPGN2RUGZCL7LZFAV74CQWDMQ/",
+   "source": "Chosunbiz",
+   "published": "2026-12-14T00:53:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9c67f624cb16",
+   "summary": "삼성전자 디바이스솔루션(DS·반도체)부문이 모든 스마트글래스의 사내 반입을 제한한다. 카메라와 마이크 등을 통한 국가핵심기술과 내부 정보 유출을 막기 위한 조치다.",
+   "brief": "삼성전자 디바이스솔루션(DS·반도체)부문이 모든 스마트글래스의 사내 반입을 제한한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 DS, 스마트글래스 반입 금지…반도체 기술 보안 강화",
+   "link": "https://www.sankyungtoday.com/news/articleView.html?idxno=64786",
+   "source": "산경투데이",
+   "published": "2026-12-14T00:51:16Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1f5ebf942840",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 리벨리온에 3000억 투자 검토…AI 동맹 강화",
+   "link": "https://www.speconomy.com/news/articleView.html?idxno=420987",
+   "source": "스페셜경제",
+   "published": "2026-12-14T00:49:25Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a202091ddf3d",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 DS부문, 사내 스마트글래스 반입 전면 제한… 반도체 기술 보안 고삐",
+   "link": "https://www.ddaily.co.kr/page/view/2026121409470033795",
+   "source": "디지털데일리",
+   "published": "2026-12-14T00:47:58Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "eda88ea56a07",
+   "summary": "스마트폰 화면에 촬영한 시험지 사진이 떠 있다.",
+   "brief": "스마트폰 화면에 촬영한 시험지 사진이 떠 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "한 자릿수로 좁혀진 HBM 격차…삼성전자 매서운 추격",
+   "link": "https://news.bizwatch.co.kr/article/industry/2026/12/14/0001",
+   "source": "비즈워치",
+   "published": "2026-12-14T00:46:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7571a4fa1085",
+   "summary": "삼성전자가 올해 들어 가파른 상승세를 보이며 SK하이닉스와의 점유율 격차를 한 자릿수로 좁혔다. 인공지능(AI) 반도체 열풍 이후 SK하이닉스가 독주해 온 고대역폭메모리(HBM) 시장에 변화의 조짐이 나타나는 모양새다.",
+   "brief": "삼성전자가 올해 들어 가파른 상승세를 보이며 SK하이닉스와의 점유율 격차를 한 자릿수로 좁혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 동반 반등…美 기술주 강세에 매수세 유입",
+   "link": "https://www.sankyungtoday.com/news/articleView.html?idxno=64785",
+   "source": "산경투데이",
+   "published": "2026-12-14T00:44:46Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "95b783fe049d",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 'Qi2' 신형 트리오 무선충전기 美 FCC 인증…폰·워치·버즈 3대 동시 지원",
+   "link": "https://theguru.co.kr/news/article.html?no=111010",
+   "source": "더구루",
+   "published": "2026-12-14T00:42:13Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "837158ac0502",
+   "summary": "[더구루=홍성일 기자] 삼성전자가 스마트폰과 스마트워치, 무선이어폰을 한 번에 충전할 수 있는 자석식 3-in-1 무선충전기 출시 준비에 속도를 낸다. 스마트폰 충전 출력을 최대 25W까지 끌어올리고 자석식 거치 구조를 적용해 충전 편의성을 대폭 향상시켰다.",
+   "brief": "[더구루=홍성일 기자] 삼성전자가 스마트폰과 스마트워치, 무선이어폰을 한 번에 충전할 수 있는 자석식 3-in-1 무선충전기 출시 준비에 속도를 낸다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CES 2027서 국내 최대 용량 ‘키친핏 냉장고’ 공개",
+   "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242796",
+   "source": "이지경제",
+   "published": "2026-12-14T00:39:43Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f8b930d77a1e",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자·SK하이닉스, 장 초반 동반 강세…美 반도체주 반등",
+   "link": "https://www.econonews.co.kr/news/articleView.html?idxno=448594",
+   "source": "이코노뉴스",
+   "published": "2026-12-14T00:36:50Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "72ddd24d1cf0",
+   "summaryTries": 1
+  },
+  {
+   "title": "\"삼성전자가 3000억 베팅한대\"…덩달아 줄줄이 몸값 뛴 주식 [종목+]",
+   "link": "https://www.hankyung.com/article/2026121476186",
+   "source": "한국경제",
+   "published": "2026-12-14T00:36:33Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6b11e7227b84",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 반도체 사업장, 스마트안경 반입 제한",
+   "link": "https://biz.sbs.co.kr/article/20000352501",
+   "source": "SBS Biz",
+   "published": "2026-12-14T00:36:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c38996356002",
+   "summary": "]삼성전자가 반도체 사업장 내 스마트글래스 반입을 원칙적으로 금지합니다.",
+   "brief": "]삼성전자가 반도체 사업장 내 스마트글래스 반입을 원칙적으로 금지합니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[강관우 칼럼] 마이크론 자사주 빗장 풀리고 하이닉스 매입 막바지…삼성전자에 쏠린 눈",
+   "link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34447",
+   "source": "보험저널",
+   "published": "2026-12-14T00:32:19Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bce23df7e09c",
+   "summary": "보험저널은 전 모건스탠리 이사이자 (주)더프레미어 강관우 대표와 함께 자본시장과 보험·자산관리 현장을 연결해 살펴보는 전문가 칼럼을 연재하고 있다.",
+   "brief": "보험저널은 전 모건스탠리 이사이자 (주)더프레미어 강관우 대표와 함께 자본시장과 보험·자산관리 현장을 연결해 살펴보는 전문가 칼럼을 연재하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, '4분기 실적 기대치 하회' 증권가 목표가 '하락'...금일 주가는 '상승' [주가동향]",
+   "link": "http://www.joseilbo.com/news/htmls/2026/12/20261214581716.html",
+   "source": "조세일보",
+   "published": "2026-12-14T00:30:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e9c8311610f1",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 반도체 부문, 스마트글래스 반입 제한…보안 강화",
+   "link": "https://www.yna.co.kr/view/AKR20261214034500003",
+   "source": "연합뉴스",
+   "published": "2026-12-14T00:29:57Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f987929786b1",
+   "summaryTries": 1
+  },
+  {
+   "title": "[특징주] 삼성전자, 리벨리온 3000억 투자 검토 소식에…SV인베스트먼트 22% 급등",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRU1jTnFKaGx2VmdhUUJmSE04X3JfMU9FNVpVQ2NKMTBuMzdlbk8xbl9HeHd0MUZSa2NSWkdodF9OVXVac3lwWEdKblFxWDJZaGFqQzRUMFgzck1ZWXI5c1pHVG1DbUsxWWxjUlVqNi00eXRjVVFsUFM0Mmg4VnVzd05rZTh3NkJF0gGcAUFVX3lxTE50eVJ5cWRRQW1SdGRGNnRoVXpNcGUwTTBadGdxMFJFVW93U3pPYnBfSUN6eVc5NHJvdmt0UkdyTDh5WGNtRmdsSTV1TnlTZ3RzeWstczJVY1lYMWlmTkYyQnNiTGw1SVhBdi1USXNmWkR1T0FXTjdiQjRrSmNFZFVqVVl0Z2FUdnVJdXp1X0lMOGZIRTBRTUdoWXY0WQ?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-14T00:23:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "24a4e37a794e",
+   "summaryTries": 1
+  },
+  {
+   "title": "구글·삼성전자에 카카오까지… ‘인텔리전트 아이웨어’에 카톡 탑재",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3457200",
+   "source": "천지일보",
+   "published": "2026-12-14T00:21:20Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0da956bf95bf",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자·SK하이닉스, 美 반도체주 반등 속 강세 [특징주]",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLdHFQbU4wT2JPWVFXUmFtdzE5MmlzeGk2OXBFeW5YZDZHaDBBclZ1R1hlOEJnSU1TNXVPVjRyak13YW9yVDNqS3p5b1VUQ3BNMnNodmhPaHo0TTVfQjBMbzlDNA?oc=5",
+   "source": "에너지경제신문",
+   "published": "2026-12-14T00:20:28Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "39c897b8f1d6"
+  },
+  {
+   "title": "[단독] 삼성전자, 스마트글래스 규정 마련…DX '조건부허용'·DS '제한'",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ic3Z0U1I2cmJnRmNvRkJlelpDaGt4S3gwbVZRVy1ldmV3UG4weGpMbFpYak4zeVdhR0VWN2FLbkhnOERDVk4tRC1vaw?oc=5",
+   "source": "아이뉴스24",
+   "published": "2026-12-14T00:20:15Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d0fac66ca46b"
+  },
+  {
+   "title": "키움證 \"삼성전자, 4분기 영업익 기대치 하회 전망\"…목표가 27만원↓",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BQ25yUFc1NmxGeUh1SUQ5NkFrV1JYY0p0RFo1LU1Ca09zd1VXNEFlYXlGZDFBYW03Wk1sdmRJX0w0UkJTMEJlT3ZteS1KMFFaUUNoVHRPTmtVNl9wNXVn?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-14T00:16:59Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e33a8d3140b5"
+  },
+  {
+   "title": "\"하락이 기회\"…초고수들 삼성전자 '사자', 인버스는 차익실현",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aNGtiMDItNkVuRHdSVHlxbTNuZ2pxMHJfaWg4RENQZnJ6NUt4aldYeVZWNTBVa1lxSzZGN3RHbUpMY01vVWRrUzJrcnZHeXJWbGtfSmxQMk03QQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-14T00:15:29Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ce928ed72699"
+  },
+  {
+   "title": "삼성전자, 리벨리온에 3000억원 투자 검토···AI 반도체 동맹 강화",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MRF84ZzlnWG9sTFNmUlQ0YjAwQnZNRW5aemVFeWpFbTNjNGR1U1VXT2taa3VJQTFVNjJCaFZTQWJWT3lLNFY1SWtpVmNiNXpySEFMYmg4b2lPQVk1YklZVWYxOUttbXRaVkE?oc=5",
+   "source": "서울파이낸스",
+   "published": "2026-12-14T00:12:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ca8fbfef67a4"
+  },
+  {
+   "title": "삼성전자·SK하이닉스, 함께 뛴다…美 기술주 상승 영향",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1seHdldFJSdWgyMmdWX0QtUElKRGVUMUtuZHZGMmpIT0pONlY3bFktejQ3NXdfRFpnM1ZPM09XTDNYc2MzQmlaRTFFN1FOOGljOHNYMVpIbjR2dHdoa2prdGFsZ3V3TGJI0gFuQVVfeXFMT0tUc25YbmEzYTVPc180aHZDYnN6YUh6M2Q5S2NaUWl3Ul9hVGdUb19aeHlVTjkzaWN5SnVPckhKSy1lN21TQ2tta2VjaHZxZU1IaGFzci1tMTc2SldBQjB5X01tMmhYdk41NFFwdEE?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-14T00:10:35Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "769b3a569b51"
+  },
+  {
+   "title": "[특징주] 삼성전자·SK하이닉스 2% 반등⋯자사주 매입 종료 '변수'",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfSGRSREg2UjNJdzF4OUZoTkxubl95SlVqV3ZmdW4zdG9QRUpsYjllSlNKSHh0TFdIeDJlcmREejRNWEhTaHFPMk9jdw?oc=5",
+   "source": "아이뉴스24",
+   "published": "2026-12-14T00:04:33Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "81f745d53aa6"
+  },
+  {
+   "title": "[특징주] 삼성전자·SK하이닉스 동반 강세…美 반도체주 반등에 투심 회복",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BVzBQTE9mU21vRG5fUUhtc1dOQVhWYmwwZGlQUmRBYXJxaGVzbU0xZDRVVzItbmZrNFAyYklQVWttbE1fMnRMQW1Oc2tUalJKbGRjRDlsSlpZUQ?oc=5",
+   "source": "브릿지경제",
+   "published": "2026-12-14T00:04:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f87fbf59dff8"
+  },
+  {
+   "title": "LG전자, 삼성전자發 AI 냉각 사업 재평가 기대…사업가치 최대 6조원",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zb1VhZmIzS3N2XzRwMnd2SF9YU3N5SndTMG5zWjU4cGxTdmMySlp5QU5EMjJ3eXgwZUxHTXMySzNCandCOXI4cThEOXB4QVoxUThSYlVXREpQci1JMldDWHlRSmN0d0tLb1kzbg?oc=5",
+   "source": "프라임경제",
+   "published": "2026-12-14T00:00:11Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7877be8ddd10"
+  },
+  {
    "title": "삼성전자 빅딜에…\"LG전자 AI 냉각 사업 재평가 기대\"",
    "link": "https://www.fnnews.com/news/202612140851313580",
    "source": "파이낸셜뉴스",
@@ -52,6 +624,16 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성전자, 韓 AI 팹리스 '리벨리온'에 3000억원 투자 검토",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwN0dmYjBWRXZwRnloZmExU0hnWEMzQ1hXUm5uUXNFcE40aklyQ2dhSHZVTVZLbXgzRnpta3NueXYxTEJ3Y2lhWW5Cck9qNlFmeGZlZ2tSTEVITmpVblpyY1VnSDFka2p2OFJvdDlNVDhGdi00cmJn0gF3QVVfeXFMUDA3R2ZiMFZFdnBGeWhmYTFTSGdYQzNDWFdSbm5Rc0VwTjRqSXJDZ2FIdlVNVktteDNGem1rc255djFMQndjaWFZbkJyT2o2UWZ4ZmVna1JMRUhOalVuWnJjVWdIMWRranY4Um90OU1UOEZ2LTRyYmc?oc=5",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-13T23:49:26Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b1ccf2d7bb1c"
+  },
+  {
    "title": "삼성전자, 리벨리온에 3000억원 투자 검토",
    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003261",
    "source": "IT조선",
@@ -98,6 +680,16 @@
    "summary": "키움증권이 범용 메모리 반도체 수요 부진과 재고 증가를 근거로 삼성전자의 목표 주가를 27만원으로 하향했습니다. 4분기 및 내년 영업이익 전망치도 시장 기대치를 하회할 것으로 보입니다.",
    "brief": "키움증권이 범용 메모리 반도체 수요 부진과 재고 증가를 근거로 삼성전자의 목표 주가를 27만원으로 하향했습니다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략회의…로봇·AI 등 미래 동력 논의",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNb0NLZ1RLZlhLMkVEdi1sYU1fX3ljUFFIRHRqbmplQW5ianZTVEt3VDloZjR6eVVvbk1kSlpiYURRT05kRlhBSV9RM0JBOWNzdk83c1poTmNZUHR6NGxDYkp3MGNWQnF6UTBacFBXZ9IBc0FVX3lxTFAwbHQ1UjUyZkMtbWVLNFZYTVo0QmFJUnNneV9GRTNFYzhsZk5oa05sTGtQemV6QXdRZFBqTktzUHRvSnYwalJ5ZUV2ZXZDcnZyRmRTLXhzam5DcjJNQW5TQ3dramM1WGlZZjFRVWlqcDliSTA?oc=5",
+   "source": "데일리한국",
+   "published": "2026-12-13T23:35:36Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "973a339d9190"
   },
   {
    "title": "삼성전자 HBM 추격…SK하이닉스와 격차 한 자릿수로",
@@ -161,6 +753,16 @@
    ],
    "id": "1eeb86ce5903",
    "summaryTries": 1
+  },
+  {
+   "title": "'AI는 이제 전성비' 삼성전자, 리벨리온에 3000억원 투자 검토",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NaE1haUNZZEFiaWNTNGt6ZUpmWGdpZUxmYkE1TG5DQVMwangycXdId3lBbGpsRzJMYVBfSlhLSEVKbGhDbHFoSGFqaEk0cm9GY3pXSjJ0ZWRXM0VFNlJvbFM0VWdzTUJzRERza2g4WdIBc0FVX3lxTE54UGZFWkV4bVp1c0Vvc281ZkwwbzZxeC1SSDd4SlUwRDJwbU9TSDh1SldHREh0SUY1cTdQTlhENWZKVndpaFNCTU5Bcjk3WFBmcWJmTFczS2R1S1o3eHdWQjN3a0xieEhCYWpkMnYtWnN1ckU?oc=5",
+   "source": "데일리한국",
+   "published": "2026-12-13T23:17:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f05b150664dc"
   },
   {
    "title": "국제유가 급락에 삼성전자·SK하이닉스 프리마켓서 3% 강세",
@@ -302,6 +904,16 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성전자, 4분기 실적 기대치 밑돌 듯… 목표가 ‘27만원’으로 하향",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HTGExQmwyaGRlakEwX0NwQWwtaDNnRzRvXzcwdzZ3Y01tQUotTGxWc19oUWhpeERxc3pVRExvdnNRWC1jMERzZ3dDVXQxeHNTQmtnVjdIZGvSAVRBVV95cUxNNnIzT2dwWmRycGVnZDNqS1h6WlVERUdReV9SeWZfb1U3UllLdUlwRHpTZURSc3RNaFI3OUlWT1B2VjZ1bXFsYVVqTjRkaW8yZlRzVi0?oc=5",
+   "source": "세계일보",
+   "published": "2026-12-13T22:57:05Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bcbc4cb8ed4e"
+  },
+  {
    "title": "키움證, “삼성전자, 4분기 실적 전망 낮춰⋯목표가 27만원↓”",
    "link": "https://www.etoday.co.kr/news/view/2660239",
    "source": "이투데이",
@@ -328,6 +940,16 @@
    "summaryBy": "lead"
   },
   {
+   "title": "키움證 “삼성전자, 범용 메모리 가격 하락으로 4분기 실적 기대치 밑돌 것”",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkViVExuNm1ZRndpZUVHbVdTNXc5WXd5eVFCa1F1cXM5WWxOWnBxM2RvWlJ5OHh0cVZPVmhmbHdhLTJ3RmRTYkFOb3RRS0ZxTjY4UUNXOTgxc0lqRG1pZ1NLejBxM2hvX1J4dzFnczR3UEVzcTZrbGg3bEtWRlFQQXdqUlJPb1Bk0gGcAUFVX3lxTFBnbng4blkwUURDZjFxMnVyRGRNeW5TRTNOVlBaVHVhdnc3ekc3aVRSRzZJMGlJY1Z3WGMxWXlKbTk3dzVZOGFWTlR4UVRabERxQmMxeEhrQmVRNjc0cklCWkhZYXhPUkRfMm5adHlmSHJudzNldjBabG54aGlERVRzNF9UWFdtSnVCNmd0Z2lucFZqSjdqODkzbUhuNg?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-13T22:43:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a4d610b793f4"
+  },
+  {
    "title": "\"삼성전자, 4분기 실적 기대치 밑돌 전망…목표가↓\"-키움",
    "link": "https://www.hankyung.com/article/2026121472186",
    "source": "한국경제",
@@ -337,6 +959,16 @@
    ],
    "id": "c71251abe83b",
    "summaryTries": 1
+  },
+  {
+   "title": "하이닉스 4조4000억 팔아치울 때 삼성전자 담았다…개미·기관의 엇갈린 선택",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85d0FFNUc1ckxHNTRieWlVZ09oOGtJcFRaYUxSOFgxRVM3dV9UbnB3U1gwckgwV3RYNzdISUt0N3BrcjE4OU9mZUNnX1V0LXYyYl9xQnM3T0NUZ2ZYODBOLTBZZUVfTTlrQjNlLS1R?oc=5",
+   "source": "데일리25",
+   "published": "2026-12-13T22:40:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5c8ba6f23dc6"
   },
   {
    "title": "'K-AI 칩' 날개 달아준 삼성전자…설계·생산·메모리 '삼각동맹' 뜬다",
@@ -374,6 +1006,16 @@
    "summary": "그런데 이번 주 월요일은 상승 출발할 가능성이 높습니다. 미국 빅테크 위주로 투자하고 있습니다.",
    "brief": "그런데 이번 주 월요일은 상승 출발할 가능성이 높습니다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 급락했는데 美 반도체 4% 반등…오늘 오전 8시가 첫 시험대",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00a2I1NG1LSE03c1dhOG80b2JHWVZfRDJIVkptclg2MEluam41WnpwbHdXeHVqZm5aQkJGU1F3S0sxaW5WOWc4dXNHcmtaWXhSbms2bkJrUHNoQ0plN3hlWGdiNDF3ZWhWS1FpT0Vn?oc=5",
+   "source": "데일리25",
+   "published": "2026-12-13T22:05:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ab1c919372bd"
   },
   {
    "title": "삼성전자 HBM 추격전…'1위' SK하닉과 격차 '9%p'로",
