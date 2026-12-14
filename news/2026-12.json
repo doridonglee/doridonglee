@@ -2,6 +2,58 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "美 반도체주 다시 반등…외국인, 삼성전자 팔고 SK하이닉스 담았다",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=357452",
+   "source": "녹색경제신문",
+   "published": "2026-12-14T16:39:31Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1f96199842f7",
+   "summary": "미국 뉴욕증시에서 인공지능(AI) 관련주와 반도체주가 반등세를 이어가고 있다. 전날 국내 증시는 급락 하루 만에 반등했지만 외국인은 7거래일 연속 순매도를 이어갔다.",
+   "brief": "미국 뉴욕증시에서 인공지능(AI) 관련주와 반도체주가 반등세를 이어가고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 \"기밀 유출 차단\" 스마트 안경 반입 일부 제한",
+   "link": "https://www.chosun.com/economy/tech_it/2026/12/15/2KDW5CJ7FVA7BOLPX3JFJ4KE7M/",
+   "source": "조선일보",
+   "published": "2026-12-14T15:31:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ec0ae4564db6",
+   "summary": "삼성전자 DS부문이 기술 기밀 보호를 위해 사내 스마트 안경 반입을 전면 제한함. 타 기업들도 스마트 안경 보안 조치를 강화하고 있음.",
+   "brief": "",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "‘AI 안경’ 출시한 삼성전자 “보안앱 설치해야 반입 허용”",
+   "link": "https://www.kmib.co.kr/article/20261214501818",
+   "source": "국민일보",
+   "published": "2026-12-14T15:16:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8a8e368acce7",
+   "summary": "삼성전자가 인공지능(AI) 안경을 출시한 지 나흘 만에 자사 반도체 사업장 내 스마트 안경 반입을 한시적으로 제한하기로 했다. 차세대 웨어러블 기기 시장 선점에 나선 것과 동시에 국가핵심기술 유출을 막기 위해 보안 규정을 손 보는 것으로 풀이된다.",
+   "brief": "삼성전자가 인공지능(AI) 안경을 출시한 지 나흘 만에 자사 반도체 사업장 내 스마트 안경 반입을 한시적으로 제한하기로 했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "\"삼성전자·하이닉스 1~2분기 주춤할 수도\"…전문가가 짚은 내년 투자 전략",
+   "link": "https://www.newsis.com/view/NISX20261214_0003907888",
+   "source": "뉴시스",
+   "published": "2026-12-14T15:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8ae885c02c10",
+   "summary": "이준형 인턴 기자 = 인공지능(AI) 산업은 성장세를 이어가지만 속도 조절이 나타날 수 있으며, 내년도 상반기에는 반도체 주도 장세보다 비반도체 섹터가 돋보일 가능성이 높다는 전문가 진단이 나왔다.",
+   "brief": "이준형 인턴 기자 = 인공지능(AI) 산업은 성장세를 이어가지만 속도 조절이 나타날 수 있으며, 내년도 상반기에는 반도체 주도 장세보다 비반도체 섹터가 돋보일 가능성이 높다는 전문가 진단이 나왔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자, 702L '비스포크 AI 키친핏 냉장고' 공개… 국내 키친핏 최대 용량",
    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781889",
    "source": "국제뉴스",
@@ -10,7 +62,7 @@
     "삼성전자"
    ],
    "id": "d8558a2eaad7",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 내년 승부수는? 에이전틱 AI...HBM 반격도",
@@ -454,14 +506,17 @@
   },
   {
    "title": "[이슈플러스] 삼성전자의 NPU 승부수…리벨리온 3000억 투자 검토",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41eDVqbmlSdTloQi16VjhOQ1M1LTJBd0ZGY1dTQkR6a2szemVtTEJDWnBQRnNLel9hc2hhWWk2TURvQU83NkJ4c3dQT0R5a0V1Tk40Q2NB?oc=5",
+   "link": "https://news.dealsitetv.com/articles/180008",
    "source": "DealSite경제TV",
    "published": "2026-12-14T07:12:47Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "8b90a45aeb50",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 약 3000억원 규모의 지분 투자를 검토하는 것으로 알려졌다. 경영권 인수를 제외한 국내 비상장 벤처기업 투자로는 역대 최대 규모로, 삼성전자는 지분 5~6%를 확보하고 리벨리온은 약 5조원의 기업가치를 인정받을 전망이다.",
+   "brief": "삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 약 3000억원 규모의 지분 투자를 검토하는 것으로 알려졌다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "한국산림기술인회, 정회원 대상 삼성전자 패밀리몰 할인 혜택",
@@ -678,6 +733,19 @@
    ],
    "id": "018c12919030",
    "summaryTries": 2
+  },
+  {
+   "title": "삼성전자 MX·NW사업 내년 3조 적자 전망 : 최원준 갤럭시 고급화 과제, 애플에 폴더블 주도권 뺏길라",
+   "link": "https://www.huffingtonpost.kr/article/262898",
+   "source": "허프포스트코리아",
+   "published": "2026-12-14T06:37:31Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e1d6b95ecdfe",
+   "summary": "최원준 삼성전자 모바일경험(MX)사업부장 사장이 메모리 반도체 가격 상승에 따른 수익성 악화에 대응해 갤럭시 S 시리즈의 고급형 제품군 확대와 폴더블 스마트폰의 경쟁력 강화에 힘을 실을 것으로 보인다.",
+   "brief": "최원준 삼성전자 모바일경험(MX)사업부장 사장이 메모리 반도체 가격 상승에 따른 수익성 악화에 대응해 갤럭시 S 시리즈의 고급형 제품군 확대와 폴더블 스마트폰의 경쟁력 강화에 힘을 실을 것으로 보인다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 반도체 사업장 스마트안경 보안 기준 마련(종합)",
@@ -2424,7 +2492,7 @@
     "삼성전자"
    ],
    "id": "7877be8ddd10",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 빅딜에…\"LG전자 AI 냉각 사업 재평가 기대\"",
@@ -2441,14 +2509,17 @@
   },
   {
    "title": "삼성전자, 리벨리온에 2억달러 베팅…AI 반도체 시너지",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBteHRhTVM4YWw0VFNDa2h5Y09EQnVLUmJJdTNBRmFaWmhxNkVfVnlJbi1ieVljVzJPeEM2QmVOcWRMNjJBdEdtSGVya3pkamM?oc=5",
+   "link": "https://dealsite.co.kr/articles/174587",
    "source": "딜사이트",
    "published": "2026-12-13T23:56:01Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "d5a27245ae31",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "양사는 리벨리온의 차세대 제품 '리벨100'에 삼성전자의 4나노 공정과 HBM3E 12단 제품 및 칩렛 패키징 기술을 적용하며 협력해 왔다. 이번 투자는 AI 추론 반도체 시장의 턴키 수주 기반을 확대하기 위한 것이며, 이르면 내년 1분기 중 투자 절차가 마무리될 것으로 관측된다.",
+   "brief": "양사는 리벨리온의 차세대 제품 '리벨100'에 삼성전자의 4나노 공정과 HBM3E 12단 제품 및 칩렛 패키징 기술을 적용하며 협력해 왔다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "키움증권 \"삼성전자, 메모리 가격 하락 앞당겨져…목표가 하향\"",
@@ -2901,7 +2972,7 @@
     "삼성전자"
    ],
    "id": "ab1c919372bd",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 HBM 추격전…'1위' SK하닉과 격차 '9%p'로",
