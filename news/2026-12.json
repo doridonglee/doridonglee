@@ -2,6 +2,30 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자, 702L '비스포크 AI 키친핏 냉장고' 공개… 국내 키친핏 최대 용량",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781889",
+   "source": "국제뉴스",
+   "published": "2026-12-14T14:21:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d8558a2eaad7",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 내년 승부수는? 에이전틱 AI...HBM 반격도",
+   "link": "https://www.ytn.co.kr/_ln/0102_202612142239366163",
+   "source": "YTN",
+   "published": "2026-12-14T13:39:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8e24067c241d",
+   "summary": "삼성전자가 내년도 사업 전략 수립에 나섭니다. 반도체 부문은 호황을 이어갈 방안을 고민하고, 고전하고 있는 DX 부문은 인공지능을 중심으로 새로운 돌파구를 찾고 있습니다.",
+   "brief": "삼성전자가 내년도 사업 전략 수립에 나섭니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자 9,500억 던진 외국인, SK하이닉스 1,000억 순매수! 양대 큰손이 동시에 쓸어 담은 업종은? (12.14)",
    "link": "https://contents.premium.naver.com/moneykhan/moneykhan1/contents/261214194159302sc",
    "source": "네이버 프리미엄콘텐츠",
@@ -49,7 +73,20 @@
     "삼성전자"
    ],
    "id": "6b963e79bb40",
-   "summaryTries": 1
+   "summaryTries": 2
+  },
+  {
+   "title": "삼성전자, SK하이닉스 HBM 시장 점유율 맹추격",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435358",
+   "source": "데일리한국",
+   "published": "2026-12-14T09:47:51Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d612f317787e",
+   "summary": "14일 시장조사업체 카운터포인트에 따르면, 지난 3분기 글로벌 HBM 시장에서 매출액 기준으로 SK하이닉스는 점유율 44%를 기록해 1위를 유지했다. 반면 삼성전자의 시장 점유율은 같은 기간 23%에서 35%로 급등했다.",
+   "brief": "14일 시장조사업체 카운터포인트에 따르면, 지난 3분기 글로벌 HBM 시장에서 매출액 기준으로 SK하이닉스는 점유율 44%를 기록해 1위를 유지했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[마감] 실적은 적자인데…삼성전자 '리벨리온 투자'에 관련주 급등",
@@ -318,6 +355,19 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성전자 반도체, 'AI안경'에 뚫릴라...\"조건부 반입 허용\"",
+   "link": "https://economist.co.kr/article/view/ecn202612140037",
+   "source": "이코노미스트",
+   "published": "2026-12-14T07:28:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a11dbdb2e015",
+   "summary": "[이코노미스트 정지은 기자] 삼성전자가 완제품(DX) 부문에 이어 반도체 사업을 총괄하는 디바이스솔루션(DS) 부문에서도 스마트글래스 사내 반입에 대한 보안 문턱을 높인다. 최근 인공지능(AI) 스마트안경이 시험 부정행위를 넘어 산업 현장의 기밀 유출 통로로 악용될 수 있다는 지적이 잇따르면서, 신형 스마트기기에 맞춘 선제적 관리 체계를 구축하려는 조치다.",
+   "brief": "[이코노미스트 정지은 기자] 삼성전자가 완제품(DX) 부문에 이어 반도체 사업을 총괄하는 디바이스솔루션(DS) 부문에서도 스마트글래스 사내 반입에 대한 보안 문턱을 높인다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자, 리벨리온에 2억 달러 투자 검토…국산 AI 반도체 육성 속도",
    "link": "https://www.mstoday.co.kr/news/articleViewAmp.html?idxno=200784",
    "source": "엠에스투데이",
@@ -401,6 +451,17 @@
    "summary": "14일 유가증권시장에서 삼성전자와 SK하이닉스가 엇갈린 흐름을 보이며 장을 마감했다.",
    "brief": "14일 유가증권시장에서 삼성전자와 SK하이닉스가 엇갈린 흐름을 보이며 장을 마감했다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "[이슈플러스] 삼성전자의 NPU 승부수…리벨리온 3000억 투자 검토",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41eDVqbmlSdTloQi16VjhOQ1M1LTJBd0ZGY1dTQkR6a2szemVtTEJDWnBQRnNLel9hc2hhWWk2TURvQU83NkJ4c3dQT0R5a0V1Tk40Q2NB?oc=5",
+   "source": "DealSite경제TV",
+   "published": "2026-12-14T07:12:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8b90a45aeb50",
+   "summaryTries": 1
   },
   {
    "title": "한국산림기술인회, 정회원 대상 삼성전자 패밀리몰 할인 혜택",
@@ -515,7 +576,7 @@
     "삼성전자"
    ],
    "id": "8b2433364fb9",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 반도체 기밀 유출 차단 나선다...AI 스마트안경 반입 통제",
@@ -2096,7 +2157,7 @@
     "삼성전자"
    ],
    "id": "50f0c66297b7",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자·SK하이닉스 동반 반등…美 기술주 강세에 매수세 유입",
@@ -2289,68 +2350,81 @@
     "삼성전자"
    ],
    "id": "e33a8d3140b5",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "\"하락이 기회\"…초고수들 삼성전자 '사자', 인버스는 차익실현",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aNGtiMDItNkVuRHdSVHlxbTNuZ2pxMHJfaWg4RENQZnJ6NUt4aldYeVZWNTBVa1lxSzZGN3RHbUpMY01vVWRrUzJrcnZHeXJWbGtfSmxQMk03QQ?oc=5",
+   "link": "https://www.hankyung.com/article/202612147483i",
    "source": "한국경제",
    "published": "2026-12-14T00:15:29Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "ce928ed72699",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 리벨리온에 3000억원 투자 검토···AI 반도체 동맹 강화",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MRF84ZzlnWG9sTFNmUlQ0YjAwQnZNRW5aemVFeWpFbTNjNGR1U1VXT2taa3VJQTFVNjJCaFZTQWJWT3lLNFY1SWtpVmNiNXpySEFMYmg4b2lPQVk1YklZVWYxOUttbXRaVkE?oc=5",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645679",
    "source": "서울파이낸스",
    "published": "2026-12-14T00:12:40Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "ca8fbfef67a4"
+   "id": "ca8fbfef67a4",
+   "summary": "삼성전자가 국내 인공지능(AI) 반도체 설계 전문기업 리벨리온에 약 3000억원을 투자하는 방안을 검토하고 있는 것으로 알려졌다.",
+   "brief": "삼성전자가 국내 인공지능(AI) 반도체 설계 전문기업 리벨리온에 약 3000억원을 투자하는 방안을 검토하고 있는 것으로 알려졌다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자·SK하이닉스, 함께 뛴다…美 기술주 상승 영향",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1seHdldFJSdWgyMmdWX0QtUElKRGVUMUtuZHZGMmpIT0pONlY3bFktejQ3NXdfRFpnM1ZPM09XTDNYc2MzQmlaRTFFN1FOOGljOHNYMVpIbjR2dHdoa2prdGFsZ3V3TGJI0gFuQVVfeXFMT0tUc25YbmEzYTVPc180aHZDYnN6YUh6M2Q5S2NaUWl3Ul9hVGdUb19aeHlVTjkzaWN5SnVPckhKSy1lN21TQ2tta2VjaHZxZU1IaGFzci1tMTc2SldBQjB5X01tMmhYdk41NFFwdEE?oc=5",
+   "link": "https://www.mt.co.kr/stock/2026/12/14/2026121409092523977",
    "source": "머니투데이",
    "published": "2026-12-14T00:10:35Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "769b3a569b51"
+   "id": "769b3a569b51",
+   "summary": "14일 오전 9시6분 현재 삼성전자는 전 거래일 대비 3100원(1.76%) 오른 17만9000원에 거래되고 있다.",
+   "brief": "14일 오전 9시6분 현재 삼성전자는 전 거래일 대비 3100원(1.76%) 오른 17만9000원에 거래되고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[특징주] 삼성전자·SK하이닉스 2% 반등⋯자사주 매입 종료 '변수'",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfSGRSREg2UjNJdzF4OUZoTkxubl95SlVqV3ZmdW4zdG9QRUpsYjllSlNKSHh0TFdIeDJlcmREejRNWEhTaHFPMk9jdw?oc=5",
+   "link": "http://www.inews24.com/view/2036852",
    "source": "아이뉴스24",
    "published": "2026-12-14T00:04:33Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "81f745d53aa6"
+   "id": "81f745d53aa6",
+   "summary": "삼성전자와 SK하이닉스가 장 초반 동반 상승하며 지난주 급락분을 일부 만회하고 있다. 다만 SK하이닉스의 대규모 자사주 매입 종료와 미국 인공지능(AI) 관련 기업들의 실적 발표를 앞두고 있어 반등세가 이어질 수 있을지 주목된다.",
+   "brief": "삼성전자와 SK하이닉스가 장 초반 동반 상승하며 지난주 급락분을 일부 만회하고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[특징주] 삼성전자·SK하이닉스 동반 강세…美 반도체주 반등에 투심 회복",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BVzBQTE9mU21vRG5fUUhtc1dOQVhWYmwwZGlQUmRBYXJxaGVzbU0xZDRVVzItbmZrNFAyYklQVWttbE1fMnRMQW1Oc2tUalJKbGRjRDlsSlpZUQ?oc=5",
+   "link": "https://www.viva100.com/article/20261214500105",
    "source": "브릿지경제",
    "published": "2026-12-14T00:04:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "f87fbf59dff8"
+   "id": "f87fbf59dff8",
+   "summary": "삼성전자와 SK하이닉스가 장 초반 동반 강세를 나타내고 있다. 지난주 인공지능(AI) 투자 관련 불확실성으로 주가가 하락한 가운데 미국 주요 반도체 기업들의 주가 반등에 힘입어 저가매수세가 유입되는 것으로 풀이된다.",
+   "brief": "삼성전자와 SK하이닉스가 장 초반 동반 강세를 나타내고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "LG전자, 삼성전자發 AI 냉각 사업 재평가 기대…사업가치 최대 6조원",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zb1VhZmIzS3N2XzRwMnd2SF9YU3N5SndTMG5zWjU4cGxTdmMySlp5QU5EMjJ3eXgwZUxHTXMySzNCandCOXI4cThEOXB4QVoxUThSYlVXREpQci1JMldDWHlRSmN0d0tLb1kzbg?oc=5",
+   "link": "https://www.newsprime.co.kr/news/article/?no=758992",
    "source": "프라임경제",
    "published": "2026-12-14T00:00:11Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "7877be8ddd10"
+   "id": "7877be8ddd10",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자 빅딜에…\"LG전자 AI 냉각 사업 재평가 기대\"",
@@ -2373,7 +2447,8 @@
    "keywords": [
     "삼성전자"
    ],
-   "id": "d5a27245ae31"
+   "id": "d5a27245ae31",
+   "summaryTries": 1
   },
   {
    "title": "키움증권 \"삼성전자, 메모리 가격 하락 앞당겨져…목표가 하향\"",
@@ -2397,7 +2472,7 @@
     "삼성전자"
    ],
    "id": "655bdbc5a6d6",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "(최인식 AI경영이야기) HBM은 세계 1위 경쟁, 파운드리는 중국 추격…삼성전자, 7년 전 TSMC 추월 선언은 어디로 갔나",
@@ -2414,13 +2489,16 @@
   },
   {
    "title": "삼성전자, 韓 AI 팹리스 '리벨리온'에 3000억원 투자 검토",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwN0dmYjBWRXZwRnloZmExU0hnWEMzQ1hXUm5uUXNFcE40aklyQ2dhSHZVTVZLbXgzRnpta3NueXYxTEJ3Y2lhWW5Cck9qNlFmeGZlZ2tSTEVITmpVblpyY1VnSDFka2p2OFJvdDlNVDhGdi00cmJn0gF3QVVfeXFMUDA3R2ZiMFZFdnBGeWhmYTFTSGdYQzNDWFdSbm5Rc0VwTjRqSXJDZ2FIdlVNVktteDNGem1rc255djFMQndjaWFZbkJyT2o2UWZ4ZmVna1JMRUhOalVuWnJjVWdIMWRranY4Um90OU1UOEZ2LTRyYmc?oc=5",
+   "link": "https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=513682",
    "source": "핀포인트뉴스",
    "published": "2026-12-13T23:49:26Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "b1ccf2d7bb1c"
+   "id": "b1ccf2d7bb1c",
+   "summary": "삼성전자가 국내 인공지능(AI) 반도체 설계 전문기업(팹리스) 리벨리온에 지분 투자를 검토하고 있다. 14일 반도체 업계에 따르면 삼성전자는 최근 미국 법인을 통해 리벨리온에 지분을 투자하는 방안을 논의 중이다.",
+   "brief": "삼성전자가 국내 인공지능(AI) 반도체 설계 전문기업(팹리스) 리벨리온에 지분 투자를 검토하고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 리벨리온에 3000억원 투자 검토",
@@ -2431,7 +2509,7 @@
     "삼성전자"
    ],
    "id": "57a70aa8d6f3",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "하이닉스 44% 삼성전자 35%…HBM 격차 9%p로 좁혀",
@@ -2442,7 +2520,7 @@
     "삼성전자"
    ],
    "id": "11950d33b9d2",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "키움證 “삼성전자, 범용 메모리 가격 하락 예상보다 빨라”...목표가 27만원으로 하향",
@@ -2472,13 +2550,16 @@
   },
   {
    "title": "삼성전자, 16일부터 글로벌 전략회의…로봇·AI 등 미래 동력 논의",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNb0NLZ1RLZlhLMkVEdi1sYU1fX3ljUFFIRHRqbmplQW5ianZTVEt3VDloZjR6eVVvbk1kSlpiYURRT05kRlhBSV9RM0JBOWNzdk83c1poTmNZUHR6NGxDYkp3MGNWQnF6UTBacFBXZ9IBc0FVX3lxTFAwbHQ1UjUyZkMtbWVLNFZYTVo0QmFJUnNneV9GRTNFYzhsZk5oa05sTGtQemV6QXdRZFBqTktzUHRvSnYwalJ5ZUV2ZXZDcnZyRmRTLXhzam5DcjJNQW5TQ3dramM1WGlZZjFRVWlqcDliSTA?oc=5",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434984",
    "source": "데일리한국",
    "published": "2026-12-13T23:35:36Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "973a339d9190"
+   "id": "973a339d9190",
+   "summary": "삼성전자가 내년 사업계획 수립에 나선다. 14일 재계에 따르면 삼성전자는 오는 16일부터 하반기 글로벌 전략회의를 연다.",
+   "brief": "삼성전자가 내년 사업계획 수립에 나선다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자 HBM 추격…SK하이닉스와 격차 한 자릿수로",
@@ -2534,24 +2615,30 @@
   },
   {
    "title": "삼성전자, 메모리 가격 하락 빨라진다…목표가 29만→27만원 하향",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56Z2VsTk1nSERWQ0Jydkp4VG1ZUUlER0hQUkQxWEtCT3MxaTgwNnJNZWtGT3Zkc0d3UFFNVW5fb2EwbnVQM3RuU1JrSmRvT1ZDa0p0R2dnNmZFZw?oc=5",
+   "link": "https://www.fnnews.com/news/202612140808162860",
    "source": "파이낸셜뉴스",
    "published": "2026-12-13T23:19:17Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "1eeb86ce5903",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "[파이낸셜뉴스] 키움증권이 삼성전자의 범용 메모리 반도체 가격 하락 전환 시점이 예상보다 앞당겨질 것으로 보고 목표주가를 기존 29만원에서 27만원으로 6.9% 하향 조정했다. PC와 스마트폰 수요 부진으로 재고가 급증한 데다 중국 클라우드서비스업체(CSP)의 수요도 둔화하고 있다는 분석이다.",
+   "brief": "[파이낸셜뉴스] 키움증권이 삼성전자의 범용 메모리 반도체 가격 하락 전환 시점이 예상보다 앞당겨질 것으로 보고 목표주가를 기존 29만원에서 27만원으로 6.9% 하향 조정했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "'AI는 이제 전성비' 삼성전자, 리벨리온에 3000억원 투자 검토",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NaE1haUNZZEFiaWNTNGt6ZUpmWGdpZUxmYkE1TG5DQVMwangycXdId3lBbGpsRzJMYVBfSlhLSEVKbGhDbHFoSGFqaEk0cm9GY3pXSjJ0ZWRXM0VFNlJvbFM0VWdzTUJzRERza2g4WdIBc0FVX3lxTE54UGZFWkV4bVp1c0Vvc281ZkwwbzZxeC1SSDd4SlUwRDJwbU9TSDh1SldHREh0SUY1cTdQTlhENWZKVndpaFNCTU5Bcjk3WFBmcWJmTFczS2R1S1o3eHdWQjN3a0xieEhCYWpkMnYtWnN1ckU?oc=5",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434962",
    "source": "데일리한국",
    "published": "2026-12-13T23:17:47Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "f05b150664dc"
+   "id": "f05b150664dc",
+   "summary": "삼성전자가 토종 인공지능(AI) 반도체 기업 리벨리온에 3000억원 규모의 지분 투자를 추진하고 있다. 이를 계기로 리벨리온은 5조원의 기업가치를 인정받게 됐다.",
+   "brief": "삼성전자가 토종 인공지능(AI) 반도체 기업 리벨리온에 3000억원 규모의 지분 투자를 추진하고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "국제유가 급락에 삼성전자·SK하이닉스 프리마켓서 3% 강세",
@@ -2562,7 +2649,7 @@
     "삼성전자"
    ],
    "id": "72604198263e",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 4분기 영업익 눈높이 낮아졌다…목표가도 27만원으로 하향",
@@ -2638,7 +2725,7 @@
     "삼성전자"
    ],
    "id": "352116ae0d58",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 4분기 실적 기대치 하회 전망…목표가↓-키움證",
@@ -2694,13 +2781,16 @@
   },
   {
    "title": "삼성전자, 4분기 실적 기대치 밑돌 듯… 목표가 ‘27만원’으로 하향",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HTGExQmwyaGRlakEwX0NwQWwtaDNnRzRvXzcwdzZ3Y01tQUotTGxWc19oUWhpeERxc3pVRExvdnNRWC1jMERzZ3dDVXQxeHNTQmtnVjdIZGvSAVRBVV95cUxNNnIzT2dwWmRycGVnZDNqS1h6WlVERUdReV9SeWZfb1U3UllLdUlwRHpTZURSc3RNaFI3OUlWT1B2VjZ1bXFsYVVqTjRkaW8yZlRzVi0?oc=5",
+   "link": "https://www.segye.com/newsView/20261214502072",
    "source": "세계일보",
    "published": "2026-12-13T22:57:05Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "bcbc4cb8ed4e"
+   "id": "bcbc4cb8ed4e",
+   "summary": "삼성전자의 올해 4분기 실적이 당초 기대치를 밑돌 것이란 전망이 나왔다. PC와 스마트폰 등 전방산업의 수요 부진에 범용 메모리 반도체 가격의 하락 전환 시점도 예상보다 앞당겨질 것이란 분석이다.",
+   "brief": "삼성전자의 올해 4분기 실적이 당초 기대치를 밑돌 것이란 전망이 나왔다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "키움證, “삼성전자, 4분기 실적 전망 낮춰⋯목표가 27만원↓”",
@@ -2730,13 +2820,16 @@
   },
   {
    "title": "키움證 “삼성전자, 범용 메모리 가격 하락으로 4분기 실적 기대치 밑돌 것”",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkViVExuNm1ZRndpZUVHbVdTNXc5WXd5eVFCa1F1cXM5WWxOWnBxM2RvWlJ5OHh0cVZPVmhmbHdhLTJ3RmRTYkFOb3RRS0ZxTjY4UUNXOTgxc0lqRG1pZ1NLejBxM2hvX1J4dzFnczR3UEVzcTZrbGg3bEtWRlFQQXdqUlJPb1Bk0gGcAUFVX3lxTFBnbng4blkwUURDZjFxMnVyRGRNeW5TRTNOVlBaVHVhdnc3ekc3aVRSRzZJMGlJY1Z3WGMxWXlKbTk3dzVZOGFWTlR4UVRabERxQmMxeEhrQmVRNjc0cklCWkhZYXhPUkRfMm5adHlmSHJudzNldjBabG54aGlERVRzNF9UWFdtSnVCNmd0Z2lucFZqSjdqODkzbUhuNg?oc=5",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/14/CCIUKZIMLJCQRFKAEPENRFXKLE/",
    "source": "Chosunbiz",
    "published": "2026-12-13T22:43:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "a4d610b793f4"
+   "id": "a4d610b793f4",
+   "summary": "키움증권이 14일 범용 메모리 가격 하락으로 삼성전자(005930)의 4분기 실적이 시장 기대치를 밑돌 것이라고 전망했다. 그러면서 키움증권은 삼성전자의 목표 주가를 기존 29만원에서 27만원으로 낮춰 잡았다.",
+   "brief": "키움증권이 14일 범용 메모리 가격 하락으로 삼성전자(005930)의 4분기 실적이 시장 기대치를 밑돌 것이라고 전망했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "\"삼성전자, 4분기 실적 기대치 밑돌 전망…목표가↓\"-키움",
@@ -2747,17 +2840,20 @@
     "삼성전자"
    ],
    "id": "c71251abe83b",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "하이닉스 4조4000억 팔아치울 때 삼성전자 담았다…개미·기관의 엇갈린 선택",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85d0FFNUc1ckxHNTRieWlVZ09oOGtJcFRaYUxSOFgxRVM3dV9UbnB3U1gwckgwV3RYNzdISUt0N3BrcjE4OU9mZUNnX1V0LXYyYl9xQnM3T0NUZ2ZYODBOLTBZZUVfTTlrQjNlLS1R?oc=5",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=10169",
    "source": "데일리25",
    "published": "2026-12-13T22:40:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "5c8ba6f23dc6"
+   "id": "5c8ba6f23dc6",
+   "summary": "국내 반도체 대표주인 삼성전자와 SK하이닉스를 향한 투자자들의 선택이 엇갈리고 있다.",
+   "brief": "국내 반도체 대표주인 삼성전자와 SK하이닉스를 향한 투자자들의 선택이 엇갈리고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "'K-AI 칩' 날개 달아준 삼성전자…설계·생산·메모리 '삼각동맹' 뜬다",
@@ -2768,7 +2864,7 @@
     "삼성전자"
    ],
    "id": "1228ab68c132",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[비즈 인사이트] 삼성전자, 토종 AI칩 '리벨리온'에 2억 달러 베팅…'K-엔비디아·턴키 동맹' 시동",
@@ -2798,13 +2894,14 @@
   },
   {
    "title": "삼성전자·SK하이닉스 급락했는데 美 반도체 4% 반등…오늘 오전 8시가 첫 시험대",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00a2I1NG1LSE03c1dhOG80b2JHWVZfRDJIVkptclg2MEluam41WnpwbHdXeHVqZm5aQkJGU1F3S0sxaW5WOWc4dXNHcmtaWXhSbms2bkJrUHNoQ0plN3hlWGdiNDF3ZWhWS1FpT0Vn?oc=5",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=10167",
    "source": "데일리25",
    "published": "2026-12-13T22:05:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "ab1c919372bd"
+   "id": "ab1c919372bd",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자 HBM 추격전…'1위' SK하닉과 격차 '9%p'로",
@@ -2815,7 +2912,7 @@
     "삼성전자"
    ],
    "id": "3edc304cdef3",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "디바이스, 삼성전자 세정장비 계약액 8억6900만원 줄어",
@@ -5707,13 +5804,16 @@
   },
   {
    "title": "\"노조도 책임의식 필요\" 李, 삼성전자 노조 겨냥했나 [퇴근길 30초 경제]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kQWtnWWZXUFVxbnhwdzZJUGVfTE9TQzFwcDhxOTctVkNBUlRwVUtzOGVsa3pCajRMU3pTMVFzODZmcGJvb0JCRWF4S294aVRKV0ZoWENNMk5hTXA1d3VxWVhYQWZzZnlZ?oc=5",
+   "link": "https://br.tradingview.com/news/hankyung:9800b9e0465a7:0/",
    "source": "TradingView",
    "published": "2026-12-12T21:04:04Z",
    "keywords": [
     "삼성전자 노동조합"
    ],
-   "id": "e9e1c4a54b36"
+   "id": "e9e1c4a54b36",
+   "summary": "이재명 대통령은 AI 대전환 시대를 맞아 사측은 노동자를 소중한 파트너로 대우하고, 노조 또한 과도한 요구를 지양하며 책임 의식을 지녀야 한다고 강조했습니다. 최근 파업을 예고한 삼성전자 노조 등을 염두에 둔 메시지로 풀이됐습니다.",
+   "brief": "이재명 대통령은 AI 대전환 시대를 맞아 사측은 노동자를 소중한 파트너로 대우하고, 노조 또한 과도한 요구를 지양하며 책임 의식을 지녀야 한다고 강조했습니다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자·그룹, 모덱서스 19조 인수…바이오·로봇 M&A 확장",
