@@ -2,6 +2,901 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자 평사원서 사장 거쳐 국회로…고동진, '토요캠퍼스' 4기 개강",
+   "link": "https://www.etnews.com/20261215000179",
+   "source": "전자신문",
+   "published": "2026-12-15T02:27:13Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c78c7c6b536c",
+   "summary": "고동진 국민의힘 의원(서울 강남병)이 직접 기획한 '고동진의 토요캠퍼스'가 내년 1월 4기 강연을 시작한다. 내년 강연은 프로그램 운영 이래 처음으로 수강생 모집 범위를 서울 전역으로 늘리고 모집 인원도 200명으로 확대한다.",
+   "brief": "고동진 국민의힘 의원(서울 강남병)이 직접 기획한 '고동진의 토요캠퍼스'가 내년 1월 4기 강연을 시작한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 반도체 훈풍에 평택 P5 투자 속도…국내 소부장 수혜 폭은",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=681388",
+   "source": "블로터",
+   "published": "2026-12-15T02:26:08Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "33aaa2da6a28",
+   "summary": "삼성전자가 인공지능(AI)발 메모리 반도체 수요 확대에 대응하기 위해 평택 5공장(P5) 건설에 속도를 내고 있다.",
+   "brief": "삼성전자가 인공지능(AI)발 메모리 반도체 수요 확대에 대응하기 위해 평택 5공장(P5) 건설에 속도를 내고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[초점] 삼성전자, 메모리 '축포' 터뜨렸지만…파운드리는 '경고음'",
+   "link": "http://www.newswatch.kr/news/articleView.html?idxno=82351",
+   "source": "뉴스워치",
+   "published": "2026-12-15T02:18:44Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "01d8a0887496",
+   "summary": "선두 기업인 TSMC와의 격차는 벌어지고 중국 기업들의 추격마저 거세지면서 글로벌 파운드리 시장 2위 자리까지 위협받고 있다. 같은 AI 특수에도 엇갈린 메모리와 파운드리15일 삼성전자에 따르면 올해 3분기 매출은 195조3000억원, 영업이익은 107조4000억원을 기록했다.",
+   "brief": "선두 기업인 TSMC와의 격차는 벌어지고 중국 기업들의 추격마저 거세지면서 글로벌 파운드리 시장 2위 자리까지 위협받고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "반도체 호황에 CJ올리브영 밀렸다…삼성전자 '입사하고 싶은 기업' 첫 1위",
+   "link": "http://www.joseilbo.com/news/htmls/2026/12/20261215581835.html",
+   "source": "조세일보",
+   "published": "2026-12-15T02:18:39Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "29f45b17079f",
+   "summary": "반도체 업황 호조와 인공지능(AI) 수요 확대에 힘입어 삼성전자가 가장 입사하고 싶은 기업 조사에서 처음으로 1위에 올랐다.",
+   "brief": "반도체 업황 호조와 인공지능(AI) 수요 확대에 힘입어 삼성전자가 가장 입사하고 싶은 기업 조사에서 처음으로 1위에 올랐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "구직자 마음은 '연봉' …삼성전자·SK하이닉스 나란히 올해의 선호 기업 1·2위",
+   "link": "https://www.news2day.co.kr/article/20261215500043",
+   "source": "뉴스투데이",
+   "published": "2026-12-15T02:16:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f43bc24195e6",
+   "summary": "1년 만에 구직자들이 가장 선호하는 기업의 순위가 크게 바뀌었다. 지난해 '올해의 기업' 1위에 올랐던 CJ올리브영은 올해 8위로 일곱 계단 내려앉았고 삼성전자가 처음으로 정상에 올랐다.",
+   "brief": "1년 만에 구직자들이 가장 선호하는 기업의 순위가 크게 바뀌었다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, AI 스포츠 모드 8개 종목 확대...프리미엄 TV 시장 공략",
+   "link": "https://www.starnewskorea.com/business-life/2026/12/15/2026121510594251799",
+   "source": "스타뉴스",
+   "published": "2026-12-15T02:01:49Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7d5d8b4e8047",
+   "summary": "삼성전자가 기존 축구에 적용했던 AI 스포츠 기능을 야구·농구·골프 등 8개 종목으로 확대하며 AI TV 시장에서 차별화에 나선다. 종목별 특성에 맞춘 화질·음질 최적화를 통해 스포츠 시청 경험을 강화하고 프리미엄 TV 경쟁력을 높인다는 전략이다.",
+   "brief": "삼성전자가 기존 축구에 적용했던 AI 스포츠 기능을 야구·농구·골프 등 8개 종목으로 확대하며 AI TV 시장에서 차별화에 나선다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, AI TV로 스포츠 시청 경험 강화",
+   "link": "http://www.todayenergy.kr/news/articleView.html?idxno=306958",
+   "source": "투데이에너지",
+   "published": "2026-12-15T02:00:34Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "944393a87aa4",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성운용, ‘KODEX 주주환원고배당주’에 삼성전자 신규 편입",
+   "link": "https://www.metroseoul.co.kr/article/20261215500327",
+   "source": "메트로신문",
+   "published": "2026-12-15T01:59:16Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5fcb3ce30bae",
+   "summary": "국내 기업들의 주주환원 정책 변화가 배당주 상장지수펀드(ETF)의 포트폴리오에도 반영되고 있다. 삼성자산운용은 대규모 현금배당을 결정한 삼성전자를 고배당주 ETF에 새롭게 담으며 주주환원 정책 변화에 대응하고 있다.",
+   "brief": "국내 기업들의 주주환원 정책 변화가 배당주 상장지수펀드(ETF)의 포트폴리오에도 반영되고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "KODEX 주주환원고배당주, 삼성전자 편입",
+   "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55950",
+   "source": "코리아리포트",
+   "published": "2026-12-15T01:55:21Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8418196427ba",
+   "summary": "삼성자산운용은 국내 월배당 상장지수펀드(ETF)인 'KODEX 주주환원고배당주'가 12월 구성 종목 정기 변경을 통해 삼성전자를 신규 편입했다고 15일 밝혔다.",
+   "brief": "삼성자산운용은 국내 월배당 상장지수펀드(ETF)인 'KODEX 주주환원고배당주'가 12월 구성 종목 정기 변경을 통해 삼성전자를 신규 편입했다고 15일 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "PC·스마트폰 부진에 메모리 가격 하락… 삼성전자 4분기 매출 전망치 밑돌 듯",
+   "link": "https://weekly.donga.com/economy/article/all/11/6502024/1",
+   "source": "주간동아",
+   "published": "2026-12-15T01:55:13Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "443bb30466a6",
+   "summary": "PC와 스마트폰 수요 부진으로 범용 메모리 반도체 가격 하락 시점이 예상보다 앞당겨질 것이라는 전망이 나왔다.",
+   "brief": "PC와 스마트폰 수요 부진으로 범용 메모리 반도체 가격 하락 시점이 예상보다 앞당겨질 것이라는 전망이 나왔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV에 'AI 스포츠 모드' 적용",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=66843",
+   "source": "디일렉",
+   "published": "2026-12-15T01:53:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7b87dd221473",
+   "summary": "삼성전자가 2027년형 인공지능(AI) TV의 스포츠 중계 기능을 확대한다.",
+   "brief": "삼성전자가 2027년형 인공지능(AI) TV의 스포츠 중계 기능을 확대한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 내년 임단협 '험로' … 쪼개진 노조, 반도체 성과급 두고 소송전 예고",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550095.html",
+   "source": "뉴데일리 경제",
+   "published": "2026-12-15T01:51:15Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "289ed9a271d9",
+   "summaryTries": 1
+  },
+  {
+   "title": "동운아나텍, 삼성전자 출신 이창엽 부사장 영입",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=66847",
+   "source": "디일렉",
+   "published": "2026-12-15T01:49:38Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ee12dfbee154",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성중공업, 5976억 삼성전자 평택 반도체 P5 마감공사 계약 [공시pick]",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1cW1CS3hNMXlhY19FaUZ6WG1zOGpVdTBCWUhwMEJLZWVaY0p6VkhxeGlUY3hEOXFUem1ac19Yc29uWXg5UXZfTWxWMXlhaHo5REZPSWRkck9yeWFCd214ZW5CeGJ5TXNBY0NodHRwUQ?oc=5",
+   "source": "조세일보",
+   "published": "2026-12-15T01:48:39Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c3ec7d21574b",
+   "summaryTries": 1
+  },
+  {
+   "title": "[속보] 5,000선 내준 코스피···하이닉스·삼성전자 하락",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56Q29MdTF0RDNmQ1NGclRFM192Y1ZyalpWRFVqVkM2bEpnTWVzYTJISkJZYjczQTZlSFR0YUJQZ2NTXzRTbm5vRkpFbEs?oc=5",
+   "source": "대구MBC",
+   "published": "2026-12-15T01:45:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "537f73cc41eb",
+   "summaryTries": 1
+  },
+  {
+   "title": "코스피, 장중 5,000 무너져…SK하이닉스 4%·삼성전자 1%대 하락",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tc1RRQlhCZkN1MDZmSFdXallPd2hacnRETTVFeFBLZF9yOEdLb0t3WUdBNDNCVjU0SFh0Y0NXWWtMRE5Oay01VEJyQmYyX0djdmpyaG1HcWdtODg?oc=5",
+   "source": "강원일보",
+   "published": "2026-12-15T01:37:14Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "fa4ca75d6ef1",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV로 스포츠 중계 경험 강화",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=2026121510170178120ecbf9426b_23",
+   "source": "빅데이터뉴스",
+   "published": "2026-12-15T01:25:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "60b90f755771",
+   "summary": "삼성전자가 2027년형 인공지능(AI) TV에 스포츠 종목별 특성을 반영한 화질·음질 기능을 적용한다.",
+   "brief": "삼성전자가 2027년형 인공지능(AI) TV에 스포츠 종목별 특성을 반영한 화질·음질 기능을 적용한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "\"촬영은 갤럭시에 맡기고, BTS 공연 즐기세요!\"… 삼성전자, '#PutMyPhoneDown' 캠페인",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HMXFuTGtWVGctSzFvS1ZIYThEWm5ERFhWX2RVZmVUczAwZEs3R2tmX0xwVHVYNjB5OEFHdjI5ajVfdE5zT2ZzVkE3Zzl1a0tINU5YSTNldG1Wckg1dk5sYnNyakJCRHY1WlI4RFNydkZUb0F5T3ZTeTRKU3dUZw?oc=5",
+   "source": "브랜드브리프",
+   "published": "2026-12-15T01:19:52Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9b96dc5f1784",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 2026년 구직자 선호 기업 1위…SK하이닉스 2위",
+   "link": "https://www.lawissue.co.kr/view.php?ud=202612151018504125204ead0791_12",
+   "source": "로이슈",
+   "published": "2026-12-15T01:19:31Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "faa0dbb8efac",
+   "summary": "삼성전자가 구직자와 직장인이 뽑은 2026년 가장 입사하고 싶은 기업 1위에 올랐다.",
+   "brief": "삼성전자가 구직자와 직장인이 뽑은 2026년 가장 입사하고 싶은 기업 1위에 올랐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "\"올리브영 제쳤다\"…진학사 캐치 \"올해 입사 선호도 1위, 삼성전자\"",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GU2tMeUdSNWotZFFHUF9tcWoxUlNNMjgyVHhrYlFRQTI3RWp3NU1zcjVlVWdYNXNFSjh0cnZ3cV9BdjBVUTVqMnFDT3BabWNjRlgxUW9vcWJPNnpaMVNhb0MtaHI?oc=5",
+   "source": "디지털데일리",
+   "published": "2026-12-15T01:18:37Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "98d1de2a474b",
+   "summaryTries": 1
+  },
+  {
+   "title": "30조 배당에 존재감 '쑥'…KODEX 주주환원고배당주, 삼성전자 신규 편입",
+   "link": "https://www.fnnews.com/news/202612151002496852",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-15T01:17:51Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3c6944bdf5d6",
+   "summary": "[파이낸셜뉴스] 국내 상장 기업들의 주주환원 정책 강화로 배당주에 대한 관심이 높아지는 가운데 삼성자산운용이 고배당 상장지수펀드(ETF)에 삼성전자를 담았다. 삼성자산운용은 'KODEX 주주환원고배당주' ETF가 이달 정기 변경을 통해 삼성전자를 7.40% 비중으로 신규 편입했다고 15일 밝혔다.",
+   "brief": "[파이낸셜뉴스] 국내 상장 기업들의 주주환원 정책 강화로 배당주에 대한 관심이 높아지는 가운데 삼성자산운용이 고배당 상장지수펀드(ETF)에 삼성전자를 담았다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 투자기업 '주타코어', 미쓰비시·NTT도 합류",
+   "link": "https://www.impacton.net/news/articleView.html?idxno=31121",
+   "source": "임팩트온",
+   "published": "2026-12-15T01:17:03Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "edc0e25c7ff6",
+   "summary": "삼성전자가 투자한 데이터센터 액체냉각 기술기업 주타코어(ZutaCore)가 일본 미쓰비시화학과 NTT파이낸스 등을 신규 투자자로 확보했다. 기존 1억달러(약 1400억원) 규모였던 시리즈C 투자 유치에 2500만달러(약 350억원)를 추가해 총 1억2500만달러(약 1750억원)를 확보했다.",
+   "brief": "삼성전자가 투자한 데이터센터 액체냉각 기술기업 주타코어(ZutaCore)가 일본 미쓰비시화학과 NTT파이낸스 등을 신규 투자자로 확보했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 2027년 TV에 'AI 스포츠 모드' 탑재",
+   "link": "https://zdnet.co.kr/view/?no=20261215092322",
+   "source": "지디넷코리아",
+   "published": "2026-12-15T01:13:55Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6ea6d14b577f",
+   "summary": "삼성전자는 올해 선보인 AI 축구 모드를 내년에는 AI 스포츠 모드로 확대한다.",
+   "brief": "삼성전자는 올해 선보인 AI 축구 모드를 내년에는 AI 스포츠 모드로 확대한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, BTS 공연서 '폰 내려놓기' 캠페인…제일기획 역발상 마케팅",
+   "link": "https://www.etnews.com/20261215000103",
+   "source": "전자신문",
+   "published": "2026-12-15T01:08:11Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d39f5d10c318",
+   "summary": "삼성전자가 방탄소년단(BTS) 월드투어에서 관객에게 스마트폰 촬영을 잠시 멈추고 공연에 집중하도록 권하는 마케팅을 전개하고 있다. 갤럭시 카메라로 촬영한 공연 영상을 별도로 제공해 관객의 공연 몰입과 제품 홍보를 결합했다.",
+   "brief": "삼성전자가 방탄소년단(BTS) 월드투어에서 관객에게 스마트폰 촬영을 잠시 멈추고 공연에 집중하도록 권하는 마케팅을 전개하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, AI TV 스포츠 모드 8개 종목으로 확대",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003343",
+   "source": "IT조선",
+   "published": "2026-12-15T01:07:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7c39c7e2e232",
+   "summary": "삼성전자가 2027년형 인공지능(AI) TV의 스포츠 시청 지원 종목을 8개로 확대한다.",
+   "brief": "삼성전자가 2027년형 인공지능(AI) TV의 스포츠 시청 지원 종목을 8개로 확대한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "야구 타격음 또렷하게...삼성전자, AI TV 라인업에 스포츠모드 확대",
+   "link": "https://www.fnnews.com/news/202612150956512895",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-15T01:03:07Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8c4180ace378",
+   "summary": "[파이낸셜뉴스] 삼성전자가 내년부터 인공지능(AI) TV의 스포츠 맞춤형 화질·음질 기능을 기존 축구에서 야구와 농구, 골프 등 8개 종목으로 확대한다. 삼성전자는 올해 선보인 'AI 축구 모드'를 2027년형 AI TV부터 'AI 스포츠 모드'로 확대한다고 15일 밝혔다.",
+   "brief": "[파이낸셜뉴스] 삼성전자가 내년부터 인공지능(AI) TV의 스포츠 맞춤형 화질·음질 기능을 기존 축구에서 야구와 농구, 골프 등 8개 종목으로 확대한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV에 ‘AI 스포츠 모드’ 탑재… 지원 종목 8개로 확대",
+   "link": "https://www.imsn.kr/news/articleView.html?idxno=18439",
+   "source": "매일산업뉴스",
+   "published": "2026-12-15T01:00:24Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2f484560e932",
+   "summary": "삼성전자가 2027년형 인공지능(AI) TV에 종목별 맞춤형 화질과 음향을 제공하는 ‘AI 스포츠 모드’를 탑재하며 스포츠 시청 경험을 한층 끌어올린다.",
+   "brief": "삼성전자가 2027년형 인공지능(AI) TV에 종목별 맞춤형 화질과 음향을 제공하는 ‘AI 스포츠 모드’를 탑재하며 스포츠 시청 경험을 한층 끌어올린다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "4대 금융지주에 삼성전자까지 담았다…삼성자산운용, 고배당주 ETF 재편",
+   "link": "https://www.popcornnews.net/news/articleView.html?idxno=144168",
+   "source": "팝콘뉴스",
+   "published": "2026-12-15T01:00:19Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "99c2ba5f49f6",
+   "summary": "삼성전자가 대규모 현금배당을 결정하면서 국내 고배당주에 투자하는 월배당 상장지수펀드(ETF)에 새롭게 편입됐다. 이 ETF는 국내 고배당 기업에 투자하는 월배당 상품이다.",
+   "brief": "삼성전자가 대규모 현금배당을 결정하면서 국내 고배당주에 투자하는 월배당 상장지수펀드(ETF)에 새롭게 편입됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성중공업, 삼성전자 평택 P5 공장 5976억원 규모 공사 계약",
+   "link": "https://www.etoday.co.kr/news/view/2660945",
+   "source": "이투데이",
+   "published": "2026-12-15T00:58:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "510e3afffd35",
+   "summaryTries": 1
+  },
+  {
+   "title": "[특징주] 삼성전자 보합권 '회복'.. SK하이닉스 2%대 '하락'",
+   "link": "https://www.g-enews.com/article/Economy/2026/12/20261215093854388744093b5d4e_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-15T00:54:59Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c2f53ca625d5",
+   "summary": "삼성전자와 SK하이닉스가 장 초반 혼조세를 보이고 있다.",
+   "brief": "삼성전자와 SK하이닉스가 장 초반 혼조세를 보이고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV 스포츠 기능 확대…'더 퍼스트룩'서 첫선",
+   "link": "http://www.paxetv.com/news/articleView.html?idxno=289457",
+   "source": "팍스경제TV",
+   "published": "2026-12-15T00:54:03Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ee639baa0075",
+   "summary": "삼성전자가 올해 TV에 넣은 'AI 축구 모드'를 내년형 제품에서 'AI 스포츠 모드'로 바꾸고, 지원 종목을 야구·농구·골프·테니스 등 8개로 늘립니다. 다음 달 4일(현지시간) 'CES 2027'에 앞서 여는 '더 퍼스트룩' 행사에서 이 기능을 넣은 TV를 전시합니다.",
+   "brief": "삼성전자가 올해 TV에 넣은 'AI 축구 모드'를 내년형 제품에서 'AI 스포츠 모드'로 바꾸고, 지원 종목을 야구·농구·골프·테니스 등 8개로 늘립니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "KODEX 주주환원고배당주, 삼성전자 신규 편입…비중 7.4%",
+   "link": "https://www.etnews.com/20261215000084",
+   "source": "전자신문",
+   "published": "2026-12-15T00:52:42Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f9185e8267d6",
+   "summary": "삼성자산운용은 이달 정기 종목 변경을 통해 상장지수펀드(ETF) 'KODEX 주주환원고배당주'에 삼성전자를 신규 편입했다고 15일 밝혔다. 편입 비중은 7.40%다.",
+   "brief": "삼성자산운용은 이달 정기 종목 변경을 통해 상장지수펀드(ETF) 'KODEX 주주환원고배당주'에 삼성전자를 신규 편입했다고 15일 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 16일부터 하반기 글로벌 전략회의…'AI·신성장' 승부수",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095023",
+   "source": "신아일보",
+   "published": "2026-12-15T00:44:12Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "648daa199971",
+   "summary": "삼성전자가 16일부터 '2027년도 사업계획' 수립에 돌입한다.",
+   "brief": "삼성전자가 16일부터 '2027년도 사업계획' 수립에 돌입한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV 스포츠 모드 강화…종목별 화질·사운드 개별 조절",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317696",
+   "source": "스트레이트뉴스",
+   "published": "2026-12-15T00:43:11Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7329aee170c3",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성E&A, 삼성전자와 2조5719억원 규모 평택 P5 FAB 마감공사 계약 체결",
+   "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=722528",
+   "source": "디지털투데이",
+   "published": "2026-12-15T00:41:11Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "860f600f2ad3",
+   "summary": "글로벌 에너지 종합 솔루션 기업 삼성E&A(028050)가 삼성전자와 2조5719억원 규모의 P5 FAB Ph1 복합동, 그린동, 변전소, 대기방지, 초순수 마감공사 계약을 체결했다고 15일 공시했다. 계약금액은 최근 매출액 9조288억원 대비 28.49%에 해당하며, 대규모법인 여부는 해당으로 명시됐다.",
+   "brief": "글로벌 에너지 종합 솔루션 기업 삼성E&A(028050)가 삼성전자와 2조5719억원 규모의 P5 FAB Ph1 복합동, 그린동, 변전소, 대기방지, 초순수 마감공사 계약을 체결했다고 15일 공시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "\"폰 잠시 내려놓으세요\" 팬들도 '깜짝'…삼성전자 '반전' 캠페인 화제",
+   "link": "https://www.asiae.co.kr/article/2026121508332099004",
+   "source": "아시아경제",
+   "published": "2026-12-15T00:38:29Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1ae29a67bfa0",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 2026년 가장 입사하고 싶은 기업 1위 … SK하이닉스 2위",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93790",
+   "source": "워크투데이",
+   "published": "2026-12-15T00:38:20Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "46eda8d13287",
+   "summary": "삼성전자가 구직자와 직장인이 꼽은 2026년 가장 입사하고 싶은 기업 1위에 올랐다. 반도체 업황 회복과 인공지능(AI) 시장 확대가 맞물리면서 산업 성장에 대한 기대감이 기업 선호도 상승으로 이어진 것으로 분석된다.",
+   "brief": "삼성전자가 구직자와 직장인이 꼽은 2026년 가장 입사하고 싶은 기업 1위에 올랐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, AI TV 스포츠 기능 강화…축구 넘어 8개 종목 맞춤 시청 지원",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93791",
+   "source": "워크투데이",
+   "published": "2026-12-15T00:37:06Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "32f876d2839b",
+   "summary": "삼성전자가 인공지능(AI)을 활용해 스포츠 중계의 몰입감을 높이는 TV 기술을 확대한다. 기존 축구 중심으로 제공하던 AI 기반 시청 기능을 야구와 농구, 골프 등 8개 스포츠로 넓히고, 종목별 경기 특성에 맞춰 화면과 소리를 최적화하는 것이 핵심이다.",
+   "brief": "삼성전자가 인공지능(AI)을 활용해 스포츠 중계의 몰입감을 높이는 TV 기술을 확대한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 동반 약세…AI 투자 우려에 외국인 매도세",
+   "link": "https://www.sankyungtoday.com/news/articleView.html?idxno=64819",
+   "source": "산경투데이",
+   "published": "2026-12-15T00:36:26Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9c3be2d6dfa2",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성E&A, 2.6조 삼성전자 평택 반도체 P5 마감공사 계약 [공시pick]",
+   "link": "https://m.joseilbo.com/news/view.htm?newsid=581813",
+   "source": "조세일보",
+   "published": "2026-12-15T00:31:51Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1fc4f6775f69",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, AI TV 스포츠 모드 확대…축구부터 야구·아이스하키까지",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jTkY5alB4YXVfZ0dIY003dE9NeUNfU1RKcmhVci0yOUI3NVdlQlJjN19oMzk3OWlnSUczTGRfbnRLVmFfaUFMc3NWa0RoYzNXbHJJSkFGWHBsUGJobzl2NnNKWlRSWVNhS0dCNU1n?oc=5",
+   "source": "이지경제",
+   "published": "2026-12-15T00:29:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "be25fbf6a17c"
+  },
+  {
+   "title": "삼성자산운용, KODEX 주주환원고배당주에 삼성전자 신규 편입",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52dzhBSC1BWFIzcXI3dnY4RXc1TFcyX2VoZ2RnVlVBelg4MURnTGZLdDFMdEdaVlRCeHBXYlBGLTFqeDhvVEVHSFRIRTJPWjQ5eTZPMk9tMlBrNnAzalhJblZJcWhaeTdZaWRV?oc=5",
+   "source": "일간투데이",
+   "published": "2026-12-15T00:27:50Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "015ee86165a0"
+  },
+  {
+   "title": "SK하이닉스 턱밑까지 추격...삼성전자, HBM 반격 본격화? [자막뉴스]",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YNHpDUXQtYXY4MEdzbWI2MWMyOGZYUVNTd29DTDJwY3hvMi1BTFZGVkItY3ctalczRlRmVDZwYTJSeEwwZ2dwYlpZQ28wY0RZTVdIcUw3a2tOSFhELUlHN3hSUFQxZUQzNnN0Rmd2eFJMbUIzZmc?oc=5",
+   "source": "YTN",
+   "published": "2026-12-15T00:27:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a41dbf6f2c64"
+  },
+  {
+   "title": "“스포츠 좋아하는 여보, TV 바꿔야겠네”…삼성전자, CES서 2027년형 AI TV 공개",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZDMwR05ROU04REx0TGZFcUxEWEFJbkozbks3Rl9IcC1VMFE3TXJ4MlpZdUJpXzNkMHVld1FoN2VtMkp4SE9lbHhuaVJGeXBUbzFjdkZR?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-15T00:25:58Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d1a76b839550"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV로 8개 스포츠 종목 맞춤형 시청 지원",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93dDRQMGNiVk5ZYlItblZReF9NX05UZU15aDVfRW9IN3VCQ0dsakRISlhxOVpKZWdtTU5lODFOLUNQVHJFcWR0LXNRUDJWa0NRTTBYS1FLdUhNaGpNQ3k4b3VHUExwVm9rXy0xWA?oc=5",
+   "source": "스마트비즈",
+   "published": "2026-12-15T00:22:25Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6ea0e74cade0"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV에 스포츠 특화 기능 강화… 8개 종목 지원",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OZkFIOFpFc2Jjc1Y0Y3RIQVoxeHA3a2tsSVFtS2hTaUJXZmlua0RwRDJKaUl2VC1mdlFHV1ZfcHE3OThRTWhvVG96Y0kwaEtTTG1sUml5LTgzTzVpSmp6UDZQN0VBeG5ad0tmbG5vMXE?oc=5",
+   "source": "Korea IT Times",
+   "published": "2026-12-15T00:21:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ae7dac39a865"
+  },
+  {
+   "title": "[개장시황] AI 투자 불안에 삼성전자·SK하이닉스 약세…코스피 5100선 내줘",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wOUtnc09BZW5qckNVNjJXYUZoV3hGd0lRcllSWFhKYnAtV0FldEZMM2dySDEwdC1OOV8zb1VKM2JDYnNKZFpRM2RjTkJXT2tvNENUbTVYN2d4Zw?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-15T00:19:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c4a7e657b6eb"
+  },
+  {
+   "title": "삼성전자 'AI TV'로 즐기는 더 생생한 스포츠 경기",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJM3U4UjNybUlYdVUtMzd2Um5SLXN0UFJTOURhMmhRUGQ2QWRKMkFVR0J6MlZQVExLNUpzdGRfS1d6ZTZub0paa0JGV3k1NUswRzVNOGU3Tjg0eGg0NmFTS1ZpdjE2QkRwRlZkUzVGem1WeEw2?oc=5",
+   "source": "파이낸셜포스트",
+   "published": "2026-12-15T00:18:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1f954f410b9e"
+  },
+  {
+   "title": "\"메모리 쏠림 깨고 전사로 AI 동력 확대\"…삼성전자, 내년도 핵심 승부처는",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IU2hvam9kNnpacXM1blJLX3lSTG9lOXVXZ1lHa1JrcHhGOVBrWkRqMDdBM1c4MDN4emIzd3VnRzZKTUVybnI3WDhXby1XVTNuUFpxbTc1UW5EbzJoR1Zad2VFNE1JamU0elhaLQ?oc=5",
+   "source": "뉴시안",
+   "published": "2026-12-15T00:18:21Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "eeeae1b1948c"
+  },
+  {
+   "title": "코스피, 외국인 4300억 순매도에 5100선 내줘…삼성전자·SK하이닉스 동반 약세",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvdGlkR1ZsQ19aZXZFeDEwbTFjbXRxR3l6b3FTQmhGa25DenpPdHhTWGFyUFl5U0J5R3pvWkhDbnc5cEl6d2tOLWo5clJyS094VGZrdw?oc=5",
+   "source": "이투데이",
+   "published": "2026-12-15T00:18:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "63024a7af248"
+  },
+  {
+   "title": "KODEX 주주환원고배당주, 삼성전자 7%대 신규 편입",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CY2tKaV81ay1yWEpEV3V4NHo1YVFkWjItajlfTzVEUlVjMGNJQjdMWVc5WjlNOWZTemNYQlhrTnlyRzhSZ1MzQkttTXQxeDlsaThvQ2xnNDQ5eFVJUy1scQ?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-15T00:14:43Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0e3facdb5712"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV 스포츠 기능 강화…지원 종목 8개로 확대",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GdXlIY3pXS25oYlBRZTZ1dFZPQWxTVkgtOEN1ZVd1bHVBRm51ODN5REN3YmRkYlA3dTdWb19KLW96MFE1R0t5OHZBM2R3SEtIdmRGb0lvYWhJeWk4YXhtOTN0czBCa19pRjBj?oc=5",
+   "source": "뉴스드림",
+   "published": "2026-12-15T00:13:55Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "083295a6f2bd"
+  },
+  {
+   "title": "삼성전자, AI TV 차별화 승부수…스포츠 중계도 종목별 최적화",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Oby1qalBxMnFJSWg1Qm92SDhtbklGVzFyejlPNXdCbkNNZFc4OFJ6VmxXUm1XRFBSLVZOZE5iZTAtS3ZFRVhuNmllbTZSc2ZrMU8zWUhBelhXWDlEZ2o1MEhPdWpMR0Ut?oc=5",
+   "source": "테크월드",
+   "published": "2026-12-15T00:13:35Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3474902e1701"
+  },
+  {
+   "title": "'KODEX 주주환원고배당주' ETF, 삼성전자 신규 편입",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OOWtWc2YtYUdURmttSUZJRktQMVV5VW9JdU1Zd3N5TzI2SkN3SkU3SGZXazU2ZXBad3gxcEdiYk1HSUN2anAtcnB4cVdCMXBfVUE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-15T00:09:25Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8857e02f50e1"
+  },
+  {
+   "title": "초고수들, 삼성전자 사고 SK하이닉스 팔아…코스피 인버스 재매수",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WcEt4ZVZBd1U1SGlVSDlIUW5wb01LQW8ydlNfZUVkblc3TUswdjBOOFQxWW5kSGlRUXI5M25FbEdQRUt2SnJaSkVYWXQ0V2d0U29qdDZURnJsdw?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-15T00:05:03Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "cf3a12f10f9b"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV 스포츠 모드 확대… 축구부터 야구·골프까지 8개 종목",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTEZhWFZJNGpfcTh1NXFjaHVhdllMTDgzTTdlbU96bkdwdVhIbU1qOHpudEJvSG5DX3ZkZ3pEMXBQcEpaSG1uTDRBTjNmMEtFQXlBbkNIZDJSVloxQnNjUmtwdlZvOG1nbEJ0Z2prbWx4WUpBRFlGaERLUjlnNS1fVWFn0gGWAUFVX3lxTFBtaS0zbEU2WnpnSTBySjFJaEZHZ0J0ejVteWFTVy1kUmoxVTVPUTA5NlhZdnBhSkRJQ19JYzlFcEtSaGtGSWN5bEZna1JFa3padFQwUkFONXdvOUlUVjZMZU9yWk10SWF4SWVfYkt2bXFwc1Qya1RmMW9wYkNEVk8zcWtwM3hBRGt2VWF0V2VRV0NkX2tTZw?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-15T00:05:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "12af9fe7e819"
+  },
+  {
+   "title": "삼성전자 AI TV, ‘스포츠 모드’ 확대…총 8개 종목 경험 가능",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vdllkUUcyM1lUSWJfdll5aVB5T2tDRWdyV1p1cGdoR05NcTFYVlRLdFpZZzByaHhRR1hja0NXdmhCNk5FZWpZTS1HbkJ5UWpqLUNXMDdvX2R3ME00S2JjbTZwSms3V2cxWWNGUQ?oc=5",
+   "source": "ER 이코노믹리뷰",
+   "published": "2026-12-15T00:03:44Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7d0a9ab82df9"
+  },
+  {
+   "title": "[속보]삼성전자, SK하이닉스 나란히 약보합 출발",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqZk0ya0VCS3h1ZVZ1MEczRnNHU2lFYXZVMWdQbHp1VnpPREM4U3huVTU3SHlUdXU4MDhVaEZOT1JqaGNBUi1LVHk0dVpOcGNuNHN1VlNoQVRGT2tfbWJ6ZNIBeEFVX3lxTE9XMUlVQmtBUGJUYVRYd1drR0pxMUd0RkU4Q01kdmg2ZU9RX1dOc2VHdDYwblJ0Wm4wS1VNVlVBdHN4UEdRQUpVTTZ1dHBfSkdoR2tFV3NhR3pReDZFTzNrcE83OTVPeTd2dThILUkzd2V4XzUtTlhzeA?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-15T00:03:29Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "26c33fc8bda6"
+  },
+  {
+   "title": "삼성운용 \"'KODEX 주주환원고배당주', 삼성전자 신규 편입\"",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CRk12OTFGejNVcFpFM25YQWtTQ3lQVmFrcHBBd3VvSHFHNi1zMm9nUXNhSGxHQzNLNTJaWHhpeE1Tb2FsZmpQSWsxRDhobGZSemdzMUE2WXdFLV8z?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-15T00:01:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "51eecd2cd85d"
+  },
+  {
+   "title": "[단독] 삼성전자 파운드리, 구글 차세대 추론용 호스트 CPU 설계·생산 후보 부상",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JM3kwZWkzS0diTWxFU2gxbzZmSWhITzMwcjZPTXB4SGxCQVhlcDhSZzhpRVg1OEtyc25CSUlrMy1JeEx6cTR1M3RKZ0gxZ0dzdDVoRXoySkFka0kxYVdMV3dzMEdFZlpNRTFvWXZfVGhWWVowWVZN?oc=5",
+   "source": "이코노미트리뷴",
+   "published": "2026-12-15T00:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b96bd4d22955"
+  },
+  {
+   "title": "삼성전자, 2027년형 삼성 AI TV에 ‘AI 스포츠 모드’ 적용한다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02SFhiSlFxWWE4X1JMMkhpTUc4aG5pNzFyVU1NNS1PdHJldVRWMWFpdHlpTktkY3V4a25zelhtRWVQTE53ZklEOFh2RE42U2UzTVNic2lxTk10TXJfak1jYTJMVTBYRVV5ZEM3OW1xQkxkdXF1?oc=5",
+   "source": "부산일보",
+   "published": "2026-12-14T23:59:46Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f304960ffe4e"
+  },
+  {
+   "title": "삼성전자도 고배당주로…30조 배당에 ETF 신규 편입",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0tuNUQtY0I4TWN4OXJZWmw5SWFlaHJYSURoX3FFaG91TFZ1LVc4X0U1b3A4aGR0em1tWk9OT0FmaFV4bWtwWXhGbXRUZEFPbDRkS1BvNTR4M0VmcU9XVEVMUW5SVi1KU1NfNXR6RTd4TjYweVhDcjAwNnJaeXNpRQ?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-14T23:55:09Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6320005ecb22"
+  },
+  {
+   "title": "삼성전자 편입하는 고배당주 ETF",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQVBybU01SDJMNGs4SXBMV29xNXJaaEEyamV2RkQ0MXhQNEstZnc3eGxDYlY2akZHVHEyN0VVZTA4eHN3T1VQQTdmU21sTTdtTVdrUElVdXZrVDlTZHdN?oc=5",
+   "source": "스마트투데이",
+   "published": "2026-12-14T23:51:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "13c6029172ec"
+  },
+  {
+   "title": "입사하고픈 기업 1위 '삼성전자'...하이닉스·현대차 순",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfWjd0UXNPTEV0dmwzRTQtU3A0LW9jUVF3UVhZNTRhTk1kcUpNb3g3N05Vci02VHBTcFlKQkJ1NTlDemM5Y0ZKQ2JPVml2TWZNeUUyaUFB?oc=5",
+   "source": "지디넷코리아",
+   "published": "2026-12-14T23:46:09Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0a90ef356539"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV 스포츠 모드 8종목으로 확대",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Rc3Q4R1p2WHp0OFNWTE1LZUNiMDNRTm9RMk9saENoWEtWN1dVUjN2NWJOUnU2NUFxSjVZUkk5ZDdxNUpzQXk2bG1GNHRXRGljQzE4Mg?oc=5",
+   "source": "이투데이",
+   "published": "2026-12-14T23:42:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "da7e320ae396"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV 스포츠 모드 8개 종목으로 확대…화질·음질 맞춤 최적화",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UZkZXbTFRNmIxVUVhMENTV2g2WVlMeWM4MV92c3p3NXN0dENiMm1JYmNMTldCMkdjWTBKa1loQkpscmV5aHNBN01SQUtWTlVMcFY0b1ppcWZjTXlvVnB4WFNMekd6UnM?oc=5",
+   "source": "인공지능신문",
+   "published": "2026-12-14T23:41:38Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "252284c35b72"
+  },
+  {
+   "title": "삼성전자, 'AI TV' 축구 이어 야구·골프까지…맞춤형 화질·음질 제공",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vOUdINUNydVdsRk9xLXU4c0N3Wm01V1ZGOThlX1I4X3U0cWFQU3ZSb0FXeV9sSER3S1QxOEhLXy11M0tQejl4dkZjemowRXRiX1FFazRtWU5HVlk4RXRreGFjc0c?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-14T23:40:22Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3caf8334583a"
+  },
+  {
+   "title": "삼성전자 2106조·SK하이닉스 1100조 국내 베팅 vs TSMC 해외 다변화",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02M1NCalBjMjc1b3RsSXdfVnAzTWl6dE9PMVRTOXdrT3F4VjJlZTU3UkpOSmt4RXF5azJZOVQ5dlFud1RCZXlyZzJzaUkxOTJiZlEtOUNnRDBBMktQUS1jOTdnNVBSRVFHNzJ5ME51dlBGV2t0?oc=5",
+   "source": "파이낸셜포스트",
+   "published": "2026-12-14T23:39:03Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "769b031a715a"
+  },
+  {
+   "title": "삼성전자, BTS 공연서 '폰 내려놓기' 캠페인 화제",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kVlR3LUlYT1FyTUlLdUwyTnRhamZtQXlLRHJPLVBBV2FLNXZjWk8xODA3ZzJDT1lUc05FNlpzOEZjWGszSy15SkZmMllqTllTZFNsMExUc3JkNEtI?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-14T23:38:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3ca4ac9cc1fd"
+  },
+  {
+   "title": "삼성전자, ‘2026 올해의 기업’ 첫 1위…SK하이닉스와 반도체 투톱",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pdm9tNE4zM3pncTdhRVd1dmZNUzFTRHRTX3FrWFQ3YmZTSG9QN1JDQng3ZC1KaXZvY3NlVjNOTFFzZUo5OEpPdFljOGpiUlZiRnZURzhxTDJHbElWNm1XUnZBLVBvV1l6bkNJNA?oc=5",
+   "source": "뉴시안",
+   "published": "2026-12-14T23:37:20Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f060d3d2ba37"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV에 'AI 스포츠 모드' 탑재…지원 종목 8개로 확대",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BV2ZKbFUzaGY3ZFktSUxNVjBPYk5FRXpiTTl6Ql9ZREE2MUkza2d2NjFKaVVMRTFsM3FaRTVCRVpPX0l4Zl9TNlpMWkZGRmtfOFc4OEYtdXVrZ0l6RmlCMTJmcEdTVUhPQkFBb2F0WXU?oc=5",
+   "source": "신아일보",
+   "published": "2026-12-14T23:34:43Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "299d2ca9f8d0"
+  },
+  {
+   "title": "SK하이닉스 '자사주 매입' 종료, 삼성전자는 75조원 '주주환원' 임박...주가 향방은? [주가동향]",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45RHV5S0FrR01kbWhwc0hKVEw1Z1hZQldmQ3dCc2RHM0E2MjJTUFZJNFBZdzlCZFBoWFRsYjNfdTZwV0tSQWZvYnFFUXZLWE8zQmlxRjRlLXF1VWhuS2FR?oc=5",
+   "source": "조세일보",
+   "published": "2026-12-14T23:30:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ee81549169d8"
+  },
+  {
+   "title": "삼성전자, 2027년형 AI TV 스포츠 시청 기능 강화…지원 종목 8개로 확대",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5Z0xqNGVGZlBsM3ptTThTdnNCbFl6S0JQRy1IbjcyMjZDZnZfMkRTX2hnS2Raalp1NmpoTUVkWG1pVTh5Y0RzT3NPQU9md1AwN2dKOEp1NXctdENaMU0wWk5IQmRjeFdsX3hxa2Jn?oc=5",
+   "source": "이코노뉴스",
+   "published": "2026-12-14T23:30:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "51647fe4714a"
+  },
+  {
+   "title": "삼성전자, AI TV 스포츠 지원 8개 종목으로 확대…야구·골프도 맞춤형 시청",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00R2hXYVo4X3NvNTlBcTd3ZTJCemxYdktQc1ZYUjVWLWpSLU1hbkJPbVNvMTdxbTNaX1UyQVNqQk5BcFF4dldsdHFBdUhDLTFENzdycUJPbTVIcmFiTkZQMG1aem5XZw?oc=5",
+   "source": "PRESS9",
+   "published": "2026-12-14T23:27:25Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c939aca534fb"
+  },
+  {
+   "title": "동운아나텍, 삼성전자 출신 이창엽 부사장 영입",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SZkpoN0hZT2x2dDZLYU9WQ0kyLWk3RzIxUm1KQkIwVW11Y1B5YVBaaFFFakJ1bXBOQlp2djRsLTFrR1lTLWgyekNPTG9kTENhQ2NvQUJB?oc=5",
+   "source": "지디넷코리아",
+   "published": "2026-12-14T23:27:03Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7bec35b93e98"
+  },
+  {
+   "title": "삼성전자·SK하이닉스, 프리마켓서 1%대 약세…美 반도체주 급락 여파",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPY0NaT1N3Q0xtZGRkVmU2MGU2ZVR4QU5mWnR1cFRDc0NpQTdIckRzR3ZMY3M2RVlXR0h3R3RiRWdfZGJMMy1yNk5LczlsOFlwSk5yTm01YVg1T0lGS0NNWTlmTGNub05mejJtd3NHOGVZODhCdUHSAWZBVV95cUxQZzJGV3A4cENNN1VOMUhBZVlIeVc3M3NGaFZBVkgtZUJMRktUaDloQjZmTVNYZ04yYk1VMmU3VE1hSGdKdFNtSHNDWWt2azBhOXNNUldJRUxOQjlDNzNGdXFzTTdjM2c?oc=5",
+   "source": "동아일보",
+   "published": "2026-12-14T23:26:41Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b1eafdd3ff4b"
+  },
+  {
+   "title": "삼성전자 '삼성 헬스', 의료 마이데이터 특수전문기관 지정…카카오헬스케어는 '파스타' 추가",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZWIwNjJya1VTTExrTVhNNWhrUDNCN05hZ1d1Tm9ndUx2WFY0UlRFb2FtMFphbVg3M09RQU1YOHlUS2FzWEJHV3VKTEh4Mk5TbHR4MUY3dXM3d0xONHdheVZvV253SnA1UklB?oc=5",
+   "source": "헬스경향",
+   "published": "2026-12-14T23:14:24Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "26c7d05f94c2"
+  },
+  {
+   "title": "삼성전자 메모리 전망, HBM 호황에도 범용 D램 경고등…재고의 역설",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tQkpvTEJjMnI4YXFaWnZ2VDg2QmlINWN3Sjd3b2tLVHhtNFZhV2d6WEZjcGxIYnpxT0xrcUJuQ0lJZ3hqZ2h1MFMxYlhBOFloVWpqSDVzZjZ3bXBGOWtQWlpObEhUdFJHMVZpTWlRQWwwQQ?oc=5",
+   "source": "톱스타뉴스",
+   "published": "2026-12-14T22:51:42Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "35712acbc409"
+  },
+  {
+   "title": "김철기 삼성전자 DA 부사장, 'AI 홈' 가속...'유지보수 비용'이 변수",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wM0JxczdjcGt1OTVLNlk4dmxCRXJwQnNfTnozUEwyRFZ6RExHa2VMbElsT0pGWmNNX2RhdGFOR0RYQ1FWQWZXWjBHc1lZNjBESnZpUmh1YVFmaldfbE1LV2pxWkpuenNTNlgtaXNJc2hzUzjSAXdBVV95cUxNTFV4M0lIN2JBMVY4TzhqUzBJQnI3MnBMcThNX2lnTi0yTEVySXBzN0FpaW94aGRaSkFHNW9mUTFjUUtUZTlxeUc1QmpYZ0dwTmZNekNUM2dqd2dPbzZVZjZ5S1BqcHZCV3NEdkpkWHZlY0k4UHM0QQ?oc=5",
+   "source": "인사이트코리아",
+   "published": "2026-12-14T22:42:31Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2b44d0263962"
+  },
+  {
+   "title": "\"삼성전자, 4분기 영업이익 기대치 하회 예상…목표주가 하향\"[클릭e종목]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxSE5iQmpTd1JWMkJTMC0yR0tlUkVSeVJFOTdyV0VTdWs5djlGbmVQaHBMbXhRUmhqVDlybEtvVEtnY2dnMHR0cFZFdEdIeFVNQlVjSmlzYThtRGVZQ0FfeA?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-14T22:15:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "997a9b265454"
+  },
+  {
    "title": "SKT·KT 이어 삼성전자까지···리벨리온에 베팅, 왜?",
    "link": "https://www.newsway.co.kr/news/view?ud=2026121415213155035",
    "source": "뉴스웨이",
@@ -39,6 +934,16 @@
    "summary": "13일 카운터포인트리서치에 따르면 올해 3분기 글로벌 고대역폭메모리(HBM) 시장에서 SK하이닉스가 매출액 기준 점유율 44%로 1위를 차지했다. 삼성전자는 35%로 2위, 미국 마이크론은 21%로 3위를 기록했다.",
    "brief": "13일 카운터포인트리서치에 따르면 올해 3분기 글로벌 고대역폭메모리(HBM) 시장에서 SK하이닉스가 매출액 기준 점유율 44%로 1위를 차지했다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자가 19조 통 크게 질렀는데…정작 LG전자에 쏠린 눈 [분석+]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVnRzc2NGQkQySElJSkV5UW9FWjVwWHBwaHJURGR3U2NQQW9Rb3dBakItVFNMTi1TaDNESFo2RmhyeFphS1JqWDdjM0I1V3lWYzUtNV9IREhEQQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-14T21:30:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8fc55c9b8d6e"
   },
   {
    "title": "삼성전자 DX, 공조·로봇·메드텍에 승부수…B2B 영토 공격적 확장",
@@ -104,6 +1009,16 @@
    "summary": "삼성전자가 내년도 사업 전략을 수립하기 위한 하반기 글로벌 전략회의에 돌입한다. 인공지능(AI) 열풍에 힘입어 반도체 사업이 역대 최대 실적을 경신한 반면 스마트폰과 TV, 생활가전 등 완제품 사업은 부품 가격 상승과 수요 둔화로 고전하면서 양대 사업부문의 경영 과제도 뚜렷하게 엇갈리고 있다.",
    "brief": "삼성전자가 내년도 사업 전략을 수립하기 위한 하반기 글로벌 전략회의에 돌입한다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "HBM4E 양산 3개월 앞당기고 캐파는 1.5배…삼성전자, AI 메모리 날개 달았다 [biz-플러스]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kRVFseXFyX3NfNnJZbmxvbXZVVUJHUHVhazVnTUo0QlhwQTg1Ml9KN3NhVERQUHZYcVpGeFEzczU0Umk0ckhYYU5kTFJrN0F4S0HSAVNBVV95cUxNNXRXYTA1WjI2RXUwdHgxdldTVWI4ZkFfMmRIOFJCdkxkTGYwNmFXZUJDMzNTZFc0UkJkMElRZkY4VFZxcHo5QXNvdTIzTlFVT3BuRQ?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-14T21:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1c53496ed4fa"
   },
   {
    "title": "삼성전자 사장단 인사, 사업부장 겸직을 푼 자리와 남긴 자리",
@@ -1619,6 +2534,16 @@
    "summary": "키움증권은 14일 삼성전자에 대해 PC와 스마트폰 등 전방 수요 부진으로 범용 메모리 가격의 하락 전환 시점이 앞당겨지며 올해 4분기 실적이 기존 기대치를 밑돌 것이라고 밝혔다. 이에 실적 전망치 변경을 반영해 목표주가를 기존 29만원에서 27만원으로 하향 조정했으나, 투자의견 '매수(BUY)'와 업종 톱픽(Top Pick) 의견은 유지했다.",
    "brief": "키움증권은 14일 삼성전자에 대해 PC와 스마트폰 등 전방 수요 부진으로 범용 메모리 가격의 하락 전환 시점이 앞당겨지며 올해 4분기 실적이 기존 기대치를 밑돌 것이라고 밝혔다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "전영현 삼성전자 부회장, DS 성과급 놓고 노조 가처분 직면",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kY1djWmVuRzlZQTYyaktfMFNia0RTTGdmSktQMFIwQTRBMHFjd1AtWWNJRERfYWhvLVQwV2VKWG1EUDVNRFhldzZGcV9acXRhQ0FHQVRIaTNKMDdaLUV4cG9HUWMzV1nSAWtBVV95cUxObVg5MzVNX1g4Y0VseUM0cUw2cEN2OUNQRVdicmhnWjVxZDBUT0ZpTEhRNC1xZDVrY0ctTUZfbS1tbXY5b3h0YVhSMWJXZlBLbmxFbnU3dk5haUF1MVBFRVZNc0dub21qQTBzQQ?oc=5",
+   "source": "CEO저널",
+   "published": "2026-12-14T03:07:00Z",
+   "keywords": [
+    "삼성전자 노동조합"
+   ],
+   "id": "a7ff9800f6a2"
   },
   {
    "title": "삼성전자, 16일부터 전략회의…에이전틱 AI로 실적 반등 모색 : 네이버 블로그",
