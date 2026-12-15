@@ -2,26 +2,53 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "서울시립대·삼성전자, 낸드 전하 저장 원리 규명",
+   "link": "https://www.dongbuknews.com/news/articleView.html?idxno=7845",
+   "source": "서울동북신문",
+   "published": "2026-12-15T11:41:23Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ea14728b4db5",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성자산운용 'KODEX 주주환원고배당주' 삼성전자 신규 편입",
+   "link": "https://www.todaymild.com/news/articleView.html?idxno=42413",
+   "source": "마일드경제",
+   "published": "2026-12-15T11:18:30Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b04b6b9bf2ee",
+   "summary": "국내 상장 기업들의 실적 개선과 배당소득 분리과세, 자사주 매입·소각 등으로 인해 주주환원 정책에도 변화가 나타나고 있다.",
+   "brief": "국내 상장 기업들의 실적 개선과 배당소득 분리과세, 자사주 매입·소각 등으로 인해 주주환원 정책에도 변화가 나타나고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자, 스포츠 시청 경험도 AI로 차별화… 지원 종목 8개로 확대",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ISU1wNmFPOWl3N1BVZDcwWWg4UkVUbC14bm9NT09EbUs0X2FPeWxnS2t6U2ZIUE1vZVh2N3p3NFBWbzBUUTZFOXRBWElUNnRGMnh1VXo5dUtMSlA5NGdNVnMzTk41MjhFS25xRy1RdGw?oc=5",
+   "link": "https://www.biztribune.co.kr/news/articleView.html?idxno=364411",
    "source": "비즈트리뷴",
    "published": "2026-12-15T10:23:14Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "cf791040100d",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자가 스포츠 종목별 특성에 맞춰 화질과 음질을 최적화하는 AI 기능을 확대한다. 대화면 프리미엄 TV 시청 경험을 차별화하고 콘텐츠에 따른 맞춤형 기능을 강화해 소비자 공략에 나선다.",
+   "brief": "삼성전자가 스포츠 종목별 특성에 맞춰 화질과 음질을 최적화하는 AI 기능을 확대한다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성 준감위, 사업지원실과 첫 간담회...노조 문제와 주주환원 논의",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1peV9EZFE2N2ZJZVc5NFhTeVYxX2FnS3JIUERBeWFIajRYQzhLQkZSSmd2V1lSQmIzVzYxWXByajBXbWlIS0xGa3lwUS1mVFNEM1I0OUNUQjRyczBqM2c2blg1RnFuUQ?oc=5",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=66890",
    "source": "디일렉",
    "published": "2026-12-15T10:15:20Z",
    "keywords": [
     "삼성전자 노동조합"
    ],
    "id": "d9ea403920b1",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, CES 앞서 AI TV 공개",
@@ -71,7 +98,7 @@
     "삼성전자"
    ],
    "id": "5263ef0b5f44",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 DS부문, AI 스마트안경 보안 기준 마련 착수…\"보안앱 설치된 자사 제품만 반입\"",
@@ -246,6 +273,17 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성준감위원장 \"삼성전자 주주환원 문제 없어…노사 대화 추진\"",
+   "link": "https://www.iminju.net/news/articleView.html?idxno=174162",
+   "source": "민주신문",
+   "published": "2026-12-15T08:09:20Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "22a41d3dc63e",
+   "summaryTries": 1
+  },
+  {
    "title": "삼성전자, 평택 P5 '트리플팹'되나…용적률 상향 앞서 확보한 '용수'",
    "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315393",
    "source": "FETV",
@@ -409,7 +447,7 @@
     "삼성전자 노동조합"
    ],
    "id": "8545717091b9",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성 준감위원장 이찬희 삼성전자 사업지원실장 박학규와 첫 회동, \"노사의 실질적 대화 만들겠다\"",
@@ -608,6 +646,19 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성전자, 모덱서스 인수로 DX 부문도 AI 인프라 시장과 연동…DS와 격차 좁히고 스킨십 늘린다",
+   "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33927",
+   "source": "필드뉴스",
+   "published": "2026-12-15T06:42:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ecd01a682749",
+   "summary": "삼성전자가 냉각·공조 설비업체 모덱서스 솔루션스를 인수하면서 DX(완제품) 부문의 실적 악화와 사내 갈등을 해소할 돌파구를 마련했다.",
+   "brief": "삼성전자가 냉각·공조 설비업체 모덱서스 솔루션스를 인수하면서 DX(완제품) 부문의 실적 악화와 사내 갈등을 해소할 돌파구를 마련했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "이찬희 삼성 준감위원장 노조와 대화 추진, 삼성전자 노노갈등 속 소통 창구 넓힌다",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpdFFLR01rTFVxQWc1cVBSMVhmaDhMUFBOQWdHaDJReWRNcWNHWUFTb2QwV2RiVkJlZUJfcDI1ZFRleTh5UUZ1SWdRWDZxUU85MjZfM1hjTy00RXJ1YVYwS2hILVdkb2VlOHU2bE4wZWdESXc?oc=5",
    "source": "비즈니스포스트",
@@ -617,7 +668,7 @@
     "삼성전자"
    ],
    "id": "29618446fd4e",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "연말 초대형 M&A 성과에 삼성전자·SK하이닉스 '눈길'",
@@ -667,7 +718,7 @@
     "삼성전자 노동조합"
    ],
    "id": "1f5dc686c827",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성 이찬희·박학규 첫 대면 의제는 '노사'…\"노조와 임기 내 실질 대화\"",
@@ -678,7 +729,7 @@
     "삼성전자 노동조합"
    ],
    "id": "d005bfafe5dd",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성운용, 'KODEX 주주환원고배당주'에 삼성전자 편입",
@@ -689,7 +740,7 @@
     "삼성전자"
    ],
    "id": "472e2abc1850",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성 준감위·사업지원실 첫 간담회 “노조 현·75조 주주환원 논의”",
@@ -713,7 +764,7 @@
     "삼성전자"
    ],
    "id": "3cdb24d6b656",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[현장] 이찬희 삼성 준감위원장, 올해 마지막 도어스태핑…\"임기 내 노조와 실질적 대화 나설 것\"",
@@ -724,7 +775,7 @@
     "삼성전자 노동조합"
    ],
    "id": "38c5741a94dc",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 내년 AI TV 스포츠모드종목 8개로 확대",
@@ -735,7 +786,7 @@
     "삼성전자"
    ],
    "id": "8c0613649c4d",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 2027년형 AI TV 스포츠 기능 확대···축구서 8개 종목으로",
@@ -764,6 +815,19 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성전자, CES 2027서 최대용량 ‘비스포크 AI 키친핏 냉장고’ 공개",
+   "link": "http://www.senews.kr/43901",
+   "source": "사회적경제뉴스",
+   "published": "2026-12-15T05:54:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a26f3752c5a9",
+   "summary": "삼성전자가 단열 기술 혁신을 통해 국내 키친핏 냉장고 최대 용량을 구현한 2027년형 ‘비스포크 AI 키친핏 냉장고’ 신제품을 공개한다.",
+   "brief": "삼성전자가 단열 기술 혁신을 통해 국내 키친핏 냉장고 최대 용량을 구현한 2027년형 ‘비스포크 AI 키친핏 냉장고’ 신제품을 공개한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "내 진료기록을 건강관리 앱으로…카카오헬스케어 이어 삼성전자도 가세",
    "link": "https://www.medigatenews.com/news/1505966132",
    "source": "MEDI:GATE NEWS",
@@ -778,74 +842,95 @@
   },
   {
    "title": "삼성운용, KODEX 주주환원고배당주 삼성전자 편입",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jVTZqNlRkSVFxVXlqSHp5c19FY2dMTHBlUU9iVHh3aGx0Y2V6UHFFLWRMMmhRcVA0bW1wenIyanJEY1ppd1EteEQtWS1zOVQ2aVRLOEpIUGJoVHZvQ0RLYTdHTjRqdEZ0WWttaXgxQlg2eWs?oc=5",
+   "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821986",
    "source": "오늘경제",
    "published": "2026-12-15T05:47:01Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "4c846fd74001",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "국내 상장 기업들의 실적 개선과 배당소득 분리과세, 자사주 매입ㆍ소각 등으로 인해 주주환원 정책에도 변화가 나타나고 있다.",
+   "brief": "국내 상장 기업들의 실적 개선과 배당소득 분리과세, 자사주 매입ㆍ소각 등으로 인해 주주환원 정책에도 변화가 나타나고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자 여성 엔지니어의 30년… ‘삼성에서 30년, 이제 팹 아웃’ 출간",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtTldTLVF4WV9jRnFOUTFQUHE5U1NVOGJPVnhmWUVFTWd0c2RCUV9LVFVXSlhSbFR6UE1oalhCSi1pUTloTFRyWlAySDRrUjNseFJreWwtaGZnbjNuWllTa1NR?oc=5",
+   "link": "https://www.giview.co.kr/news/article.html?no=193917",
    "source": "경인뷰",
    "published": "2026-12-15T05:40:22Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "49e6199dcb4f"
+   "id": "49e6199dcb4f",
+   "summary": "출판사 렛츠북이 삼성전자에서 30년 넘게 반도체 공정 개발 엔지니어로 근무한 이선정 저자의 에세이 ‘삼성에서 30년, 이제 팹 아웃’을 출간했다. 화학을 전공하고 1995년 삼성전자에 입사한 저자는 반도체연구소와 파운드리 사업부에서 근무하며 대한민국 반도체 산업의 성장과 변화의 시간을 함께했다.",
+   "brief": "출판사 렛츠북이 삼성전자에서 30년 넘게 반도체 공정 개발 엔지니어로 근무한 이선정 저자의 에세이 ‘삼성에서 30년, 이제 팹 아웃’을 출간했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "“폰 내려놓고 BTS에 집중하세요”…제일기획·삼성전자 역발상 마케팅 흥행",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yNVpRSi00NFEwcG1lNUpIU0tXaC1TaGNMUk83U01FUDlWWWZGTjgtaDl5Vm54eEg5NGNqVElkNkdXQWx2dXNlMEJNZjB4WDN1NmYxd2Vn?oc=5",
+   "link": "https://www.mk.co.kr/news/business/12234622",
    "source": "매일경제",
    "published": "2026-12-15T05:36:59Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "8de74dd33166"
+   "id": "8de74dd33166",
+   "summary": "제일기획이 삼성전자와 함께 방탄소년단(BTS) 월드투어에서 진행 중인 공연 몰입 문화 프로그램 ‘풋 마이 폰 다운(Put My Phone Down)’이 화제를 모으고 있다.",
+   "brief": "제일기획이 삼성전자와 함께 방탄소년단(BTS) 월드투어에서 진행 중인 공연 몰입 문화 프로그램 ‘풋 마이 폰 다운(Put My Phone Down)’이 화제를 모으고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "구직자·직장인이 꼽은 올해의 기업…삼성전자 1위",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rZ2VScFNzY3c5YjNic1Z2XzFQYWVwdm16SjNKR0xiQ0t5NVhaWlRTbTJvYzVwVlpaMmgybTEtX01tSFdSRnNpWDRMN29jcUlSRjMyYy1OMGxrcW05YXJoUWdfNnZQa0I1YTJiWmxlQVfSAXRBVV95cUxPQ0ZZM19YaUg1aVg5WDdUQ1pBVXR2VDVpck1ybUpyQTBOVTAtaWRoaG9wTUp0UHlkbElqbFliRHFPSjMzLWpsak1DSl8wT1VxTmFWTFVPbzB4ZmdhZmJObnFZbmpCTENLOWdOcVM2T3UxWjBORA?oc=5",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003359",
    "source": "IT조선",
    "published": "2026-12-15T05:35:56Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "4b14fea147cf"
+   "id": "4b14fea147cf",
+   "summary": "구직자와 직장인이 꼽은 올해의 기업에서 삼성전자와 SK하이닉스가 나란히 1·2위에 올랐다. 삼성전자는 최근 5년간 처음으로 1위를 차지했다.",
+   "brief": "구직자와 직장인이 꼽은 올해의 기업에서 삼성전자와 SK하이닉스가 나란히 1·2위에 올랐다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 장중 시총 1000조원 붕괴…SK하이닉스도 4%대 급락",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WcE14Xzg0Z0N3V2dLRl9SMEdwaVdZTXlLVUtWdGM0ZE5Kd3VFbFExN3FRaFRRY19LLVlJRi1hNk9xWjhwem1aa1ZPSV9OVTNhQVdtY0ttT2lkTjY5MFRCN9IBeEFVX3lxTE5BU19kcHo3TVF6d0NoWkRRdDM0dE9DZTdQSFVQUlpOQjlIWjlDUXk0VTFIV0ROclZsSGZ1cm82WWNHTWZYZ2V6VHZuVHJvQzl6dkFuTGVTOWNfNjFSbkswQXA5eml0V04yWFpEd1ZvVEFiekNWdzF0cA?oc=5",
+   "link": "https://www.newsis.com/view/NISX20261215_0003909762",
    "source": "뉴시스",
    "published": "2026-12-15T05:33:47Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "fde4a0a77955"
+   "id": "fde4a0a77955",
+   "summary": "[서울=뉴시스]송혜리 기자 = 삼성전자의 시가총액이 15일 장중 1000조원 아래로 떨어졌다. 인공지능(AI) 투자 지속 가능성에 대한 우려로 간밤 미국 반도체주가 일제히 하락하면서 국내 반도체 대형주의 투자심리도 위축된 것으로 풀이된다.",
+   "brief": "[서울=뉴시스]송혜리 기자 = 삼성전자의 시가총액이 15일 장중 1000조원 아래로 떨어졌다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 내년 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGVTBkNTNrN2dlMk54RFRzeXYwNF94emJKV1V5RDd1OUJsbWJNVVF2cGZlSUEwdVJIMUx2UE5INjB1RldlV01NR1h6WGNLZw?oc=5",
+   "link": "https://www.etnews.com/20261215000275",
    "source": "전자신문",
    "published": "2026-12-15T05:33:09Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "3e8c5b8b9c69"
+   "id": "3e8c5b8b9c69",
+   "summary": "삼성전자가 이르면 내년 첫 슬라이더블 스마트폰을 선보인다. 기기 내부에 말려 있는 디스플레이를 밀어내 화면 크기를 늘리는 방식이다.",
+   "brief": "삼성전자가 이르면 내년 첫 슬라이더블 스마트폰을 선보인다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "이찬희 삼성전자 준감위원장 피케팅 옆 답변",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zNC1INmRGcW9SbGdBVnROQ1ZPQVRQNmZnUkRUTHNCZDR2ZUtxV3U0X25hUkgyb1pqaVoyR1NjUnBZVWtoUzFyTmZaOWFzWWdLS1hJVmM4S3ItdmRqVUpUTNIBYEFVX3lxTE4zNC1INmRGcW9SbGdBVnROQ1ZPQVRQNmZnUkRUTHNCZDR2ZUtxV3U0X25hUkgyb1pqaVoyR1NjUnBZVWtoUzFyTmZaOWFzWWdLS1hJVmM4S3ItdmRqVUpUTA?oc=5",
+   "link": "https://www.yna.co.kr/amp/view/PYH20261215135600013",
    "source": "연합뉴스",
    "published": "2026-12-15T05:26:52Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "ce9d8be38f2f"
+   "id": "ce9d8be38f2f",
+   "summary": "이찬희 삼성 준법감시위원회 위원장이 15일 서울 서초구 삼성생명 사옥에서 도어스테핑을 하고 있다.",
+   "brief": "이찬희 삼성 준법감시위원회 위원장이 15일 서울 서초구 삼성생명 사옥에서 도어스테핑을 하고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자노동조합 피켓팅 앞에서 질의응답 갖는 이찬희 위원장",
@@ -855,17 +940,21 @@
    "keywords": [
     "삼성전자 노동조합"
    ],
-   "id": "3e1ae98b95b7"
+   "id": "3e1ae98b95b7",
+   "summaryTries": 1
   },
   {
    "title": "교섭 참여 요구 피켓 든 삼성전자 동행 노조",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42dGYza3NTdWR5eno4NFhCam9lNGJwcTA0eXU4ZTRjQ0taTmg0UUd3aXJWZl9ueGxzVS04WmZmSEpybk9yb000ampQSEhiTlR4ZmpoYzlvLVlZLVRxVEY5Ng?oc=5",
+   "link": "https://www.newsis.com/view/NISI20261215_0021569009",
    "source": "뉴시스",
    "published": "2026-12-15T05:25:50Z",
    "keywords": [
     "삼성전자 노동조합"
    ],
-   "id": "a4265d3a4708"
+   "id": "a4265d3a4708",
+   "summary": "이찬희 삼성 준법감시위원장이 15일 서울 서초구 삼성생명 서초사옥에서 열린 삼성 준법감시위원회 정기 회의에 참석하며 취재진의 질문에 답변하고 있다. 이 위원장 옆으로 삼성전자노동조합 동행 손용호 위원장을 비롯한 조합원들이 가전과 스마트폰 등을 담당하는 DX 부문의 교섭 참여를 요구하는 피켓을 들고 있다.",
+   "brief": "이찬희 삼성 준법감시위원장이 15일 서울 서초구 삼성생명 서초사옥에서 열린 삼성 준법감시위원회 정기 회의에 참석하며 취재진의 질문에 답변하고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성자산운용, KODEX 주주환원고배당주 ETF에 삼성전자 편입",
@@ -875,37 +964,45 @@
    "keywords": [
     "삼성전자"
    ],
-   "id": "e269440aab20"
+   "id": "e269440aab20",
+   "summaryTries": 1
   },
   {
    "title": "외국인 파상 공세...삼성전자, 장중 시총 1000조 밑으로",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nMGdmdWlFNnQ0ajRhWHdBWkp6aUZfSU5wQWNsQVVVN0pmZzl0ZWRXZnFRVm95dTVUSUhJdjlhTVdXR1RvbHA1eUpkMmZJcElwdzNTNmMxVGFTZw?oc=5",
+   "link": "https://www.fnnews.com/news/202612151405540170",
    "source": "파이낸셜뉴스",
    "published": "2026-12-15T05:19:24Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "dcdc785609ab"
+   "id": "dcdc785609ab",
+   "summary": "[파이낸셜뉴스] 삼성전자 보통주 시가총액이 15일 12거래일 만에 장중 1000조원 아래로 내려갔다. 이날 오후 2시9분 유가증권시장에서 삼성전자는 전 거래일보다 4800원(2.74%) 내린 17만700원에 거래됐다.",
+   "brief": "[파이낸셜뉴스] 삼성전자 보통주 시가총액이 15일 12거래일 만에 장중 1000조원 아래로 내려갔다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자보다 올리브영이 낫다고?…1년 만에 확 뒤집혔다",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lczJGbmgzQ3QwSURNd09IRU9yT0RyYzVlT21MZUg5U3ZiaFJzQzBBZEVfS0xkbjRfX0I2NU5XM1dKelUyNUZtdDBxTTNJdnhSMHhMVzVFNTZtZw?oc=5",
+   "link": "https://www.hankyung.com/article/202612151032g",
    "source": "한국경제",
    "published": "2026-12-15T05:15:22Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "3ab2ca101962"
+   "id": "3ab2ca101962",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자 시총 1000조 깨졌다…코스피 장중 4900선 붕괴 [마켓시그널]",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xVjJmT3JoWEVrUkNTSWowVWhvcDJJZGRrU2lMbW1PY2lLeDJMZGhVZFFqcXBHaFNjOGpJcnIyYWlpMlkwbExmbEpvRlhlanJoaHfSAVNBVV95cUxNYzRBaTYzMTJXa2ltZWU2dHZNN0wwcTZ0T0JCSHYyWWJyUl9NZ2xpbThkQ0xpV0VULVMwTktHTUxoNkpOc0RSVmlwZmhSSm1PaGM1dw?oc=5",
+   "link": "https://www.sedaily.com/article/20126871",
    "source": "서울경제",
    "published": "2026-12-15T05:13:32Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "ee454ce5ca18"
+   "id": "ee454ce5ca18",
+   "summary": "코스피 지수가 장중 4%대 하락하면서 삼성전자 시가총액이 1000조 원 아래로 내려왔다. 15일 한국거래소에 따르면 코스피는 이날 오후 1시 56분 전 거래일 대비 212.44포인트(4.14%) 하락한 4918.80에 거래되고 있다.",
+   "brief": "코스피 지수가 장중 4%대 하락하면서 삼성전자 시가총액이 1000조 원 아래로 내려왔다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자노동조합 피켓팅 속 질문에 답하는 이찬희 위원장",
@@ -915,77 +1012,104 @@
    "keywords": [
     "삼성전자 노동조합"
    ],
-   "id": "083a129533a8"
+   "id": "083a129533a8",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 화성사업장 노동자 만성골수성 백혈병 산재 인정",
+   "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252134",
+   "source": "안전신문",
+   "published": "2026-12-15T05:02:28Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2257479a1abc",
+   "summaryTries": 1
   },
   {
    "title": "직원들 성과급인데 주주가 왜?…삼성전자 결국 '법원행'",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jd1g1My1qMlBNVWpBWXRLODdCQzhYTkpNcUd5NXJCYm1xRUhXZWkzQ2loc1owaU5wd3JJbHpJdTh4bEtsWktUZVA3eXltb2lZOWl4dDQxQVpnQQ?oc=5",
+   "link": "https://www.hankyung.com/article/202612150506g",
    "source": "한국경제",
    "published": "2026-12-15T04:58:29Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "31d8d57d15bb"
+   "id": "31d8d57d15bb",
+   "summaryTries": 1
   },
   {
    "title": "[기획] ① 美 특허 수익화 기업, 삼성전자 갤럭시 겨냥",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DWklsMU55LWtzU05XejRadnY5QmQ0c1NfbkFKOHE2RklXb0duazJZVS1uRk5zTDZLSWo2aTgtbHQ2LVhXM2w2anRzRTQybG9mbXJjQXg5QlcyMVNmdUpockN6VjktT1JxSENUNTZ3?oc=5",
+   "link": "https://www.safemoney.co.kr/news/articleView.html?idxno=31782",
    "source": "세이프머니",
    "published": "2026-12-15T04:57:02Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "8254dfb73b0a"
+   "id": "8254dfb73b0a",
+   "summary": "국내 기업들이 글로벌 시장에서 기술 경쟁력을 높이고 사업 영역을 확대하면서 해외 특허분쟁이 이어지고 있다. 경쟁기업뿐 아니라 외부 특허를 인수해 수익을 창출하는 특허관리기업의 권리 행사도 국내 기업의 경영 부담으로 작용하고 있다.",
+   "brief": "국내 기업들이 글로벌 시장에서 기술 경쟁력을 높이고 사업 영역을 확대하면서 해외 특허분쟁이 이어지고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 시총 1000조 붕괴…SK하이닉스도 5%대 급락",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fM3lfdi1lSi1UbENabllqQmhCZmVHVkE0cjY2Wk5LX3RDWG9XcUwzMTYwMkUxVWRyel83aHE0TzFheHMyVzdFdk52aFJOVXN2Y0tydg?oc=5",
+   "link": "https://www.etoday.co.kr/news/view/2661084",
    "source": "이투데이",
    "published": "2026-12-15T04:47:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "3211231c8ce1"
+   "id": "3211231c8ce1",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, 2027년형 AI TV에 스포츠 모드 확대…8개 종목 지원",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tU3B5RzBYdGdpVXBzVzJ6dlBCUzc4MWVOUUNqdUxOc1BDck5oenBEalJjUDFBZktZSkR2aVRzaC1TcFU5ZzRLU1Z5WjhQWGp3cUgxY21id0JVd3h4S1hwam5SUW15MlpL?oc=5",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734582",
    "source": "www.ebn.co.kr",
    "published": "2026-12-15T04:43:11Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "2a1465a7deac"
+   "id": "2a1465a7deac",
+   "summary": "삼성전자가 스포츠 종목별 특성에 맞춰 화질과 음질을 최적화한 2027년형 인공지능(AI) TV를 선보인다. 기존 축구에 한정됐던 AI 기반 중계 최적화 기술을 다양한 스포츠 종목으로 확대해 프리미엄 TV 시장에서 차별화에 나선다.",
+   "brief": "삼성전자가 스포츠 종목별 특성에 맞춰 화질과 음질을 최적화한 2027년형 인공지능(AI) TV를 선보인다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 2027년형 TV에 `AI 스포츠 모드` 확대 적용…지원 종목 8개",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43SGhCQTZnT0pwMUpUT1RtekpWYVFGaWFnTWNlYzV6RWF0eG9uOTFfa3JMbGpiazlXXzZLc1ZDRDJ3em95SnZyejJWaG1PLU9YRVlvbkdYUUx4QmVVQUk1c0N2dGw?oc=5",
+   "link": "https://www.ddaily.co.kr/page/view/2026121509210466522",
    "source": "디지털데일리",
    "published": "2026-12-15T04:37:57Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "e6b05904f915"
+   "id": "e6b05904f915",
+   "summary": "삼성전자가 2027년형 AI TV 라인업에 'AI 스포츠 모드(AI Sports Mode)'를 확대 적용한다.",
+   "brief": "삼성전자가 2027년형 AI TV 라인업에 'AI 스포츠 모드(AI Sports Mode)'를 확대 적용한다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "지금은 사지 마세요…삼성전자·SK하이닉스, 내년 상반기 전망 나왔다",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQ1NoNzFsa2VlZ1lEdkRPTEJDNktJeVRkaS1IM2VGN0otdE1wNmdtekJ6c2tweW16c2M3cTN5UXcySzNSNW9ybktRbUhiTUU0ZE5iWHhB?oc=5",
+   "link": "https://www.wikitree.co.kr/articles/1183373",
    "source": "위키트리",
    "published": "2026-12-15T04:37:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "6a04e03789eb"
+   "id": "6a04e03789eb",
+   "summary": "내년 상반기 삼성전자와 SK하이닉스의 실적 증가세가 둔화하면서 반도체 주가의 변동성이 커질 수 있다는 전문가 전망이 나왔다. 인공지능(AI) 산업의 성장세는 이어지겠지만, 그동안 증시 상승을 이끌었던 반도체 대형주보다는 비반도체 업종과 개별 종목을 중심으로 순환매가 나타날 가능성이 있다는 분석이다.",
+   "brief": "내년 상반기 삼성전자와 SK하이닉스의 실적 증가세가 둔화하면서 반도체 주가의 변동성이 커질 수 있다는 전문가 전망이 나왔다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 2027년형 AI TV로 스포츠 시청 경험 강화",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15RXNQWDJOOVY3cm13T29Cb3hMTXo3eDQ5cmE3Tk55VlBuVzBJUmJtRlIwNVZqVFc3ZXBWVHNIa2Y5dWlMOElSckxtLUlQaW1YelZFcFo5MnpiTzgxZTFWM3JsSDhwTGZlRGd3VGRR?oc=5",
+   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750766",
    "source": "폴리뉴스 Polinews",
    "published": "2026-12-15T04:36:40Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "d187a3aebfd8"
+   "id": "d187a3aebfd8",
+   "summaryTries": 1
   },
   {
    "title": "코스피, 4%대 하락에 5000선 아래로...삼성전자 3%, SK하이닉스 5.5% 급락",
@@ -1002,13 +1126,16 @@
   },
   {
    "title": "코스피, 4%대 하락에 5000선 아래로...삼성전자 3%, SK하이닉스 6% 급락",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZExvdDZZaVRIR1FjSm9TVU0wdzU0M2NmWXFjQkZlRTdtdXJGR1pib3B4ZDBfa001SS15YTNCaGxoWjhBS0RqWXVzbFBXR1UwdXlnOFlUdGdiLVRZbDh1VTZ5SXZ5SklwN3hOcXZxeDRwSkJRQ2hKdkpXU1dBR3hYczVqdF9xZmtF0gGcAUFVX3lxTE5Ja2wxbHFQMjRPMlVHMmU1TWlLYUF2OXVqeDU4WEdiVjFJYkZib0pDNFdoYWlYRGNqY2dCTUthOWpubUpaNTZlTTNpZUd4bE03cERNdDZiN1oteC1faWMyOGU5VzVsYTUyd25UZWg1bngyeVYzYUdkdWt3N0NMZjlna19xdmo1aTZCNUVRZGVnVkk3MXhxNlUwT0lvYQ?oc=5",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/15/GIZGGNJYG5RDANZUGQ3DMMBUGI/",
    "source": "Chosunbiz",
    "published": "2026-12-15T04:26:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "2800236a19bc"
+   "id": "2800236a19bc",
+   "summary": "15일 한국거래소에 따르면, 이날 코스피는 2.36% 내린 5010.04에 거래를 마쳤다. 이날 코스피는 0.51% 내린 5105.12에 거래를 시작했다.",
+   "brief": "15일 한국거래소에 따르면, 이날 코스피는 2.36% 내린 5010.04에 거래를 마쳤다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[속보]\"개미 다죽겠네\"…삼성전자 시총 장중 1천조원 붕괴, SK하이닉스도 6%대 급락",
@@ -1019,7 +1146,7 @@
     "삼성전자"
    ],
    "id": "1563aef04cdf",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "\"개미 다죽겠네\"…삼성전자 시총 장중 1천조원 붕괴, SK하이닉스도 6%대 급락",
@@ -1162,6 +1289,16 @@
    "summary": "삼성자산운용은 KODEX 주주환원고배당주 ETF가 12월 정기 변경을 통해 삼성전자를 신규 편입했다고 15일 밝혔다. 삼성전자는 지난 3분기에 주당 4601원, 약 30조원 규모의 현금배당을 결정했다.",
    "brief": "삼성자산운용은 KODEX 주주환원고배당주 ETF가 12월 정기 변경을 통해 삼성전자를 신규 편입했다고 15일 밝혔다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 반도체 훈풍에 평택 P5 투자 속도…국내 소부장 수혜 폭은",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtcHRqWXRpbVFZYjlBUV9TTEFJcUViaWl0N2Uyb21GbzVNVEJPdHJqNk95TUo4aW4wOEZEeThMZlpOSWZ4Y0E?oc=5",
+   "source": "Daum",
+   "published": "2026-12-15T02:32:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4fe2a46d2c57"
   },
   {
    "title": "[단독] 삼성전자, 日맥셀 안방서 '특허무효'　반격…내달 첫 심리",
