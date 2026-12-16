@@ -2,6 +2,19 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "\"교통비·식비·병원비 공짜\"…삼성전자 20대 직장인, 하루 지출 '2100원'?",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04952806645679176&mediaCodeNo=257",
+   "source": "이데일리",
+   "published": "2026-12-16T12:49:49Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c8d1841c796b",
+   "summary": "삼성전자에 다니는 20대 여성 직원이 공개한 하루 지출 내역이 화제를 모으고 있다. 이 직장인은 출퇴근 교통비, 식비, 의료비 등을 회사 복지로 해결해 하루 동안 2100원을 지출했다.",
+   "brief": "삼성전자에 다니는 20대 여성 직원이 공개한 하루 지출 내역이 화제를 모으고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자, 日 6000만 가입자망 'AI 오픈랜'으로 싹 바꾼다",
    "link": "https://www.creditnews.kr/news/articleView.html?idxno=33880",
    "source": "한국신용신문",
@@ -23,18 +36,21 @@
     "삼성전자"
    ],
    "id": "891ea2c51b78",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 영상·카메라 기술 혁신으로 IEEE 펠로우 2명 배출",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aQmhPaVdaZjV4VmEzMWd3OXUzTk5XNW9jbGJ2OTNBU2ZFQk1ud1hjZU96TXR0Um1yUFlRZnpDSXkxV2VEejZwSGZVQXd5NE5UTE9kR3lnQlQ3bnRQZ3BJdHNVX3FmVzhk?oc=5",
+   "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315509",
    "source": "www.fetv.co.kr",
    "published": "2026-12-16T12:09:37Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "46578cfcfdd3",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자가 국제전기전자공학회(IEEE)의 최고 등급 회원인 석학회원(펠로우)을 2명 배출했다. 삼성전자는 16일 최광표 삼성리서치 기술표준연구팀 마스터와 이석준 삼성리서치아메리카(SRA) 모바일 프로세서 이노베이션(MPI)팀 연구원이 최근 발표된 2027년 신임 IEEE 펠로우 명단에 올랐다고 밝혔다.",
+   "brief": "삼성전자가 국제전기전자공학회(IEEE)의 최고 등급 회원인 석학회원(펠로우)을 2명 배출했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, DX부문 임원 전원 연봉 동결…2027년 흑자 전환 총력",
@@ -578,14 +594,17 @@
   },
   {
    "title": "삼성전자, 美 메리티지 홈즈에 가전 8종 독점 공급",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQazhLekd0TUV3ZkloQ0gyRjRObV9GZmdHcjNyUlltbE9KMGpHZm1GbEdqVEVXaFpMRnI4OURNTzFYLU8xbW9KeVk2X3VKYV9pZmQySzlBQTNJdi1MNGtLNFZ1YXBiZXJxSkZqRdIBcEFVX3lxTE56OFMzYTllM3FVcFVZdVhzUlFVTUhjNjEwVVQ3QzVGYUg2R282SmZaOEZEVENOWTVCOE1aSXRTblpncVBiWWd2UTUzQm1wUV9SaFh2MjhKUXh2bEdEWmNYakRDZm1JNl9iV3pXRERuWkk?oc=5",
+   "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211320",
    "source": "데이터솜",
    "published": "2026-12-16T07:12:51Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "0c16217d7c97",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자가 미국 주택 건설사 메리티지 홈즈와 가전제품 독점 공급 계약을 맺었다. 16일 회사에 따르면 납품 품목은 냉장고, 세탁기, 건조기, 레인지, 전자레인지, 쿡탑, 빌트인 오븐, 식기세척기다.",
+   "brief": "삼성전자가 미국 주택 건설사 메리티지 홈즈와 가전제품 독점 공급 계약을 맺었다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자 DX부문 임원 전원 내년 연봉 동결…“실적 부진 책임 통감”",
@@ -856,7 +875,7 @@
     "삼성전자 노동조합"
    ],
    "id": "02df8b7ec486",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "애리조나로는 부족했나…TSMC, 삼성전자 있는 텍사스까지 진출",
