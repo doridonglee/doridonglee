@@ -2,6 +2,45 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "\"삼성전자, 美텍사스 반도체 팹 투자 50조→최대 180조원 확대\"",
+   "link": "https://zdnet.co.kr/view/?no=20261217022111",
+   "source": "지디넷코리아",
+   "published": "2026-12-16T17:21:26Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4138c49a00db",
+   "summary": "삼성전자가 미국 텍사스주 테일러 반도체 팹 투자 규모를 기존 370억 달러(약 50조원)에서 최대 1330억 달러(약 180조원)로 늘린다.  삼성전자는 테일러에 첨단 반도체 팹 3곳을 추가 건설하고, 고대역폭메모리(HBM)용 베이스다이를 만들 예정이다.",
+   "brief": "삼성전자가 미국 텍사스주 테일러 반도체 팹 투자 규모를 기존 370억 달러(약 50조원)에서 최대 1330억 달러(약 180조원)로 늘린다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 美 텍사스 반도체 투자 1330억 달러로 확대",
+   "link": "https://www.newspim.com/news/view/20261217000029",
+   "source": "뉴스핌",
+   "published": "2026-12-16T16:56:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a2de05429b30",
+   "summary": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. 삼성전자는 15일 미국 텍사스주 반도체 투자 규모를 최대 1330억 달러로 확대했다.",
+   "brief": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 美 텍사스에 960억달러 추가 투자…총 1천330억달러",
+   "link": "https://kbthink.com/news-list/view.html?newsId=20261217013749080",
+   "source": "KB Think",
+   "published": "2026-12-16T16:37:48Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1b2634b608db",
+   "summary": "이재헌 특파원 = 삼성전자[005930]가 미국 내 반도체 생산설비 투자 규모를 총 1천330억달러로 대폭 확대한다. 16일(현지시간) 미국 상무부는 삼성전자가 기존 370억달러 이상의 대미 투자 약정에 960억달러를 추가로 투입해 총투자액을 1천330억달러로 늘린다고 발표했다.",
+   "brief": "이재헌 특파원 = 삼성전자[005930]가 미국 내 반도체 생산설비 투자 규모를 총 1천330억달러로 대폭 확대한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "中, 삼성전자 출신 韓 기술자에 징역 8년 선고… ‘반간첩법 위반’ 혐의",
    "link": "https://biz.chosun.com/international/international_economy/2026/12/17/5QMLCO6O7RAB5NX2IEWY3SOQ3U/?outputType=native",
    "source": "Chosunbiz",
@@ -23,7 +62,7 @@
     "삼성전자"
    ],
    "id": "959e38d8136e",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 美 텍사스 투자 1330억달러로 확대…공장 3곳 추가",
@@ -53,14 +92,14 @@
   },
   {
    "title": "'HBM 수주 올인' 삼성전자, 美 텍사스 반도체 투자 3.6배로 확대",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CN2JoT3JlOVdkRUcyQUJKbmVvbF9XYVpmd2lkbEdmWGJEQXJlWFNsTnBjMThONElIR3RvNHY3eWxHRXBBU0kycU9ndnNmQXdqZmFlejlkMUVHZw?oc=5",
+   "link": "https://www.hankyung.com/article/202612174959i",
    "source": "한국경제",
    "published": "2026-12-16T16:21:04Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "68812763cd8a",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 美 텍사스 투자 최대 180조원…공장 3곳 추가-CNBC",
@@ -147,7 +186,7 @@
     "삼성전자"
    ],
    "id": "0a1e39d6bae9",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "\"교통비·식비·병원비 공짜\"…삼성전자 20대 직장인, 하루 지출 '2100원'?",
