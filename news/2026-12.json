@@ -2,6 +2,85 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자, 미국 텍사스에 투자 180조원으로 3배 확대-공장 3곳 추가 건설",
+   "link": "https://www.foeconomy.co.kr/news/view.php?no=10219",
+   "source": "포커스온경제",
+   "published": "2026-12-16T21:35:20Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b7e4eaa47bcf",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 美 텍사스 투자 180조원으로 확대…공장 3곳 추가",
+   "link": "https://thetracker.co.kr/View.aspx?No=4362227",
+   "source": "더트래커",
+   "published": "2026-12-16T21:27:50Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3dfe487f394f",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 美 텍사스 투자 최대 1330억달러로 확대…HBM 베이스다이 생산",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0dkhIcWIyWmx1T0F4aTROOEx4YjVCaExablR3UFhfZnJHN292MGVQc29ZY1VXcFBpYnN0eldxc1h4cTVOWVJRZDE5a3VWaVBN?oc=5",
+   "source": "블루밍비트",
+   "published": "2026-12-16T21:24:41Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "67354823afa6",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 텍사스 반도체 공장 투자 규모 대폭 확대...최대 1330억달러 투자 반도체 칩 제조공장 3곳 더 건설",
+   "link": "https://www.beyondpost.co.kr/view.php?ud=2026121706082972452aaae0046f_30",
+   "source": "비욘드포스트",
+   "published": "2026-12-16T21:13:23Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "80017d804738",
+   "summaryTries": 1
+  },
+  {
+   "title": "연말 비수기에도 1380억 '통 큰 발주'…K-소부장, 삼성전자發 '훈풍'",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aLW1zRjRqYnhySVRsZlNVdU53bE1yQU5QNEx4UFhDaGhyT2JWcUl4NzNqZ3ZRWlBpTVF3R2ZQZUs3Yk1ub0JxX0luVG1IdUROSXZieTBuTVUzczlX?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-16T21:10:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e157ae4c919a",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 美텍사스 투자 180조원으로 투자 확대…공장 3곳 증설",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5Ul91akV6eTRPSE5ueFE3NmtPRWVLV3BfV0lETWhkLVh5T0ZFQW9wTlhrZTg1NDhhUGNIYUNJUEk2Nzl6bzRhNUtNVVdUUUh6dnF3b05mTlJZbjN1MUhqVTdyUQ?oc=5",
+   "source": "쿠키뉴스",
+   "published": "2026-12-16T21:08:49Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f04f0b45bfe7",
+   "summaryTries": 1
+  },
+  {
+   "title": "러트닉 美 상무, 삼성전자 지분 요구설 일축…\"FT, 즉각 철회·사과해야\"",
+   "link": "https://kbthink.com/news-list/view.html?newsId=20261217055811693",
+   "source": "KB Think",
+   "published": "2026-12-16T20:58:10Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6b7c218965ad",
+   "summary": "이재헌 특파원 = 하워드 러트닉 미국 상무장관이 한국 정부에 삼성전자[005930] 지분 15%를 요구했다는 영국 파이낸셜타임스(FT) 보도를 가짜뉴스로 규정하며 즉각적인 기사 철회와 사과를 요구했다.",
+   "brief": "이재헌 특파원 = 하워드 러트닉 미국 상무장관이 한국 정부에 삼성전자[005930] 지분 15%를 요구했다는 영국 파이낸셜타임스(FT) 보도를 가짜뉴스로 규정하며 즉각적인 기사 철회와 사과를 요구했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자, 美 텍사스에 첨단 팹 3곳 신설…투자 최대180조원으로 확대",
    "link": "https://www.asiae.co.kr/article/enterprise-CEO/2026121704504873120",
    "source": "아시아경제",
@@ -62,7 +141,7 @@
     "삼성전자"
    ],
    "id": "927e7982233d",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "자사주 매입 100조원 돌파했는데…삼성전자·SK하이닉스 빼면 13조원뿐",
@@ -110,7 +189,7 @@
     "삼성전자"
    ],
    "id": "c0b5907412e4",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 텍사스 투자 181조원으로 확대…공장 3곳 추가 건설",
