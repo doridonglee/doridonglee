@@ -2,6 +2,17 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자, CES 2027 앞서 북미 특화 주방가전 대거 공개",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FajlINmhUdy1ralBzdmpzTTFHQjJkRk9sM3RXUjBPWVNfcTZFMW5abXdrbm9lSjg2elVCdVZBZEw2ZVhRVGxySFVlVmljeUl4RHdneQ?oc=5",
+   "source": "더글로벌기빙뉴스",
+   "published": "2026-12-17T13:20:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "32ed39379865",
+   "summaryTries": 1
+  },
+  {
    "title": "[헬로스톡] 12/17 주목할 종목 : 디앤디파마텍·한미글로벌·NAVER·삼성전자",
    "link": "https://www.hellot.net/news/article.html?no=117258",
    "source": "헬로티",
@@ -10,6 +21,7 @@
     "삼성전자"
    ],
    "id": "4de61bd5fee6",
+   "redone": true,
    "summary": "17일 코스피는 전날 미국 대형 IT 기업의 메모리 반도체 대규모 공급계약 체결과 미국의 대중 반도체 수출 확대 기대감에 따른 미국 반도체주 급등 영향으로 상승 출발해, 장중 외국인의 10거래일 연속 매도세에 상승폭이 일부 축소됐으나 전기전자·보험 업종 중심 기관 매수세가 유입되며 5,153.66포인트로 전일 대비 113.97포인트(+2.26%) 올라 2일",
    "brief": "",
    "summaryBy": "lead"
@@ -161,6 +173,18 @@
    "summary": "16일(현지시간) 삼성전자가 미국 텍사스주에 추가로 짓겠다고 발표한 반도체 공장 3곳에서 생산될 대표 품목은 고대역폭메모리(HBM)의 '베이스다이'다. 첨단 패키징도 이뤄진다.",
    "brief": "16일(현지시간) 삼성전자가 미국 텍사스주에 추가로 짓겠다고 발표한 반도체 공장 3곳에서 생산될 대표 품목은 고대역폭메모리(HBM)의 '베이스다이'다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "\"회동 제안 누가 먼저 했나\"…삼성전자 양대 노조, 임단협 앞두고 '신경전'",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907182",
+   "source": "뉴스웍스",
+   "published": "2026-12-17T09:12:01Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "197f5bbaf06b",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자 DX, 오죽하면 임원 연봉까지 동결…“내년도 흑자전환, ‘산넘어 산’”",
@@ -636,6 +660,19 @@
    "summaryTries": 2
   },
   {
+   "title": "삼성전자·레인보우로보틱스 미공개정보 악용해 24억 챙긴 임직원 등 12명 무더기 기소",
+   "link": "https://www.bizjoongang.co.kr/news/articleView.html?idxno=55818",
+   "source": "비즈중앙",
+   "published": "2026-12-17T07:00:32Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bd7d9c77450e",
+   "summary": "[비즈중앙]삼성전자의 로봇 전문기업 레인보우로보틱스 인수 관련 미공개정보를 이용해 총 24억원 상당의 부당이득을 챙긴 양사 전·현직 임직원과 가족·지인 등 12명이 무더기로 재판에 넘겨졌다.",
+   "brief": "[비즈중앙]삼성전자의 로봇 전문기업 레인보우로보틱스 인수 관련 미공개정보를 이용해 총 24억원 상당의 부당이득을 챙긴 양사 전·현직 임직원과 가족·지인 등 12명이 무더기로 재판에 넘겨졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "TSMC·머스크에 美 안방 내줄라…삼성전자, 텍사스 투자 3배 확대",
    "link": "http://www.joseilbo.com/news/htmls/2026/12/20261217582072.html",
    "source": "조세일보",
@@ -720,7 +757,7 @@
     "삼성전자"
    ],
    "id": "77c5de1992f0",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 '레인보우로보틱스 인수' 정보로 24억 부당이득…12명 기소",
