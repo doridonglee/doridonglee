@@ -2,37 +2,128 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자, 한미정상회담 앞두고 미국에 130조 추가투자 발표",
+   "link": "https://www.newsfc.co.kr/news/articleView.html?idxno=83251",
+   "source": "금융소비자뉴스",
+   "published": "2026-12-17T03:23:05Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3144e96ee45b",
+   "summary": "삼성전자 미국법인은 16일(현지시간) 텍사스주 오스틴과 테일러 지역 투자 규모를 기존 370억달러에서 최대 1330억달러(약 181조원)로 늘리겠다고 밝혔다.",
+   "brief": "삼성전자 미국법인은 16일(현지시간) 텍사스주 오스틴과 테일러 지역 투자 규모를 기존 370억달러에서 최대 1330억달러(약 181조원)로 늘리겠다고 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "초고수들, 오전에 반도체 두고 엇갈린 선택…삼성전자 이틀째 사고, SK하이닉스 매도 전환",
+   "link": "https://www.hankyung.com/article/202612175889i",
+   "source": "한국경제",
+   "published": "2026-12-17T03:23:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1bb2c91be759",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 → CXMT로 이직…한국인 엔지니어, 중국서 징역형 [지금이뉴스]",
+   "link": "https://m.ytn.co.kr/news_view.php?key=202612171220016360&s_mcd=0545",
+   "source": "YTN",
+   "published": "2026-12-17T03:20:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a9dcc7ec8618",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 181조 투자에…美 ‘AI 반도체 자립’ 퍼즐 맞춰진다",
+   "link": "https://www.etoday.co.kr/news/view/2662146",
+   "source": "이투데이",
+   "published": "2026-12-17T03:17:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "aa87056d96e9",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 미국 텍사스 투자 최대 180조원으로 확대... 테일러에 공장 3곳 추가",
+   "link": "https://www.lawtv.kr/news/articleView.html?idxno=61747",
+   "source": "법률방송뉴스",
+   "published": "2026-12-17T02:59:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "458fb901cc3c",
+   "summary": "삼성전자가 미국 텍사스주에 투입할 반도체 투자금을 최대 1,330억달러(약 180조5,000억원)로 늘린다.",
+   "brief": "삼성전자가 미국 텍사스주에 투입할 반도체 투자금을 최대 1,330억달러(약 180조5,000억원)로 늘린다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 對美 반도체 투자 180조원으로 확대",
+   "link": "https://www.munhwa.com/article/11639438",
+   "source": "문화일보",
+   "published": "2026-12-17T02:59:26Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "54c98e2a02f7",
+   "summary": "삼성전자가 대미(對美) 반도체 투자 규모를 기존의 3.6배인 1330억 달러(약 180조 원)로 확대, 공장 3곳을 추가로 건설한다고 17일 발표했다. 세계 최대 인공지능(AI) 반도체 시장인 미국에서 대규모 생산 능력을 확보해 경쟁사인 대만 TSMC 독주에 제동을 걸고 통상 압박에도 대응하겠다는 의도로 해석된다.",
+   "brief": "삼성전자가 대미(對美) 반도체 투자 규모를 기존의 3.6배인 1330억 달러(약 180조 원)로 확대, 공장 3곳을 추가로 건설한다고 17일 발표했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 텍사스 투자 최대 181조원…테일러 공장 5곳으로 확대",
+   "link": "https://www.sisajournal.com/news/articleView.html?idxno=397864",
+   "source": "시사저널",
+   "published": "2026-12-17T02:57:26Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6cfa0847b603",
+   "summary": "삼성전자가 미국 텍사스주 반도체 투자 규모를 최대 181조원으로 확대하고 첨단 반도체 생산시설 3곳을 추가로 건설한다.",
+   "brief": "삼성전자가 미국 텍사스주 반도체 투자 규모를 최대 181조원으로 확대하고 첨단 반도체 생산시설 3곳을 추가로 건설한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "E8, 삼성전자 스마트빌딩 기술 개발 마무리…AI 운영 솔루션 확대",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kMXNaczNDaUJVU2F4dXNsbVMtbWNJZlQwRXhOT3J0WXFuUEdaRFpSa05OR3JfNzhmMnhjVFVRNTB2OTNmUEEtSGVXUzdzRkgy?oc=5",
+   "link": "https://www.topdaily.kr/articles/113517",
    "source": "톱데일리",
    "published": "2026-12-17T02:31:00Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "ff4dc4e7504c",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "이에이트(E8)가 삼성전자의 스마트빌딩 상용 제품에 적용할 디지털트윈 기술 개발을 마무리했다. 기존 스마트시티와 제조 분야에서 확보한 기술력을 건물 운영 및 에너지 관리 영역으로 확대한다는 구상이다.",
+   "brief": "이에이트(E8)가 삼성전자의 스마트빌딩 상용 제품에 적용할 디지털트윈 기술 개발을 마무리했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, CES 2027서 북미 특화 주방가전 공개",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XQnFWUTY1dmJsbG5QX19mNTJjeXZqc24yZm1qNFA1TGVmZlc1WEhCZVZmVjl4S1hQQzVyVVgtaC0yR0hncHFOU0I3ZjdodDdKQUUxZXhONFJMVXRoc2FKSUlxYldoUm9t?oc=5",
+   "link": "https://www.itdaily.kr/news/articleView.html?idxno=243747",
    "source": "아이티데일리",
    "published": "2026-12-17T02:28:05Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "928e0de29c8d",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[속보] \"삼성전자, 올해 주주환원 100조원 넘을 것\" (하나증권)",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxdGZBYzFxSE5jMWN6REhoVW9IS0Z4Um44R3ZNN09MbFppOXE0NU9mMHdBajBuY3JyekE2YUZUWWZOeEFZNFZzVWVMYU5SVk12U0QzQzU1V21JOFE4S0ducnd3?oc=5",
+   "link": "https://economist.co.kr/article/view/ecn202612170018",
    "source": "이코노미스트",
    "published": "2026-12-17T02:17:00Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "b20c5a593660",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "[이코노미스트 정지은 기자] 스마트폰과 PC 수요 둔화 우려에도 올해 100조원을 웃돌 것으로 추산되는 주주환원 여력이 단기 실적 전망 조정에 따른 주가 부담을 덜어낼 것이라는 증권가 분석이 나왔다. 17일 하나증권은 삼성전자의 올해 4분기 영업이익 전망치를 낮춰 잡았으나 투자의견 '매수'와 목표주가 40만원을 유지했다.",
+   "brief": "[이코노미스트 정지은 기자] 스마트폰과 PC 수요 둔화 우려에도 올해 100조원을 웃돌 것으로 추산되는 주주환원 여력이 단기 실적 전망 조정에 따른 주가 부담을 덜어낼 것이라는 증권가 분석이 나왔다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "E8, 삼성전자 '빌딩 IoT 디지털트윈' 개발 완료",
@@ -49,35 +140,46 @@
   },
   {
    "title": "초고수들, 반도체 두고 엇갈린 선택…삼성전자 이틀 연속 사고, SK하이닉스 팔아",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRUtoUlRPMzZwTWpkeDBtVzNQU1hFOTF1UGpxRkxnT0c3ekhqTmkwUHdfRDMwODZLaUNpTnQwRGhWdUkybGk2YXRDYmg2TUkya3lTQlkteUdNdw?oc=5",
+   "link": "https://www.hankyung.com/article/202612175889i",
    "source": "한국경제",
    "published": "2026-12-17T02:07:03Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "65a8c23b0226",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, CES 2027서 북미 특화 주방가전 공개",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPUmlyRDV1QVdDbEd2RFpzQmVkU3l4UXJTZjFua0MyY0tuTTRiUUh1dV9mS1hjMENGVWF0QTQ4VnYxdkZWUTFSczVlRGFpVjA3R0ZoTHBtbDVKNmxYaFFnV2J1VWMzX284bVJpcEllc2htejQt?oc=5",
+   "link": "https://www.globalnewsagency.kr/news/articleView.html?idxno=511673",
    "source": "글로벌뉴스통신GNA",
    "published": "2026-12-17T02:00:33Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "0d7878775703",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 美 반도체 투자 180조원으로 확대",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oNXdFbkRGNkd1WXRGTHNvcXNfMS01djVEdENmSlE5c25RdmlJejJVRHhka3pGV1JZM3lQNkpsVGFVRjJYUGxmWGdGR2Y5Szg4aVM3b0hkVWIzNV9yMFVRX2FiS1kzVGUyTGxIMktEd3fSAXRBVV95cUxQNVdPNElkbGtNdmgwczl1aTBYdkdMZGhoTnFxcmNQbzNPcHNWRlJ0UTBCSTM3dTZKSlhsUGhEMlRLSVM5TDRhZXpNNGg4SXQ5b2l5RGI1eTVPanp6ckVPX1daMHJzZGJQejhIUUFPZ21QcnV2Rw?oc=5",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003594",
    "source": "IT조선",
    "published": "2026-12-17T01:55:17Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "44d48045afa5",
+   "summaryTries": 2
+  },
+  {
+   "title": "삼성전자, CES 2027서 북미 특화 주방가전 공개…AI로 식재료 관리",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=121598",
+   "source": "비즈니스플러스",
+   "published": "2026-12-17T01:54:22Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "35380ea2d9db",
    "summaryTries": 1
   },
   {
@@ -89,7 +191,7 @@
     "삼성전자"
    ],
    "id": "4d2c2fe709c0",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "“삼성전자·하이닉스 등 투자 선택지 확대”…한국투자증권, ELW 236종목 신규 상장",
@@ -155,6 +257,17 @@
    "summary": "삼성전자가 미국 텍사스주 반도체 투자 규모를 최대 1330억달러(약 180조5475억원)로 확대한다. 기존 오스틴·테일러 지역 투자 계획에 더해 테일러에 반도체 생산공장(팹) 3곳을 추가로 건설해 첨단 반도체 생산 역량을 강화한다.",
    "brief": "삼성전자가 미국 텍사스주 반도체 투자 규모를 최대 1330억달러(약 180조5475억원)로 확대한다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CES 2027서 북미 맞춤형 주방가전 공개",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003584",
+   "source": "IT조선",
+   "published": "2026-12-17T01:37:13Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "214701e24998",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자 실적 전망 낮춘 하나증권…목표가 40만원 유지한 이유",
@@ -283,6 +396,19 @@
    ],
    "id": "35f5466ed15d",
    "summaryTries": 2
+  },
+  {
+   "title": "삼성전자, 2027년형 프렌치도어 냉장고·인덕션 쿡탑 신제품 공개",
+   "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108908",
+   "source": "우먼타임스",
+   "published": "2026-12-17T01:17:08Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b3ba09a6c9d5",
+   "summary": "삼성전자는 ‘CES 2027’에 앞서 미국 현지시간 내년 1월 4일 단독 전시관에서 ‘더 퍼스트룩(The First Look)’ 행사를 열어 북미 특화 주방가전 라인업을 선보인다고 17일 밝혔다.",
+   "brief": "삼성전자는 ‘CES 2027’에 앞서 미국 현지시간 내년 1월 4일 단독 전시관에서 ‘더 퍼스트룩(The First Look)’ 행사를 열어 북미 특화 주방가전 라인업을 선보인다고 17일 밝혔다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[미리보는 CES2027]② “공장이 시험대”…삼성전자, 휴머노이드 승부수",
@@ -576,7 +702,7 @@
     "삼성전자"
    ],
    "id": "a456d30eed27",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 3%·SK하이닉스 4%대 강세…美 반도체 훈풍에 동반 반등",
@@ -818,6 +944,19 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성전자 '최대 130조원' 승부수...美 반도체 공장에 추가 투자",
+   "link": "https://economist.co.kr/article/view/ecn202612170003",
+   "source": "이코노미스트",
+   "published": "2026-12-17T00:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "972ff7ec6987",
+   "summary": "[이코노미스트 정지은 기자] 삼성전자가 미국 텍사스주에 구축 중인 반도체 생산 거점을 180조원대 초대형 기지로 키운다. 당초 370억달러 수준이던 오스틴·테일러 합산 투자 계획을 최대 1330억달러(약 180조5475억원)까지 올리고, 현지 생산 라인도 대거 확충한다.",
+   "brief": "[이코노미스트 정지은 기자] 삼성전자가 미국 텍사스주에 구축 중인 반도체 생산 거점을 180조원대 초대형 기지로 키운다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "[1보]삼성전자, 美 반도체에 최대 181조원 투자…2나노 생산기반 확대",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GWkMzTEFhcmY5QzlTdldYdDduNTk2TGlwYU1ZV2pjeE1tajI0M1lGX2REU3F4QUdKYzNoZ2VQeU5LcEdQRTUzY29mYlN2cDRfMV9XbVM0RFZ1YVlnTnlkYQ?oc=5",
    "source": "메트로신문",
@@ -850,6 +989,19 @@
    "id": "9727cb5d04de",
    "summary": "하나증권은 17일 삼성전자의 4분기 영업이익 전망치를 낮추면서도 투자의견 ‘매수’와 목표주가 40만원을 유지했다. 스마트폰과 PC 수요 둔화 우려가 이미 주가에 반영된 데다 올해 100조원을 웃돌 것으로 예상되는 주주환원이 주가를 뒷받침할 것이란 분석이다.",
    "brief": "하나증권은 17일 삼성전자의 4분기 영업이익 전망치를 낮추면서도 투자의견 ‘매수’와 목표주가 40만원을 유지했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 美 반도체 투자 181조원으로 확대…첨단 팹 3곳 추가 건설",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007056",
+   "source": "아시아투데이",
+   "published": "2026-12-16T23:56:08Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "19edd77e9e11",
+   "summary": "삼성전자가 미국 텍사스주 반도체 생산시설 투자 규모를 최대 1330억달러(약 181조원)로 확대한다. 기존 투자 계획의 3.6배에 달하는 규모다.",
+   "brief": "삼성전자가 미국 텍사스주 반도체 생산시설 투자 규모를 최대 1330억달러(약 181조원)로 확대한다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -983,7 +1135,7 @@
     "삼성전자"
    ],
    "id": "cea37b1130b4",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, IEEE 최고 등급 회원 ‘펠로우’ 2명 배출",
@@ -994,7 +1146,7 @@
     "삼성전자"
    ],
    "id": "12d5d826f3ae",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 미국 5위 주택 건설사 메리티지 홈즈 가전 독점 공급",
@@ -1005,7 +1157,7 @@
     "삼성전자"
    ],
    "id": "9ba8afd59c41",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, CES 2027서 북미 특화 주방가전 공개",
@@ -1094,7 +1246,7 @@
     "삼성전자"
    ],
    "id": "0ecab49139ca",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 美 텍사스 반도체 투자 181조로 확대…첨단 팹 3곳 추가",
@@ -1157,7 +1309,7 @@
     "삼성전자"
    ],
    "id": "d9ff7c203072",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "KB증권 \"AI 보안 투자 확대, 메모리 수요 자극…삼성전자·SK하이닉스 수혜\"",
@@ -1331,7 +1483,7 @@
     "삼성전자"
    ],
    "id": "a712d0a5a6b3",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "“삼성전자, 100조 주주환원이 주가 하단 지지…40만원 간다”",
@@ -1381,17 +1533,20 @@
     "삼성전자"
    ],
    "id": "b332f741bef9",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "\"반도체 공급과잉 걱정 마라\"…삼성전자 53만원 간다는데",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSnRPOGhGVkFMcTVrR29RM0tCLVNQbm1pUGxJa2JFZnZ0UkFIS0gwXzVvUmhSY1Rtd3VtUFhnVDk5c1hMLUtHUjF5SS1vaU5GZjRmdndmZ01BQ01fYkVyODZkZWh5NUZPeXFiRGk2SHlZd1otRVQya3lhSkZrUHBRTg?oc=5",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01748246645679504&mediaCodeNo=257",
    "source": "이데일리",
    "published": "2026-12-16T22:54:50Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "dd56c294304e"
+   "id": "dd56c294304e",
+   "summary": "DS투자증권은 17일 삼성전자(005930)가 최근 메모리 현물(스팟) 가격 하락에 따른 정점 통과(피크아웃) 우려에도 불구하고 2027년 공급 부족 심화와 확정된 고객사 계약 물량·단가, 대규모 주주환원 여력을 바탕으로 견조한 실적을 이어갈 것으로 전망했다. 이에 투자의견 ‘매수(Buy)’와 목표주가 53만원을 유지했다.",
+   "brief": "",
+   "summaryBy": "lead"
   },
   {
    "title": "KB증권 “사이버보안, AI 수익화 새 성장동력…삼성전자·SK하이닉스 수혜”",
@@ -1415,7 +1570,7 @@
     "삼성전자"
    ],
    "id": "db5494d3547a",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 美 반도체 투자 최대 181조원…국내외 투자 전략 시험대",
@@ -1554,7 +1709,7 @@
     "삼성전자"
    ],
    "id": "dae34858a0ae",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "하나증권 \"삼성전자, 실적 눈높이 낮춰도 주주환원 기대…목표가 40만원 유지\"",
@@ -1578,7 +1733,7 @@
     "삼성전자"
    ],
    "id": "c6b0ed9dc4c2",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 지분 15% 요구설에 美 상무장관 발끈⋯\"가짜뉴스\"",
@@ -1606,13 +1761,14 @@
   },
   {
    "title": "[비즈 인사이트] 삼성전자, 美 텍사스 투자 181조로 확대…러트닉 ‘삼성 지분 15% 요구’ 논란은 가짜뉴스 공방",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4TmZHTEFpcHhOb0swRERxUEdGODN5Z3JNdmxVOGhwMlE0dTJOYVNrZzR1UjRlNnVtb3pLNzBkQkhUR2tnZ2hnSWl1S2wxbnZSeFlnNEQ0SkxRejIzV0o4VmU5Nm1xUlQ0WEE?oc=5",
+   "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9689",
    "source": "https://www.moneystorm.kr/",
    "published": "2026-12-16T22:25:19Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "53f095f743a0"
+   "id": "53f095f743a0",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, 美에 181조원 베팅⋯테일러에 2나노 팹 3곳 더 짓는다",
@@ -1721,14 +1877,17 @@
   },
   {
    "title": "삼성전자, 평택 P5 팹2 공사 앞당겼다…호남 투자 대비",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zR2NtWE8wVEgta1pHZjBIZUlKZzUyeFZoeDBSLU54QmdkaUJCMjREOEY1QnpqalFTbkZUd1l5ZDQzaUZDOHNmLWp5YWZqREU?oc=5",
+   "link": "https://dealsite.co.kr/articles/174739",
    "source": "딜사이트",
    "published": "2026-12-16T22:00:00Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "033df63b1188",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자가 평택캠퍼스 P5 팹2의 골조공사 일정을 당초 내년 1월보다 한 달 이상 앞당겨 지난달 말부터 착수했다. AI 수요 증가에 따른 생산능력 확대와 용인 및 호남 반도체 클러스터 조성 등 향후 대규모 투자 일정을 고려한 조치다.",
+   "brief": "삼성전자가 평택캠퍼스 P5 팹2의 골조공사 일정을 당초 내년 1월보다 한 달 이상 앞당겨 지난달 말부터 착수했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 美 180조원 베팅…반도체 생산부터 패키징까지",
