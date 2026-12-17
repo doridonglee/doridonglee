@@ -2,6 +2,43 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설",
+   "link": "https://www.khan.co.kr/article/202612172022015",
+   "source": "경향신문",
+   "published": "2026-12-17T11:22:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c031cd646a60",
+   "summary": "삼성전자가 미국 텍사스주에 대한 반도체 투자 규모를 기존보다 약 3.5배 많은 180조원까지 늘리기로 했다. 추가 투자로 테일러의 삼성전자 반도체 생산공장은 기존 2곳에서 5곳으로 늘어난다.",
+   "brief": "삼성전자가 미국 텍사스주에 대한 반도체 투자 규모를 기존보다 약 3.5배 많은 180조원까지 늘리기로 했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "“2029년까지 가전제품 독점 공급”..삼성전자, 건설사 메리티지 홈즈와 파트너십 체결",
+   "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63493",
+   "source": "데일리카",
+   "published": "2026-12-17T10:48:03Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a3e358f1df60",
+   "summary": "삼성전자가 미국 대형 주택 건설사에 가전제품을 독점으로 공급한다. 17일 업계에 따르면 삼성전자는 최근 미국 주택 건설사 ‘메리티지 홈즈(Meritage Homes)’와 2029년까지 신규 주택 설치용 가전 독점 공급 계약을 맺었다.",
+   "brief": "삼성전자가 미국 대형 주택 건설사에 가전제품을 독점으로 공급한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자-레인보우로보틱스 인수 정보로 24억 챙긴 12명 기소",
+   "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231314",
+   "source": "법률신문",
+   "published": "2026-12-17T10:40:59Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4d2bd5bda6be",
+   "summaryTries": 1
+  },
+  {
    "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3개 증설",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1292508.html",
    "source": "한겨레",
@@ -36,7 +73,7 @@
     "삼성전자"
    ],
    "id": "db9fd171df3a",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "아내 사망에도 귀국 불허, 삼성전자 출신 韓 기술자 징역 8년…中외교부 \"법 따라 처리\"",
@@ -47,7 +84,7 @@
     "삼성전자"
    ],
    "id": "4f64d1a25fde",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "씨티, 원화 강세·메모리 업황 둔화 전망에 삼성전자 목표주가 하향",
@@ -71,6 +108,19 @@
    "id": "92e7913cc618",
    "summary": "임원들이 비슷한 업무를 수행했더라도 방향을 얼마나 잘 잡았는지, 얼마나 빠르게 실행했는지에 따라 AI가 점수를 매긴다. 업무 방향성과 실행 속도에 각각 50점씩 배정하고 100점 만점으로 임원들의 순위까지 산정한다.",
    "brief": "임원들이 비슷한 업무를 수행했더라도 방향을 얼마나 잘 잡았는지, 얼마나 빠르게 실행했는지에 따라 AI가 점수를 매긴다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 추가로 지을 미국 공장서 HBM '베이스다이' 생산, 왜",
+   "link": "https://www.hankookilbo.com/news/article/amp/A2026121713530002092",
+   "source": "한국일보",
+   "published": "2026-12-17T09:26:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9192235ef30b",
+   "summary": "16일(현지시간) 삼성전자가 미국 텍사스주에 추가로 짓겠다고 발표한 반도체 공장 3곳에서 생산될 대표 품목은 고대역폭메모리(HBM)의 '베이스다이'다. 첨단 패키징도 이뤄진다.",
+   "brief": "16일(현지시간) 삼성전자가 미국 텍사스주에 추가로 짓겠다고 발표한 반도체 공장 3곳에서 생산될 대표 품목은 고대역폭메모리(HBM)의 '베이스다이'다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -160,6 +210,19 @@
    "id": "540fb4dc9e81",
    "summary": "삼성전자가 올해 4분기 역대 최대 영업이익을 기록할 것이 거의 확실시 된다. 다만 최근 나온 메모리 반도체 업황 고점(피크아웃) 우려를 놓고 내년 실적 전망이 증권사별로 갈리고 있다.",
    "brief": "삼성전자가 올해 4분기 역대 최대 영업이익을 기록할 것이 거의 확실시 된다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[오늘의 비즈] 삼성전자, 북미 특화 주방가전… LG전자, AI 게이밍 모니터 공개",
+   "link": "https://www.newsw.co.kr/news/articleView.html?idxno=20634",
+   "source": "뉴스W",
+   "published": "2026-12-17T08:21:33Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f7c4a4b70aa3",
+   "summary": "삼성전자가 다음 달 열리는 CES 2027에 앞서 북미 시장에 특화된 주방가전 라인업을 공개하며 현지 공략에 나섭니다.",
+   "brief": "삼성전자가 다음 달 열리는 CES 2027에 앞서 북미 시장에 특화된 주방가전 라인업을 공개하며 현지 공략에 나섭니다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -755,14 +818,14 @@
   },
   {
    "title": "노동부, 삼성전자·SK하이닉스 등 반도체 기업에 안전관리 강화 당부",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLV1ZzRmZWQlJ6Q01HbVRQbHBOU1RCbFRNNGJydTRTWVRlVDQyUDQ1YUx5aGFyUlF0YXJBb3RyMEgwNnVNN1dSUm1MVmR5dTdOTmo0NkpPektXM3c?oc=5",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741566",
    "source": "KBS 뉴스",
    "published": "2026-12-17T06:06:00Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "d9e8f6e5c406",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "'삼성전자 로봇회사 인수' 내부자 정보로 24억 챙긴 임직원 등 기소",
@@ -799,6 +862,19 @@
    "id": "c81f7ff28cf9",
    "summary": "삼성전자가 미국 텍사스주(州) 반도체 투자계획을 최대 1330억 달러(약 181조원)로 확대한다.",
    "brief": "삼성전자가 미국 텍사스주(州) 반도체 투자계획을 최대 1330억 달러(약 181조원)로 확대한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "﻿삼성전자, CES 2027서 북미 특화 주방가전 공개",
+   "link": "https://www.koit.co.kr/news/articleView.html?idxno=210507",
+   "source": "정보통신신문",
+   "published": "2026-12-17T05:59:19Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a246193d6653",
+   "summary": "﻿삼성전자가 미국 라스베이거스에서 내달 6일 열리는 CES 2027에 이틀 앞선 4일 단독 전시관에서 ‘더 퍼스트룩(The First Look)’ 행사를 열고 북미 시장에 특화된 다양한 주방가전 라인업을 선보일 예정이라고 밝혔다.",
+   "brief": "",
    "summaryBy": "lead"
   },
   {
