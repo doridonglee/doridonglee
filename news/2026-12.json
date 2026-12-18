@@ -2,6 +2,30 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "[주간 거래소 기관] 삼성전자 삼성전기 현대모비스 LG에너지솔루션 SK에 꽂혔다",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515926",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-18T11:36:44Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7d530f643cef",
+   "summary": "현대모비스와 LG에너지솔루션, LG전자 등 자동차·배터리·전자 업종에도 매수세가 유입됐다. 반면 SK하이닉스와 NAVER를 비롯해 금융지주와 보험주 일부는 순매도했다.",
+   "brief": "현대모비스와 LG에너지솔루션, LG전자 등 자동차·배터리·전자 업종에도 매수세가 유입됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "마이크론 70조 벌고도 주가 '뚝'…삼성전자도 발목 잡혔다",
+   "link": "https://www.hankyung.com/article/2026121894751",
+   "source": "한국경제",
+   "published": "2026-12-18T11:19:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9e73a3d67df1",
+   "summaryTries": 1
+  },
+  {
    "title": "삼성전자, 갤럭시 워치 수면 무호흡 임상 결과 공개… 헬스케어 기능 확대",
    "link": "https://www.biztribune.co.kr/news/articleView.html?idxno=364723",
    "source": "비즈트리뷴",
@@ -23,7 +47,7 @@
     "삼성전자 노동조합"
    ],
    "id": "a3ac4bd2d7eb",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 올해 D램 매출 1위 탈환 전망…SK하이닉스와 격차 10%p",
@@ -208,6 +232,17 @@
    "summary": "[서울=뉴시스] 염준호 기자 = 삼성전자가 SK하이닉스에게 빼앗겼던 올해 글로벌 D램 연간 매출 1위 자리를 1년 만에 되찾을 것으로 전망된다. 글로벌 메모리 시장 전체 규모는 사상 처음으로 1조 달러(약 1340조9000억원)를 돌파할 것으로 예상됐다.",
    "brief": "[서울=뉴시스] 염준호 기자 = 삼성전자가 SK하이닉스에게 빼앗겼던 올해 글로벌 D램 연간 매출 1위 자리를 1년 만에 되찾을 것으로 전망된다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "[민주 IT] 삼성전자·더존비즈온",
+   "link": "http://www.iminju.net/news/articleView.html?idxno=174393",
+   "source": "민주신문",
+   "published": "2026-12-18T08:17:45Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5ab02f09e58c",
+   "summaryTries": 1
   },
   {
    "title": "삼성물산 건설부문 실적 발목 잡던 삼성전자 의존도, 최영재 하이테크 수주 성과로 반전",
@@ -449,7 +484,7 @@
     "삼성전자"
    ],
    "id": "2b4f5abec1f7",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[이슈] 삼성전자·엔비디아, 클라우드 게임 환경 '업그레이드'",
