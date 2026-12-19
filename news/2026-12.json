@@ -79,6 +79,19 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성전자, 엔비디아 지포스 나우에 'HDR10+ 게이밍' 세계 첫 적용",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054375",
+   "source": "AP신문",
+   "published": "2026-12-19T06:14:05Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "17f2434bac1f",
+   "summary": "삼성전자가 엔비디아(NVIDIA)와 손잡고 클라우드 게임 서비스의 화질 경쟁력을 높인다.",
+   "brief": "삼성전자가 엔비디아(NVIDIA)와 손잡고 클라우드 게임 서비스의 화질 경쟁력을 높인다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자 이재용 '가장 존경하는 리더' 2년 연속 1위…SK 최태원·현대차 정의선 '톱3'",
    "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891323",
    "source": "글로벌경제신문",
@@ -421,6 +434,17 @@
    "summary": "외국인이 최근 5거래일간 삼성전자와 SK하이닉스에서 5조3000억원 넘게 순매도한 가운데 개인과 기관은 삼성전자를 집중적으로 사들인 반면 SK하이닉스를 팔아치우며 엇갈린 투자 행보를 보였다.",
    "brief": "외국인이 최근 5거래일간 삼성전자와 SK하이닉스에서 5조3000억원 넘게 순매도한 가운데 개인과 기관은 삼성전자를 집중적으로 사들인 반면 SK하이닉스를 팔아치우며 엇갈린 투자 행보를 보였다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 주가와 1330억 달러 텍사스 계획: 테일러에 팹 3곳 추가",
+   "link": "https://financefeeds.com/ko/samsung-133-billion-texas-plan-taylor-fabs/",
+   "source": "FinanceFeeds",
+   "published": "2026-12-18T18:45:11Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ec7fa2f9a08d",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자·SK하이닉스에 청신호…美 마이크론 “2028년에도 메모리 공급난”",
@@ -1341,14 +1365,17 @@
   },
   {
    "title": "왕좌로 돌아온 삼성전자, 'D램 1위' 전망…범용·HBM '쌍끌이'",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tSTdMT3FfRjdJWE9jemxvNXFKZndodnpUVldPR2Z1dzFoN2hwbWMxYS1meFFhUW10cVllT0QyVGoyaWc4cVlsWnJOOA?oc=5",
+   "link": "https://v.daum.net/v/qqSt9zB3Mt?f=m",
    "source": "Daum",
    "published": "2026-12-18T05:56:23Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "4c7585ad142b",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자가 1년 만에 글로벌 D램 시장에서 연간 매출 기준 1위 자리를 되찾을 전망이다. AI(인공지능) 인프라 투자 확대에 따른 범용 D램 가격 상승의 수혜를 입은 데다가 HBM(고대역폭메모리) 시장에서도 점유율을 빠르게 끌어올린 결과다.",
+   "brief": "삼성전자가 1년 만에 글로벌 D램 시장에서 연간 매출 기준 1위 자리를 되찾을 전망이다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 미국에 최대 180조원 쏟는다…TSMC와 반도체 패권 정면승부",
