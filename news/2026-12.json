@@ -2,15 +2,31 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자, 1~3분기 주당 배당금 지난해 연간의 3.2배…기말배당 기준일은?",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637774",
+   "source": "CBC뉴스",
+   "published": "2026-12-19T07:40:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d78d0e971855",
+   "summary": "삼성전자가 지난 10월 29일 공시한 3분기 현금배당 결정 내역에는 보통주와 우선주의 주당 배당금이 각각 4601원으로 명시됐다.",
+   "brief": "삼성전자가 지난 10월 29일 공시한 3분기 현금배당 결정 내역에는 보통주와 우선주의 주당 배당금이 각각 4601원으로 명시됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자서비스 강북/성북센터·초원교회, 따뜻한 겨울나기 동참",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xMHBsTHdKT1p3TXRmR1BxVmk2dkZPeDRIUEFzRWRiUi0xV0FiT1M0ZkRES1lWVXBYQWt3cHFLTWJteW5zYlF3b2JPQ0ZvVlJObXVJRUxCYmJ6NlhELTdqR2pvRzd1bnBaSFJ6RlRaTQ?oc=5",
+   "link": "https://www.dongbukilbo.com/etnews/?fn=v&no=43164&cid=21090100",
    "source": "동북일보",
    "published": "2026-12-19T06:52:00Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "4f172c207db2",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "서울 강북구(구청장 정창수) 송중동에 연말을 맞아 어려운 이웃을 위한 성금과 김장김치 기탁이 이어지고 있다. 삼성전자서비스 강북/성북센터는 지난 11일 지역 내 어려운 이웃을 위해 사용해 달라며 성금 258만 7천 원을 송중동 주민센터에 기탁했다.",
+   "brief": "서울 강북구(구청장 정창수) 송중동에 연말을 맞아 어려운 이웃을 위한 성금과 김장김치 기탁이 이어지고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자, 1년 만에 연간 D램 매출 1위 탈환",
@@ -23,6 +39,19 @@
    "id": "fd18295131e1",
    "summary": "삼성전자가 올해 연간 매출 기준 세계 D램 시장 1위 자리를 되찾을 전망이다.",
    "brief": "삼성전자가 올해 연간 매출 기준 세계 D램 시장 1위 자리를 되찾을 전망이다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "호실적에도 주가 하락…삼성전자·엔비디아도 엇박자",
+   "link": "https://ameet-media.com/content/6c53799a-803c-40a8-b965-e662983d21a5",
+   "source": "AMEET MEDIA",
+   "published": "2026-12-19T05:34:43Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6285643e1db3",
+   "summary": "실적이 좋아도 주가가 내리는 일이 한국과 미국에서 모두 나타났습니다. 국내 14개 업종의 시가총액 1위 기업과 사업 분야가 비슷한 미국 상장 대표기업 14곳의 실적 발표 196건을 2025년 1분기부터 2026년 3분기까지 살핀 결과, 실적 방향과 주가 방향이 엇갈린 비율은 한국 41.8%, 미국 50.0%였습니다.",
+   "brief": "실적이 좋아도 주가가 내리는 일이 한국과 미국에서 모두 나타났습니다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -157,7 +186,7 @@
     "삼성전자"
    ],
    "id": "1f8f87a0af8a",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "\"한달 만에 3배 급등\"…삼성전자 대신 고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
