@@ -2,6 +2,80 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "코스피 반등론 흔들.. 삼성전자·SK하이닉스 산타랠리 이끌까",
+   "link": "http://www.gdaily.kr/bbs/board.php?bo_table=news&wr_id=23513",
+   "source": "지데일리",
+   "published": "2026-12-20T09:28:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "efd08609987d",
+   "summary": "반도체 호황이라는 든든한 버팀목도 외국인의 매도 공세 앞에서는 힘을 쓰지 못했다. 국내 증시가 인공지능(AI)과 메모리 반도체 성장 기대를 등에 업고 반등을 시도하고 있지만, 외국인 자금 이탈과 업황 정점 논란이 겹치면서 상승 동력을 확보하지 못하고 있다.",
+   "brief": "반도체 호황이라는 든든한 버팀목도 외국인의 매도 공세 앞에서는 힘을 쓰지 못했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 2027 CES서 ‘비스포크 AI 콤보’ 신모델 공개",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603150",
+   "source": "엠투데이",
+   "published": "2026-12-20T09:20:19Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "024d6512e889",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, CES 2027서 비스포크 AI 콤보 신모델 공개…고급·기능성 의류 집에서 관리",
+   "link": "https://www.ittimes.com/news/articleView.html?idxno=88599",
+   "source": "IT타임스",
+   "published": "2026-12-20T09:09:50Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b44ed908f438",
+   "summary": "삼성전자가 울·리넨 같은 고급 의류와 기능성 아웃도어 의류까지 집에서 관리할 수 있는 세탁건조기 신제품을 공개한다. 새롭게 탑재된 전용 케어 코스와 주름 완화 기능을 통해 기존 가정용 세탁기의 활용 범위를 한층 넓혔다.",
+   "brief": "삼성전자가 울·리넨 같은 고급 의류와 기능성 아웃도어 의류까지 집에서 관리할 수 있는 세탁건조기 신제품을 공개한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, ‘비스포크 AI 콤보’ 신모델 공개… “고급·기능성 의류 케어까지 집에서”",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91883",
+   "source": "인더스트리뉴스",
+   "published": "2026-12-20T09:01:05Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bf03e85f91f6",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, CES서 ‘옷 관리 끝판왕’ 비스포크 AI 콤보 공개",
+   "link": "http://www.snakorea.com/news/articleView.html?idxno=1073341",
+   "source": "서울뉴스통신",
+   "published": "2026-12-20T09:00:23Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1bb1a0b1a218",
+   "summary": "삼성전자는 다음 달 미국 라스베이거스에서 열리는 CES 2027에서 신제품을 선보인다고 20일 밝혔다. 신제품은 세탁과 건조가 까다로운 의류를 위한 ‘스페셜 케어 코스’를 새롭게 탑재한 것이 특징이다.",
+   "brief": "삼성전자는 다음 달 미국 라스베이거스에서 열리는 CES 2027에서 신제품을 선보인다고 20일 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 올해 D램 점유율 38% 전망…SK하이닉스 제치고 1위",
+   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632776",
+   "source": "메디컬투데이",
+   "published": "2026-12-20T08:51:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "db2a9ed1c992",
+   "summary": "삼성전자가 SK하이닉스에 내줬던 글로벌 D램 시장 1위 자리를 올해 되찾을 것으로 보인다.",
+   "brief": "삼성전자가 SK하이닉스에 내줬던 글로벌 D램 시장 1위 자리를 올해 되찾을 것으로 보인다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자, 울·등산복까지 품은 '2027년형 비스포크 AI 콤보' CES 2027 공개",
    "link": "https://theggnews.com/ko-kr/articles/29003",
    "source": "더글로벌기빙뉴스",
@@ -10,7 +84,7 @@
     "삼성전자"
    ],
    "id": "9f2b83007702",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 7% 빠질 때 중소형주는 올랐다…AI 불안에 코스피 순환매",
@@ -34,7 +108,7 @@
     "삼성전자"
    ],
    "id": "f05f0adda52e",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자는 투자 확대, 마이크론은 첫 HBM 패키징…‘첨단 반도체 제조거점’ 미국 내 증설 경쟁 고조",
@@ -85,6 +159,17 @@
    "summary": "삼성전자가 다음 달 6일부터 미국 라스베이거스에서 열리는 ‘CES 2027’서 신제품 세탁건조기 ‘비스포크 AI 콤보’를 선보인다. 20일 삼성전자에 따르면, 이번에 공개되는 신제품은 집에서 세탁·건조가 어려운 소재 및 기능성 의류를 손쉽게 관리할 수 있도록 지원하는 ‘스페셜 케어 코스’를 새롭게 탑재해 가정용 세탁기의 활용 범위를 넓힌 것이 특징이다.",
    "brief": "삼성전자가 다음 달 6일부터 미국 라스베이거스에서 열리는 ‘CES 2027’서 신제품 세탁건조기 ‘비스포크 AI 콤보’를 선보인다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "김재순 삼성전자 DS부문 상생협력센터 전문위원이 11일 경기 수원시 한국나노기술원에서 삼성전자와 '공공나노팹 운영 효율화 컨설팅 결과보고회'에서 발표했다.(사진=과학기술정보통신부)",
+   "link": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUWwzL0FnMG5NMnk1NEdQUVNTTC8zWVRjZi92empDL2pXZG9ESFpveERsbEFtcnRaYk9pTW9MeFJScFAxY1Vhb2JGM3hXeVJVRE8yUTBSOTBqZVJ4czQ3dFZ1dFlDVWlCaUQ4ak5JbWtRcXAwQ3BMbUdXZS9DWnRoYndZUnBtaG9sQXRUak9zcnBJenJ1cU5kSXowR1F0SWNlUEVFL2lDRHc4S2c2WXpDSmVFRmRWV252Yzg4THFmTkVlNzJzSmdmVldkM0RRNWlLQnZMaHlWbUh3cVgxOGV2SFdtRVVkSithcVA1NE01V2JsRERkYkxxWFc3bnNSa2NWOXdLdk1URWRVamJ3Nm1BN2xlR0wwcWFRbFVqYW8xUjZEUy9hQ3A4VW9UZ2gvMGl1S2k1dzBxZWg3UDBqckxFTkJpcTc0Rk5rZUs3a0x1cHg1a2Z6RGtYa04zUzU2dmxLWEtHaFhsTjR3eGpMTWZaTmI5MkljZU1hN0x0WGkyOUZGcjJPU1hDeUgwT010Tm1xdmFZeDQrTER1ZHdEazcwcDJnai9Vd3huZ0plWHM0MkRTN0JmNWRWbmlKRGdueExwNEcwMFFQUFFyWmc0L1F4cE1PcE1oMi8zYm5yMmpBV0lRcDU5T3pQUThuWk8rYUJiMHljNWI3VnFHMHF5eU0zaktLTFR6QnIrcCtRc0pEQ0tyZFpJbXJzSzE1L0FCSUhDTFAydFJCUVQ1MkxIdkdLUTBNK1BCdEJyQWhEWlg4Wk1JRWJtbWZ5TCs5Y213SStyZmptWklBbXY0WE95b20xV0d2S2wyb0g2YTBLbWY3TGtmVE1pNDUvR1Q1aUxEdzk1UG1IZHBqNjRpSmpaREVXSXc5UjBSUUlLQkwzYW9XT3JVQU1GVVhUOGxKck9mZlp0NUlUQkdYckRkRFVtRDk4N1A1bStvWWFZdDRRdFQ3cWt3UjBtZjFNWkNGN2xGaktXN1p2SzdFOVRadlR0bFE1alJlYw",
+   "source": "전자신문",
+   "published": "2026-12-20T06:34:24Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "17a8f79eb707",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, CES서 세탁건조기 신제품 공개…“울·니트 수축 걱정 줄여”",
@@ -146,6 +231,17 @@
    "summary": "삼성전자가 다음 달 미국 라스베이거스에서 열리는 'CES 2027'에서 2027년형 세탁건조기 '비스포크 AI 콤보'를 공개합니다. 신제품에는 가정에서 세탁과 건조가 어려운 소재와 기능성 의류를 관리할 수 있는 '스페셜 케어 코스'가 새로 탑재됐습니다.",
    "brief": "삼성전자가 다음 달 미국 라스베이거스에서 열리는 'CES 2027'에서 2027년형 세탁건조기 '비스포크 AI 콤보'를 공개합니다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "“등산복 발수 기능까지 되살린다”…삼성전자, 신형 AI 세탁건조기 공개",
+   "link": "http://www.spochoo.com/news/articleView.html?idxno=133135",
+   "source": "더게이트",
+   "published": "2026-12-20T05:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e570789c98c5",
+   "summaryTries": 1
   },
   {
    "title": "외국인 230조 팔 때 기타법인 90조 샀다…삼성전자 추가 자사주 매입 주목",
