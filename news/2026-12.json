@@ -2,6 +2,141 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자 갤럭시, 7년 보안·저장장치 연동으로 승부…보급형까지 장기 지원 확대",
+   "link": "https://www.g-enews.com/article/IT-Science/2026/12/202612251853583292fbbec65dfb_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-25T19:25:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9dd18f6c85bf",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 2027년 HBM 점유율 40%로 SK하이닉스 추월…엔비디아 의존이 발목",
+   "link": "https://www.wikitree.co.kr/articles/1186472",
+   "source": "위키트리",
+   "published": "2026-12-25T17:03:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2a09de15c2d1",
+   "summary": "삼성전자가 2027년 고대역폭메모리(HBM) 매출 1위 자리를 SK하이닉스로부터 되찾을 것이라는 전망이 나왔다. 그동안 SK하이닉스의 최대 강점으로 꼽혀온 엔비디아와의 긴밀한 관계가 오히려 가격 결정력을 제한한다는 분석도 함께 제시됐다.",
+   "brief": "삼성전자가 2027년 고대역폭메모리(HBM) 매출 1위 자리를 SK하이닉스로부터 되찾을 것이라는 전망이 나왔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 주주들 긴장…美 산타랠리에도 반도체주 하락, 월요일은",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=10791",
+   "source": "데일리25",
+   "published": "2026-12-25T16:20:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d8a9d9e98bed",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자·SK하이닉스 주춤할 때 79% 뛰었다…현대차그룹주 더 오를까",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=10788",
+   "source": "데일리25",
+   "published": "2026-12-25T15:30:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "764dcca1d1f2",
+   "summary": "삼성전자와 SK하이닉스의 주가 상승세가 둔화한 사이 현대자동차그룹 주요 계열사의 주가가 가파르게 반등하고 있다.",
+   "brief": "삼성전자와 SK하이닉스의 주가 상승세가 둔화한 사이 현대자동차그룹 주요 계열사의 주가가 가파르게 반등하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "시가총액 증가분 절반 삼성전자·SK스퀘어 두 종목에 집중",
+   "link": "https://news.jkn.co.kr/post/1196668",
+   "source": "재경일보",
+   "published": "2026-12-25T15:19:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1e80aede71a4",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 고점에 산 주주들 어쩌나…본전 찾으려면 2029년까지 걸릴 수도",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=10751",
+   "source": "데일리25",
+   "published": "2026-12-25T15:05:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "da2ef71e779c",
+   "summaryTries": 1
+  },
+  {
+   "title": "[김대호 진단] 공짜 점심의 경제학 \"삼성전자 12월28일\"",
+   "link": "https://www.g-enews.com/article/Opinion/2026/12/202612251420142912906806b77b_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-25T15:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "93f53ab66063",
+   "summary": "12월 28일 투자의 경제학: 삼성전자 배당의 비밀연말이 되면 주식시장은 매년 거대한 심리전과 수급의 소용돌이에 휘말린다. 특히 2026년 12월 28일(월)은 한국 자본시장에서 유독 뜨거운 하루가 될 가능성이 높다.",
+   "brief": "12월 28일 투자의 경제학: 삼성전자 배당의 비밀연말이 되면 주식시장은 매년 거대한 심리전과 수급의 소용돌이에 휘말린다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[증시 프리즘] SK하이닉스 자사주 매입 종료와 수급 공백…삼성전자 주주환원 시나리오가 리레이팅 열쇠",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98703",
+   "source": "더페어",
+   "published": "2026-12-25T15:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6a044f2587e9",
+   "summary": "반도체 대형주의 수급 안전판 역할을 해 온 SK하이닉스의 대규모 자사주 매입이 마무리되면서 국내 증시가 일시적인 수급 공백 구간을 지나고 있다.",
+   "brief": "반도체 대형주의 수급 안전판 역할을 해 온 SK하이닉스의 대규모 자사주 매입이 마무리되면서 국내 증시가 일시적인 수급 공백 구간을 지나고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[더페어 돋보기] 잉여현금흐름(FCF)으로 본 삼성전자 주주환원 여력…자사주 소각 vs 특별배당 시나리오",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98705",
+   "source": "더페어",
+   "published": "2026-12-25T15:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ec365c397758",
+   "summary": "반도체 대형주의 수급 공백을 메우고 지수의 하방 경직성을 높일 핵심 카드로 내년 초 삼성전자의 추가 주주환원 정책이 부상하고 있다.",
+   "brief": "반도체 대형주의 수급 공백을 메우고 지수의 하방 경직성을 높일 핵심 카드로 내년 초 삼성전자의 추가 주주환원 정책이 부상하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "슈퍼모델 출신 김자연, 70세 삼성전자 고문 남편과 첫 크리스마스에 소회 \"더없이 감사\"",
+   "link": "https://www.joynews24.com/view/9992134",
+   "source": "조이뉴스24",
+   "published": "2026-12-25T13:46:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4762140d39dd",
+   "summary": "김자연은 11월 손영권 고문과의 결혼 소식을 전했고, 두 사람은 MIT 대학원 동문으로 인연을 맺었다. [조이뉴스24 이지영 기자] 슈퍼모델 출신 김자연(45세)이 손영권(70세) 삼성전자 고문과 결혼 후 맞이한 첫 크리스마스에 대한 소회를 전했다.",
+   "brief": "김자연은 11월 손영권 고문과의 결혼 소식을 전했고, 두 사람은 MIT 대학원 동문으로 인연을 맺었다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "\"삼성전자, 주주환원 재원 60조원…기말 배당 5800원 전망\"",
+   "link": "https://www.hansbiz.co.kr/news/articleView.html?idxno=898452",
+   "source": "한스경제",
+   "published": "2026-12-25T13:24:18Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "02c9d3fae92f",
+   "summary": "2024~2026년 3개년 주주환원 정책의 마지막 해를 맞아 현금배당과 자사주 매입·소각을 통한 추가 환원이 이뤄질 수 있다는 분석이다. 25일 금융투자업계에 따르면 고경범 유안타증권 연구원은 최근 보고서에서 삼성전자의 기말 주당배당금(DPS)을 5800원으로 추정했다.",
+   "brief": "2024~2026년 3개년 주주환원 정책의 마지막 해를 맞아 현금배당과 자사주 매입·소각을 통한 추가 환원이 이뤄질 수 있다는 분석이다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
    "link": "https://www.hankyung.com/article/2026122523481",
    "source": "한국경제",
@@ -10,7 +145,7 @@
     "삼성전자"
    ],
    "id": "d1e110aba3a3",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자에 쏠린 뭉칫돈…29일 이후 어떤 종목이 뜰까",
@@ -23,6 +158,19 @@
    "id": "d0580f4d024a",
    "summary": "연말 국내 증시에서 삼성전자와 SK하이닉스 등 일부 종목에 집중됐던 기관의 매수세가 오는 29일 배당락일을 기점으로 다른 업종으로 이동할지 관심이 쏠리고 있다. 그동안 소외됐던 2차전지와 바이오 등 성장주가 반등할 가능성이 있다는 증권가 분석이 나왔다.",
    "brief": "연말 국내 증시에서 삼성전자와 SK하이닉스 등 일부 종목에 집중됐던 기관의 매수세가 오는 29일 배당락일을 기점으로 다른 업종으로 이동할지 관심이 쏠리고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 배당 받으려면 28일까지, SK하이닉스는? 연말 배당, 주가 배당락 총정리",
+   "link": "https://contents.premium.naver.com/protact/economy/contents/261225211718590rh",
+   "source": "네이버 프리미엄콘텐츠",
+   "published": "2026-12-25T12:17:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6ff61c5d97b8",
+   "summary": "이제 마지막 다음주 거래일을 남겨두고 산타랠리, 배당을 받기 위한 매수세가 몰리며 증시가 상승할 것이라는 기대도 커지는 상황입니다. 오늘 글에서는 배당기준일, 배당락, 올해 결산배당의 변수, 그리고 앞으로 확인할 일정을 차례로 정리하겠습니다.",
+   "brief": "이제 마지막 다음주 거래일을 남겨두고 산타랠리, 배당을 받기 위한 매수세가 몰리며 증시가 상승할 것이라는 기대도 커지는 상황입니다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -86,7 +234,7 @@
     "삼성전자"
    ],
    "id": "1000ba682cbe",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "드라마 속 귀족인 줄…김자연, ‘♥︎70세’ 삼성전자 고문과 “아름다운 크리스마스”",
@@ -97,7 +245,7 @@
     "삼성전자"
    ],
    "id": "3dc79bb3a74f",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 잔여 환원 재원 55조~75조원 추정",
@@ -108,7 +256,7 @@
     "삼성전자"
    ],
    "id": "17076a4d6cbb",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 장기금융상품에 34조…9개월 이자 5조",
@@ -125,14 +273,14 @@
   },
   {
    "title": "개미들 '삼성전자' 살 때, 외국인은 '이 종목' 샀다",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93eGZ0bzBneVIzX3RuVkk2blBfbGt0U3p3UEpNY1FJR1FGR0RCcGJrMlo3LTBoQ2RCXzB1dUh2czdTRTBrMDRCT3dyVGhCMUUzUnF0R2djVk9Bdw?oc=5",
+   "link": "https://www.hankyung.com/article/202612241222i",
    "source": "한국경제",
    "published": "2026-12-25T07:30:02Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "a35ba3885177",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "대마불사 반도체 전망(삼성전자/SK하이닉스)",
@@ -149,25 +297,31 @@
   },
   {
    "title": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHVkMTNGSkxJZ3FzR3dmX0xKX0dRcXlJXzA1cDhCeHhHZURuWktHNW5LVDNSbTF0eThUbFpQaHNIbkFMVEZvWmJsVVhkWU1aSGJHLWZxQUlyMmVNa09UV2N5NTB1M0xvdFpsbV9ybVhNSjNWSjRienZJdE1KclMwYjFyNUY?oc=5",
+   "link": "https://www.sportschosun.com/entertainment/2026-12-25/202612250100145970010960",
    "source": "스포츠조선",
    "published": "2026-12-25T06:05:22Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "ca439d379ae9",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "[스포츠조선 정유나 기자] 슈퍼모델 출신 김자연(45)이 손영권(70) 현 삼성전자 고문과 결혼 후 처음 맞은 크리스마스에 남다른 감회를 전했다. 김자연은 25일 자신의 SNS를 통해 \"사랑하는 사람과 발을 맞추며 걸어가는 이 길 위에서, 더없이 감사하고 아름다운 크리스마스를 맞았습니다\"라고 밝혔다.",
+   "brief": "[스포츠조선 정유나 기자] 슈퍼모델 출신 김자연(45)이 손영권(70) 현 삼성전자 고문과 결혼 후 처음 맞은 크리스마스에 남다른 감회를 전했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85cFAwVGdQXzVZTTlWNW9nbzhGV0RHWklTN3JkLXVsdE95ck5URFRBSFU1emk2RkNHY3VIbnB1VXk2cTgxSmdSc2lyM1VaUQ?oc=5",
+   "link": "https://www.etnews.com/20261225000020",
    "source": "전자신문",
    "published": "2026-12-25T06:00:00Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "ba0f795dc982",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자가 반도체 호황으로 확보한 막대한 현금을 금융시장에 투입하고 있다. 올해 1~9월 만기 1년 초과 장기금융상품 순취득액만 34조7200억원에 달했다.",
+   "brief": "삼성전자가 반도체 호황으로 확보한 막대한 현금을 금융시장에 투입하고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[경제 헤드라인] 삼성전자 한 달 새 3% 오를 때 79% 뛰었다…현대차그룹에 무슨 일이",
@@ -231,6 +385,17 @@
    ],
    "id": "51b99655402b",
    "summaryTries": 2
+  },
+  {
+   "title": "삼성전자 서남아총괄 박종범 인도 당국에 소환돼, OLED TV 부품 '관세 탈루' 의혹 관련",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4eHVZOGJVUXVGM2p1eEFXNDk1U0swY3VZQ2dnSmtoeXZiZGtGNU5pSEVQVll5UEhBUzJzdG5OX1RyVmptUjhqV3k0UnhGZzhjS0tLTmZ1d1NfXzh5MWl0d3l6Zk1NMm5sSjR2REpILUVDeGc?oc=5",
+   "source": "비즈니스포스트",
+   "published": "2026-12-25T01:53:03Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ba9b62bf35a4",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자·SK하이닉스 지금 1000만원씩 사면…내년에 받을 배당금 얼마나 될까",
@@ -567,6 +732,19 @@
    "id": "f94e476d8e27",
    "summary": "삼성전자가 인공지능(AI) 반도체 수요에 대응해 내년 1.4나노미터(㎚·10억분의 1m) 공정 시험라인(파일럿 라인)을 구축한다.",
    "brief": "삼성전자가 인공지능(AI) 반도체 수요에 대응해 내년 1.4나노미터(㎚·10억분의 1m) 공정 시험라인(파일럿 라인)을 구축한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[오늘의 경영뉴스 TOP 5] 삼성전자 하반기 성과급, 메모리 100%·가전 12.5%",
+   "link": "http://www.casenews.co.kr/news/articleView.html?idxno=20317",
+   "source": "사례뉴스",
+   "published": "2026-12-24T12:07:57Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "53fd0f34f6fb",
+   "summary": "경영자가 확인할 소식 다섯 건을 골랐다. 삼성전자 성과급, 실손보험료, 한국은행 금융안정보고서, 스페이스X 로켓 회수, 오픈AI의 미공개 모델 선공개다.",
+   "brief": "경영자가 확인할 소식 다섯 건을 골랐다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -3320,14 +3498,17 @@
   },
   {
    "title": "삼성전자 서울 R&D캠퍼스, 스마트빌딩 인증 최고 등급 국내 첫 획득",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByeDdXTXdvMlFDOEFJRUl6SWw5bFRrMXo1UWQtb1R3amlPc1dzR1otS0EzMmZIT2xrcmdhWV9NN2ZDQlQyS0VpTFZvUnVkUQ?oc=5",
+   "link": "https://www.etnews.com/20261223000144",
    "source": "전자신문",
    "published": "2026-12-23T01:05:41Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "56a7f655d82c",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "삼성전자 서울 연구개발(R&D)캠퍼스가 글로벌 스마트빌딩 인증 최고 등급 '플래티넘'을 국내 최초로 획득했다. 인공지능(AI)과 디지털 트윈을 활용한 빌딩 통합관리 기술을 인정받은 것으로, 삼성전자는 이를 기반으로 글로벌 스마트빌딩 사업을 확대할 예정이다.",
+   "brief": "삼성전자 서울 연구개발(R&D)캠퍼스가 글로벌 스마트빌딩 인증 최고 등급 '플래티넘'을 국내 최초로 획득했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자 서울 R&D 캠퍼스, 스마트빌딩 최고 인증 ‘플래티넘’ 국내 첫 획득",
@@ -3351,7 +3532,7 @@
     "삼성전자"
    ],
    "id": "d4479be2f45a",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, AI로 빌딩 관리 바꾼다…스마트빌딩 최고 등급 확보",
@@ -3414,7 +3595,7 @@
     "삼성전자"
    ],
    "id": "26035f69ec3a",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "[전자는 지금] 삼성전자, '더 퍼스트 룩 2027' 예고 영상 공개 外 : 네이버 블로그",
@@ -3444,103 +3625,127 @@
   },
   {
    "title": "삼성전자 서울 R&D 캠퍼스, 국내 최초 글로벌 스마트빌딩 인증 최고 등급 획득",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YNVlnek5JSnVHUFJkcUFtV3pxTWMzUG5mVEJyNUhxb2tXWldiSUtfMGtGeEQ0RVNUc0MtRklzN0NrSTU5eVp2WUNqVFNRMEtZSFB5RHNSQ0tTME1CWXlUUjlZSElqUTltYzdRNjRQeTZvVWPSAXdBVV95cUxOR1NNcVVHdU5vMlFtS01HaVJYd2JOOG5OTDJ0X1hwUjlnSGhVUDZQSUctZDBrT1VuWm5Fb2tfV0ZKWnJWNzlGa2FSU1ZCVndHNFY0V0w3amhMLTA0TFlVSWpwR1YwdEthZTg3cFBJRE8yMHU3cUhvRQ?oc=5",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318377",
    "source": "스트레이트뉴스",
    "published": "2026-12-23T00:48:52Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "8e625e2a6ea2"
+   "id": "8e625e2a6ea2",
+   "summary": "삼성전자 서울 R&D 캠퍼스가 글로벌 스마트빌딩 인증에서 국내 최초로 최고 등급을 획득했다.",
+   "brief": "삼성전자 서울 R&D 캠퍼스가 글로벌 스마트빌딩 인증에서 국내 최초로 최고 등급을 획득했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "창신메모리 이직 전 삼성전자 기술자…중국 법원서 간첩죄로 징역 8년",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hdEZEX0JNWjJBNkR4RzBwSzRjMzBpNGVlS3RCYV8yblp6UHYzN3dRenpiRmVsZWVsOVRmQjdoQ3NWMlg4TV9rdjVhS1pnTXZwdmNod1FhWmc4YmgwMDVmZXdxNXJ5S0N0QlRxMw?oc=5",
+   "link": "https://www.senmoney.co.kr/news/articleView.html?idxno=39658",
    "source": "센머니",
    "published": "2026-12-23T00:48:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "fa11730a692a"
+   "id": "fa11730a692a",
+   "summary": "중국이 국가안보를 이유로 개정 반간첩법을 강화한 가운데 중국 메모리 반도체 기업으로 이직했던 전직 삼성전자 엔지니어에게 간첩죄로 징역 8년의 실형이 선고됐다. 로이터통신이 지난 16일 보도한 내용에 따르면 중국 안후이성 허페이시 중급인민법원은 이날 전직 삼성전자 엔지니어 남모 씨에게 반간첩법 위반 혐의로 징역 8년과 벌금 10만 위안을 선고했다.",
+   "brief": "중국이 국가안보를 이유로 개정 반간첩법을 강화한 가운데 중국 메모리 반도체 기업으로 이직했던 전직 삼성전자 엔지니어에게 간첩죄로 징역 8년의 실형이 선고됐다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[특징주] 美 증시 약세에도 메모리 업황 개선 기대…삼성전자 3%·SK하이닉스 2%↑",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mT0VkOXBzTmltTnFZNG1IVl9ZajJfNERUaGo5ZzNoV19ackZLRWVOUzdTY01SNk1BTEs2MHoyWHQzMTg4NnFSWWVZZVhaeHVBc3ZUeGU4RXN3eHJP?oc=5",
+   "link": "https://www.newspim.com/news/view/20261223000300",
    "source": "뉴스핌",
    "published": "2026-12-23T00:46:00Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "e963ceb2a143"
+   "id": "e963ceb2a143",
+   "summary": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. 삼성전자와 SK하이닉스가 23일 장 초반 각각 3.63%, 2.45% 상승했다.",
+   "brief": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[특징주] 美반도체 규제 유탄 피하나⋯삼성전자·SK하이닉스 '강세'",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90NnFXMnJ4azJpQlpTS19JOVZvR0VSbXk2TkVzOHQ1aG1DSUpVNFdLS3ZyZmJWOGJxR0NBVkluT2pQZlVEeFNaSDZWSQ?oc=5",
+   "link": "http://www.inews24.com/view/9991168",
    "source": "아이뉴스24",
    "published": "2026-12-23T00:45:40Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "8d441a28d3fa"
+   "id": "8d441a28d3fa",
+   "summary": "국내 대형 반도체주가 장 초반 상승세를 보이고 있다. 최근 통과된 미국의 반도체 규제 법안에 예외 조항이 포함되면서 향후 규제 우려가 일부 해소된 영향이다.",
+   "brief": "국내 대형 반도체주가 장 초반 상승세를 보이고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자 서울 R&D 캠퍼스, 스마트빌딩 인증 국내 첫 최고 등급 획득",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MTUxhdy1hbWVWdHhoalAwbGYxUDM1MGpMaFhuNjAwek9INEx4bldFWFB6NG5ETE4tM0NpQmhUTW9BN0FPV2pYZ2pCLTNFT2l0NFBWdEwyX2tOVndaWW5YcTZ4R2x4bm01dFdPRw?oc=5",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94313",
    "source": "워크투데이",
    "published": "2026-12-23T00:45:14Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "a1f148941b95"
+   "id": "a1f148941b95",
+   "summary": "삼성전자 서울 R&D 캠퍼스가 글로벌 스마트빌딩 평가에서 국내 최초로 최고 등급을 받았다. 인공지능(AI)과 디지털 트윈을 결합한 건물 관리 기술, 모바일 기반의 편의 서비스 등이 국제적으로 높은 평가를 받으면서 삼성전자의 스마트빌딩 솔루션 경쟁력도 입증됐다는 분석이다.",
+   "brief": "삼성전자 서울 R&D 캠퍼스가 글로벌 스마트빌딩 평가에서 국내 최초로 최고 등급을 받았다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자 'TV 혁신의 역사' 인포그래픽…CES서 에이전틱 AI TV 공개",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80aXBockdWUDRCLTExVlI1TVBWc2xESWhoTTZHYm9SMTVvcXJMUFhRQ1pTWTlfZzF5elNqRzJucGlPN3FYc0JDeW5NemFhdWdwLXJnTU00WmNvVW9pT0ZRZC10cnBqc01zNkotQjl5a9IBc0FVX3lxTE1haGt5dVpMNFI1b2pHaGpxd0Zzb05SNnRDU29GTThURTFvWm5mTXZ4ck54aUZvOUdrcVJTRXdvd3M0Z29kYTlsa0I0QXo5Wmwwdl9hTjlPdFg4M0U1WFFQMk5OLURJU1otMTFlLVhfd1pLcGs?oc=5",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907771",
    "source": "뉴스웍스",
    "published": "2026-12-23T00:42:48Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "dbd0e639e2c3"
+   "id": "dbd0e639e2c3",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자 “스마트 TV에서 AI TV까지”…‘혁신의 역사’ 조명",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0SlJOVzEyWVUwVXV1S3ozYnlZbjZvODJBM1piQWQ5OW9uWkR6emlheFJqY2JrQ0VVdnE0TG1aOGZ2QjNfejZWV25IeFd4bjh2QUtzRXE2dlU3dWdidjBHaFZ0M2ZXbjZqck9rRA?oc=5",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=761993",
    "source": "ER 이코노믹리뷰",
    "published": "2026-12-23T00:41:54Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "48809d3b61e8"
+   "id": "48809d3b61e8",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, 거실에 AI 비서 들인다…'에이전틱 AI TV' 출격",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkM1N0RXhsT1hIYWdrR1RNQXU4MW94T0lwdDItLWROMC0taWpmOFc5WEx1MER6TmNZaTNBUUtScVZXaXFXeUo4NVJYXzg3RXFkNmZUdWp5MV9LWjN4N3F6c2RSQVQyYmo5?oc=5",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735035",
    "source": "www.ebn.co.kr",
    "published": "2026-12-23T00:41:24Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "5346e7119717"
+   "id": "5346e7119717",
+   "summary": "삼성전자가 내년 초 생성형 인공지능(AI)을 넘어 사용자의 의도를 파악하고 작업 수행까지 지원하는 '에이전틱 AI TV'를 선보인다. 화질과 음향 개선에 집중했던 AI 기술의 활용 범위를 일상생활 전반으로 확대한다는 구상이다.",
+   "brief": "삼성전자가 내년 초 생성형 인공지능(AI)을 넘어 사용자의 의도를 파악하고 작업 수행까지 지원하는 '에이전틱 AI TV'를 선보인다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자 서울 R&D 캠퍼스, 국내 첫 '스마트스코어 플래티넘' 획득",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPb3h0d05UZUxfMHdVVmFPMm9GdlVxT1RvdDNKZi12OFplWmp0MW9HVHpLTEp0Wm40UHF4a2poaExQY0tzM0ZsOFliQUZNRXFZZS0tMjRWWWpCN2JaS01V?oc=5",
+   "link": "https://datanews.co.kr/news/article.html?no=148319",
    "source": "데이터뉴스",
    "published": "2026-12-23T00:40:17Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "804f0a25296c"
+   "id": "804f0a25296c",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, 국내 첫 스마트빌딩 최고 등급…B2B 공략 가속",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fY3pFb1BiZDJ5dTJSMHJEYURGRi03akZZTDdobUxCQXNCN0ZITnJFYUVDRVlXZ2xjbU9UVUVZZ0xIMndNRW13RHZTVEpPR1lyRWZmSmh0SmlaODBnWmd1TzduYWgwVjJj?oc=5",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735036",
    "source": "www.ebn.co.kr",
    "published": "2026-12-23T00:39:51Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "bfc41c46e27d"
+   "id": "bfc41c46e27d",
+   "summary": "삼성전자가 인공지능(AI)과 디지털 트윈 기술을 앞세워 글로벌 스마트빌딩 시장 공략에 속도를 낸다. 국내 최초로 글로벌 스마트빌딩 인증 최고 등급을 획득한 것을 계기로 공조 설비와 건물 관리 소프트웨어를 결합한 기업 간 거래(B2B) 사업을 확대한다는 전략이다.",
+   "brief": "삼성전자가 인공지능(AI)과 디지털 트윈 기술을 앞세워 글로벌 스마트빌딩 시장 공략에 속도를 낸다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자·SK하이닉스 1~2% 상승…美반도체 급락 '선반영'[핫종목]",
@@ -3550,57 +3755,73 @@
    "keywords": [
     "삼성전자"
    ],
-   "id": "fb1942884df4"
+   "id": "fb1942884df4",
+   "summaryTries": 1
   },
   {
    "title": "삼성전자, TV 혁신 역사 공개 … 스마트 TV에서 에이전틱 AI TV로 진화",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TQ2VMX2dNUVk2RzFtZUVheHhJVDBSc1BhQmVhSlJ2ZTFzSnVBNjBUWFVSbklRV255d1IwTEFNb1I4Y0dObTdXNXRpZGFvZTRYM1FYUVdzQUNtU1gtc0ViUmN3T0ZkSGlzTm51ZVBWYU1nWUlPNWh6clNSSdIBgAFBVV95cUxPaFdJeXpsMlR5b2hMQUpzNDMwR1l3UExiUUl6NXF5ZzdhZXU1WlBDU0dMaHR5LWtxalJfNzNfclY2dHNhVG4wbktTUVlZeHgyS1ZVcE5LS1JuWTBCZll6UUpKQlZPb3gwVWQtanMwZjVybGxfM1lTaDJQbkJHdkdzMQ?oc=5",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350068.html",
    "source": "뉴데일리 경제",
    "published": "2026-12-23T00:38:02Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "406c8ed4a034"
+   "id": "406c8ed4a034",
+   "summary": "삼성전자가 스마트 TV부터 인공지능(AI) TV까지 이어진 TV 혁신의 역사를 공개했다.",
+   "brief": "삼성전자가 스마트 TV부터 인공지능(AI) TV까지 이어진 TV 혁신의 역사를 공개했다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "‘스마트’에서 ‘AI’까지…삼성전자, TV의 진화 역사 인포그래픽 공개",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5icWdWd2JkbXpleHhzekpHZUk3eUR3OWJJMzBLajFZdmFLVkNxcmNsWDFCS1BUTTZkRjRjX2NnRHVGWUxTcHo4S1phd3F1M2JwSjlMcmxQXzBwWEZ5bHp4a3JXWm4?oc=5",
+   "link": "https://www.inthenews.co.kr/news/article.html?no=96290",
    "source": "인더뉴스",
    "published": "2026-12-23T00:35:20Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "0043759a7ed2"
+   "id": "0043759a7ed2",
+   "summary": "인더뉴스 이종현 기자ㅣ삼성전자가 다음 달 초 미국 라스베이거스에서 열리는 CES 2027에 앞서 '더 퍼스트룩 2027'을 개최하고 에이전틱 AI TV를 공개합니다. 이에 앞서 삼성전자는 스마트 TV에서 AI TV로 이어진 역사를 담은 인포그래픽을 23일 삼성전자 뉴스룸에 소개했습니다.",
+   "brief": "인더뉴스 이종현 기자ㅣ삼성전자가 다음 달 초 미국 라스베이거스에서 열리는 CES 2027에 앞서 '더 퍼스트룩 2027'을 개최하고 에이전틱 AI TV를 공개합니다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자 ‘S27 프로’ 모델 추가·애플 ‘아이폰 18’ 봄 출시 전망",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MdTB2X3pwTTRVeDZfR2ozamVPZUZpNEhVR2NqaDdjZXZFUlk2RHRVa29hWFNGZ0Jyakdmb0xsMmhoRkZ3Ym0wS3gydC1OVFduMVA3SU9SdHF2TVdUWndTdlFZLVJDMTlH?oc=5",
+   "link": "https://www.itdaily.kr/news/articleView.html?idxno=243874",
    "source": "아이티데일리",
    "published": "2026-12-23T00:35:18Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "233baa69a767"
+   "id": "233baa69a767",
+   "summary": "내년 초 삼성전자와 애플의 스마트폰 경쟁 구도가 달라질 전망이다. 삼성전자는 갤럭시 S27 시리즈에 프로 모델을 추가하고, 애플은 일반형 아이폰 18을 보급형 아이폰 18e와 함께 봄에 선보일 것으로 관측된다.",
+   "brief": "내년 초 삼성전자와 애플의 스마트폰 경쟁 구도가 달라질 전망이다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급락에도 동반 '강세'",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNE5kX255ci1lT0hnbmhqOXlUSU55VF90VXAwLXpfZGwwb3ZHcTNyankzXzdVbmRIYVQzQVBFOWpyRFUzWGQxbkhhNjd1dVZYRjBWNTVncndyQlMxeG9nUXdtVVhfczMzTk1VeDRjZ3lfdTk1d2oyZzFrekNSNE50TU1PaFc?oc=5",
+   "link": "https://www.g-enews.com/article/Economy/2026/12/20261223092336333544093b5d4e_1",
    "source": "글로벌이코노믹",
    "published": "2026-12-23T00:35:16Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "7a7271676f6f"
+   "id": "7a7271676f6f",
+   "summary": "삼성전자와 SK하이닉스가 동반 강세를 보이고 있다.",
+   "brief": "삼성전자와 SK하이닉스가 동반 강세를 보이고 있다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "스마트부터 AI까지…삼성전자, 더 퍼스트룩에서 ‘TV 혁신’ 과정 공개",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zRENyMHpQRDFMbllhNnR5MDM2NFZQQ0FWdFMxTm9wVnc1bU9hbWFtM3ZHczJYWEZzMUZrUUpjOUJnNE00Vk0wdm92eV9mR1pjcDhmRlVIMEZGUGZ4cWVuZFFKdzRrM195VnhEODNn?oc=5",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009503",
    "source": "아시아투데이",
    "published": "2026-12-23T00:31:03Z",
    "keywords": [
     "삼성전자"
    ],
-   "id": "4e05315a2485"
+   "id": "4e05315a2485",
+   "summary": "삼성전자가 CES 2027 이전에 열리는 더 퍼스트룩에서 스마트 TV부터 에이전틱 인공지능(AI) TV까지의 과정을 공개한다.",
+   "brief": "삼성전자가 CES 2027 이전에 열리는 더 퍼스트룩에서 스마트 TV부터 에이전틱 인공지능(AI) TV까지의 과정을 공개한다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자 서울 R&D 캠퍼스, 국내 첫 스마트빌딩 최고 등급 인증",
