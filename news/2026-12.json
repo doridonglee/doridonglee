@@ -2,6 +2,391 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+   "source": "한겨레",
+   "published": "2026-12-27T15:21:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ba3198f775c4",
+   "summary": "삼성전자 반도체 사업을 맡는 디바이스솔루션(DS) 부문의 외부 협력사가 해킹 당해 삼성전자가 사용하는 업무용 클라우드에 있던 임직원 개인정보 1600여건이 유출된 것으로 확인됐다.",
+   "brief": "삼성전자 반도체 사업을 맡는 디바이스솔루션(DS) 부문의 외부 협력사가 해킹 당해 삼성전자가 사용하는 업무용 클라우드에 있던 임직원 개인정보 1600여건이 유출된 것으로 확인됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 해킹, 인증서 탈취로 1625건 유출",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311247",
+   "source": "톱스타뉴스",
+   "published": "2026-12-27T15:12:44Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ec75111348bf",
+   "summary": "삼성전자 반도체 DS부문 협력사 해킹으로 개인정보 1625건이 유출됐다. 해커는 협력사 저장소에서 탈취한 인증서로 업무용 클라우드에 접근했다.",
+   "brief": "삼성전자 반도체 DS부문 협력사 해킹으로 개인정보 1625건이 유출됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "D램·낸드 눈높이 낮췄지만 HBM4 기대…삼성전자 반전 카드 될까",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517991",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-27T15:10:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "fbd2c6039ace",
+   "summary": "삼성전자의 4분기 연결 기준 매출액은 212조5000억원으로 전 분기보다 8.8% 증가할 것으로 예상됐다.",
+   "brief": "삼성전자의 4분기 연결 기준 매출액은 212조5000억원으로 전 분기보다 8.8% 증가할 것으로 예상됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, ‘EHS 올인원’ 출시..고효율 히트펌프 냉난방시스템 차별화",
+   "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63560",
+   "source": "데일리카",
+   "published": "2026-12-27T15:05:15Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c30cd31a077c",
+   "summary": "삼성전자가 에어컨과 보일러를 따로 두던 기존 주거 설비 공식을 허무는 고효율 가정용 히트펌프 ‘EHS 올인원’을 국내 시장에 내놓는다. 공기 냉방과 바닥 난방, 급탕을 단일 실외기 체계로 묶은 제품으로, 올해 4월 선보인 ‘EHS 히트펌프 보일러’에 이어 국내 가정용 히트펌프 포트폴리오를 넓힌다.",
+   "brief": "삼성전자가 에어컨과 보일러를 따로 두던 기존 주거 설비 공식을 허무는 고효율 가정용 히트펌프 ‘EHS 올인원’을 국내 시장에 내놓는다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[경제 헤드라인] 삼성전자 내년 HBM 1위 탈환 전망 나왔는데…SK하이닉스가 꺼낸 반격 카드",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=10878",
+   "source": "데일리25",
+   "published": "2026-12-27T15:05:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "fe845b3602eb",
+   "summaryTries": 1
+  },
+  {
+   "title": "토스·삼성전자 임직원 정보 유출…협력사 해킹에 뚫려",
+   "link": "https://news.jtbc.co.kr/article/NB12335016",
+   "source": "JTBC",
+   "published": "2026-12-27T14:26:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "22546c263b61",
+   "summary": "토스와 삼성전자에서 임직원 개인정보가 유출된 사실이 잇따라 확인됐습니다.",
+   "brief": "토스와 삼성전자에서 임직원 개인정보가 유출된 사실이 잇따라 확인됐습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3461038",
+   "source": "천지일보",
+   "published": "2026-12-27T14:25:20Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "96efcacda85c",
+   "summary": "삼성전자 반도체 사업을 담당하는 디바이스솔루션(DS) 부문의 협력사가 침해사고(해킹)을 당하면서 삼성전자 임직원의 이름과 휴대전화 번호 등 개인정보가 유출된 것으로 드러났다.",
+   "brief": "삼성전자 반도체 사업을 담당하는 디바이스솔루션(DS) 부문의 협력사가 침해사고(해킹)을 당하면서 삼성전자 임직원의 이름과 휴대전화 번호 등 개인정보가 유출된 것으로 드러났다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "오산시의회, 삼성전자 하수처리수 재이용 관련 간담회 개최",
+   "link": "https://www.dongbangilbo.co.kr/news/articleView.html?idxno=119663",
+   "source": "동방일보",
+   "published": "2026-12-27T14:01:56Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f560e87e7cb9",
+   "summaryTries": 1
+  },
+  {
+   "title": "정부 예산 375% 뛰자 선제 타격…삼성전자, 히트펌프 ‘EHS 올인원’ 국내 상륙",
+   "link": "https://theggnews.com/ko-kr/articles/29085",
+   "source": "더글로벌기빙뉴스",
+   "published": "2026-12-27T13:12:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f47b237624d0",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 협력사 해킹으로 개인정보 1600건 이상 유출",
+   "link": "https://zdnet.co.kr/view/?no=20261227220133",
+   "source": "지디넷코리아",
+   "published": "2026-12-27T13:04:51Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e0b1b42fe759",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 협력사 해킹…임직원 개인정보 1600여건 유출",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01925366645682784&mediaCodeNo=257",
+   "source": "이데일리",
+   "published": "2026-12-27T13:02:36Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "36c08be97bda",
+   "summary": "삼성전자 반도체 사업을 담당하는 디바이스솔루션(DS) 부문의 협력사가 해킹돼 삼성전자 임직원 등의 개인정보 1600여건이 유출됐다. 개인정보보호위원회는 정확한 피해 규모와 유출 경위 등을 파악하기 위한 조사에 나섰다.",
+   "brief": "삼성전자 반도체 사업을 담당하는 디바이스솔루션(DS) 부문의 협력사가 해킹돼 삼성전자 임직원 등의 개인정보 1600여건이 유출됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 반도체 협력사 해킹…임직원 개인정보 1,625건 유출",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=855591",
+   "source": "제민일보",
+   "published": "2026-12-27T12:57:11Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "97ecd61857f1",
+   "summary": "삼성전자 반도체(DS)부문과 업무를 나눠 하는 외부 협력사가 해킹을 당하면서 삼성전자 임직원 등의 개인정보 1,625건이 외부로 빠져나간 사실이 27일 확인됐다. 김형연 의원실이 개인정보위에서 받아 공개한 자료에서 이 사실이 드러났다.",
+   "brief": "삼성전자 반도체(DS)부문과 업무를 나눠 하는 외부 협력사가 해킹을 당하면서 삼성전자 임직원 등의 개인정보 1,625건이 외부로 빠져나간 사실이 27일 확인됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자도 뚫렸다…제조 대기업 덮치는 해킹 공포",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124985",
+   "source": "포쓰저널",
+   "published": "2026-12-27T12:55:39Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "587b82a51f70",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 DS부문 임직원 개인정보 유출…협력사 소스코드 저장소 해킹 여파",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=208086",
+   "source": "생생비즈플러스",
+   "published": "2026-12-27T12:42:18Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7d27854c3e1a",
+   "summary": "삼성전자 디바이스솔루션(DS) 부문 협력사의 사이버 공격 피해가 자사를 넘어 삼성전자 임직원 개인정보 유출로도 이어졌다.",
+   "brief": "삼성전자 디바이스솔루션(DS) 부문 협력사의 사이버 공격 피해가 자사를 넘어 삼성전자 임직원 개인정보 유출로도 이어졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 외부 협력사 해킹으로 개인정보 1600건 이상 유출",
+   "link": "https://www.fnnews.com/news/202612272131205141",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-27T12:31:21Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0c5e4f3d2bf5",
+   "summary": "(서울=뉴스1) 김지완 기자 = 삼성전자에서 외부 협력사 해킹으로 1600건 이상의 개인정보가 유출된 것으로 확인됐다.",
+   "brief": "(서울=뉴스1) 김지완 기자 = 삼성전자에서 외부 협력사 해킹으로 1600건 이상의 개인정보가 유출된 것으로 확인됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 외부 협력사 해킹으로 개인정보 1600건 이상 유출",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFY3pkNXAzZHRTcm81Zk9NY3BIWjQxWXJPMi1uOXM3QW9WZ1ZpTDNMT2l3Qm9SdW5RQnpwTi1feWFEdWRWY1dtVjZkc09nOHY4bzBsbDZfM0FnZw?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-27T12:31:04Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8611d63dce59",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자도 털렸다",
+   "link": "https://www.koreatimes.net/society/181426",
+   "source": "캐나다 한국일보",
+   "published": "2026-12-27T12:28:47Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f17f3a470824",
+   "summary": "삼성전자 반도체(DS) 부문 협력사의 해킹 피해 여파로 삼성전자 임직원 개인정보가 유출된 것으로 27일 확인됐다. 업무를 맡은 수탁업체에 침해사고가 생기면 위탁사로 피해가 번지는 사례가 늘면서 산업 현장의 관리감독 수준을 높여야 한다는 지적이 나온다.",
+   "brief": "삼성전자 반도체(DS) 부문 협력사의 해킹 피해 여파로 삼성전자 임직원 개인정보가 유출된 것으로 27일 확인됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자도 털렸다… 협력사 해킹에 임직원 정보 유출",
+   "link": "https://www.hankookilbo.com/news/article/amp/A2026122719210003701",
+   "source": "한국일보",
+   "published": "2026-12-27T11:41:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "cb0156167984",
+   "summary": "삼성전자 반도체(DS) 부문 협력사의 해킹 피해 여파로 삼성전자 임직원 개인정보도 유출된 것으로 27일 확인됐다. 업무를 맡은 수탁업체에 침해사고가 생기면 위탁사로 피해가 번지는 사례가 늘면서 산업 현장의 관리감독 수준을 높여야 한다는 지적이 나온다.",
+   "brief": "삼성전자 반도체(DS) 부문 협력사의 해킹 피해 여파로 삼성전자 임직원 개인정보도 유출된 것으로 27일 확인됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 협력사 해킹에 임직원 개인정보 1600여건 유출",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010693",
+   "source": "아시아투데이",
+   "published": "2026-12-27T11:13:50Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2bd10b16418e",
+   "summary": "2025112509052195175_l0/연합 삼성전자 반도체 사업을 총괄하는 DS(디바이스솔루션)부문에서 협력사 해킹 여파로 임직원 개인정보가 유출되는 피해가 발생했다. 27일 국회 정무위원회 소속 김형언 조국혁신당 의원이 개인정보보호위원회(개보위)로부터 제출받은 자료에 따르면 삼성전자는 지난 11일 이 같은 내용의 개인정보 유출 내용을 신고했다.",
+   "brief": "2025112509052195175_l0/연합 삼성전자 반도체 사업을 총괄하는 DS(디바이스솔루션)부문에서 협력사 해킹 여파로 임직원 개인정보가 유출되는 피해가 발생했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 협력사 해킹에…반도체 부문 임직원 개인정보 유출",
+   "link": "https://www.sedaily.com/article/20131404",
+   "source": "서울경제",
+   "published": "2026-12-27T11:04:03Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7f3527ae7ff9",
+   "summary": "삼성전자 반도체 사업을 맡은 디바이스솔루션(DS) 부문의 외부 협력사가 해킹을 당하면서 임직원 등의 개인정보 1600여 건이 유출된 것으로 확인됐다. 개인정보보호위원회는 삼성전자의 유출 신고를 접수하고 정확한 사고 경위 조사에 착수했다.",
+   "brief": "삼성전자 반도체 사업을 맡은 디바이스솔루션(DS) 부문의 외부 협력사가 해킹을 당하면서 임직원 등의 개인정보 1600여 건이 유출된 것으로 확인됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 개인정보 1600건 유출...반도체 협력사 해킹 여파",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=67414",
+   "source": "디일렉",
+   "published": "2026-12-27T10:59:35Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "14a8053cd2e8",
+   "summaryTries": 1
+  },
+  {
+   "title": "실외기 한 대로 냉난방 동시에…삼성전자 ‘EHS 올인원’ 국내 출시",
+   "link": "https://www.khan.co.kr/article/202612271945035",
+   "source": "경향신문",
+   "published": "2026-12-27T10:45:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "398ec6b63b02",
+   "summary": "삼성전자가 실외기 한 대로 냉방과 바닥난방, 급탕까지 해결하는 가정용 히트펌프 시스템 ‘EHS 올인원’을 국내에 출시했다. 27일 삼성전자에 따르면 EHS 올인원은 국내 난방 전기화 보급사업 참여사 중 처음으로 공기 냉방과 물을 활용한 바닥난방·급탕을 하나의 시스템에 결합했다.",
+   "brief": "삼성전자가 실외기 한 대로 냉방과 바닥난방, 급탕까지 해결하는 가정용 히트펌프 시스템 ‘EHS 올인원’을 국내에 출시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자도 뚫렸다…협력사 해킹에 임직원 개인정보 유출",
+   "link": "https://www.hankyung.com/article/2026122743177",
+   "source": "한국경제",
+   "published": "2026-12-27T10:42:33Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7034c2c82f0d",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 반도체 부문 개인정보 유출···개인정보위 조사 착수",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026122719301775677",
+   "source": "뉴스웨이",
+   "published": "2026-12-27T10:30:35Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "261a0fbd2db8",
+   "summary": "GC녹십자와 한미약품이 아젤라산 성분 여드름 치료제 시장에 빠르게 안착하면서 국내 약국 일반의약품 판매 순위에 진입했다. 아젤라힐크림과 아젤클린크림은 각각 24위와 47위를 기록하며 시장 점유율을 높였다.",
+   "brief": "GC녹십자와 한미약품이 아젤라산 성분 여드름 치료제 시장에 빠르게 안착하면서 국내 약국 일반의약품 판매 순위에 진입했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "SK하이닉스, HBM4E 조기 양산…삼성전자와 AI 메모리 패권 경쟁 본격화",
+   "link": "https://www.polytimes.co.kr/news/articleView.html?idxno=1233",
+   "source": "폴리타임즈",
+   "published": "2026-12-27T10:04:30Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "105c6faad0b6",
+   "summary": "SK하이닉스가 차세대 고대역폭메모리(HBM)인 HBM4E의 양산에 돌입했다. 인공지능(AI) 시장의 급팽창에 힘입어 HBM 시장을 주도해 온 SK하이닉스가 차세대 제품의 양산 시기를 앞당기면서 삼성전자와의 시장 주도권 경쟁도 한층 치열해질 전망이다.",
+   "brief": "SK하이닉스가 차세대 고대역폭메모리(HBM)인 HBM4E의 양산에 돌입했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수",
+   "link": "https://www.boannews.com/news/articleView.html?idxno=148255",
+   "source": "보안뉴스",
+   "published": "2026-12-27T09:49:18Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6d9ec4c29bb8",
+   "summary": "삼성전자 반도체 사업 부문의 외부 협력사가 해킹을 당하면서 삼성전자 임직원들의 개인정보가 외부로 유출되는 사고가 발생했다.",
+   "brief": "삼성전자 반도체 사업 부문의 외부 협력사가 해킹을 당하면서 삼성전자 임직원들의 개인정보가 외부로 유출되는 사고가 발생했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 국내·페루·베네룩스서 개인정보 침해 잇따라…해외 사고 인지 시점은 미공개",
+   "link": "https://newsfield.net/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B5%AD%EB%82%B4%C2%B7%ED%8E%98%EB%A3%A8%C2%B7%EB%B2%A0%EB%84%A4%EB%A3%A9%EC%8A%A4%EC%84%9C-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%B9%A8%ED%95%B4-%EC%9E%87/",
+   "source": "뉴스필드",
+   "published": "2026-12-27T09:25:26Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4c8d7d516f26",
+   "summary": "삼성전자에서 이달 국내와 페루, 베네룩스(벨기에·네덜란드·룩셈부르크)의 개인정보 침해 사고가 잇따라 드러났다. 국내 사고는 최초 인지일과 당국 신고일이 공개됐지만, 해외 두 법인은 고객에게 사고 사실을 알리면서 최초 인지 시점을 밝히지 않았다.",
+   "brief": "삼성전자에서 이달 국내와 페루, 베네룩스(벨기에·네덜란드·룩셈부르크)의 개인정보 침해 사고가 잇따라 드러났다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "\"삼성전자 1000주면 580만 원?\"… 작년의 10배 '역대급 배당', 내일 놓치면 끝이다",
+   "link": "https://www.fnnews.com/news/202612271332307657",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-27T09:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f3d311c1248a",
+   "summary": "[파이낸셜뉴스] 삼성전자 주식 1000주를 쥔 투자자라면 내년 봄 통장에 500만 원 가까운 현금이 꽂힐 수도 있다. 주식을 단 한 주도 팔지 않고 받는 돈이다.",
+   "brief": "[파이낸셜뉴스] 삼성전자 주식 1000주를 쥔 투자자라면 내년 봄 통장에 500만 원 가까운 현금이 꽂힐 수도 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 협력사 해킹에 임직원 개인정보 1625건 유출",
+   "link": "https://biz.sbs.co.kr/article/20000355162",
+   "source": "SBS Biz",
+   "published": "2026-12-27T08:58:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f4a84fffa5ab",
+   "summaryTries": 1
+  },
+  {
+   "title": "[증시 헤드라인] 삼성전자 100주면 배당금 62만7000원?…28일과 29일에 팔면 달라지는 것",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=10839",
+   "source": "데일리25",
+   "published": "2026-12-27T08:55:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "43edd5a284b1",
+   "summary": "삼성전자의 올해 결산배당을 받을 수 있는 마지막 매수일이 하루 앞으로 다가왔다.",
+   "brief": "삼성전자의 올해 결산배당을 받을 수 있는 마지막 매수일이 하루 앞으로 다가왔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
+   "link": "https://www.khan.co.kr/article/202612271749001",
+   "source": "경향신문",
+   "published": "2026-12-27T08:49:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6ada9afb535f",
+   "summary": "삼성전자 반도체 사업을 담당하는 디바이스솔루션 부문의 협력사가 해킹돼 삼성전자 임직원의 개인정보 1600여 건이 유출된 것으로 파악됐다. 27일 김형연 조국혁신당 의원실이 개인정보보호위원회로부터 제출받은 자료를 보면, 위원회는 지난 23일 삼성전자의 개인정보 유출 사고 조사에 착수했다.",
+   "brief": "삼성전자 반도체 사업을 담당하는 디바이스솔루션 부문의 협력사가 해킹돼 삼성전자 임직원의 개인정보 1600여 건이 유출된 것으로 파악됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자 협력사 해킹에 개인정보 1625건 유출",
    "link": "https://www.fnnews.com/news/202612271721011758",
    "source": "파이낸셜뉴스",
@@ -12,6 +397,19 @@
    "id": "39d717745718",
    "summary": "[파이낸셜뉴스] 삼성전자 반도체 사업을 담당하는 디바이스솔루션(DS) 부문의 협력사가 해킹을 당하면서 삼성전자 임직원 등 개인정보 1625건이 유출된 것으로 파악됐다. 외부 협력업체를 통한 개인정보 유출 사고가 잇따르는 가운데 국회에서도 위탁기업의 관리·감독 책임을 구체화하기 위한 논의에 착수했다.",
    "brief": "[파이낸셜뉴스] 삼성전자 반도체 사업을 담당하는 디바이스솔루션(DS) 부문의 협력사가 해킹을 당하면서 삼성전자 임직원 등 개인정보 1625건이 유출된 것으로 파악됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 개인정보 1625건 유출···클라우드 어떻게 뚫렸나",
+   "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262821",
+   "source": "여성경제신문",
+   "published": "2026-12-27T08:17:25Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8507e2d53e2a",
+   "summary": "① 삼성전자 반도체 협력사 해킹으로 개인정보 1625건이 유출됐다. ② 약 53시간 동안 유출이 이어졌으며 휴대전화 번호 145건은 이름과 함께 노출됐다.",
+   "brief": "① 삼성전자 반도체 협력사 해킹으로 개인정보 1625건이 유출됐다는 기사",
    "summaryBy": "lead"
   },
   {
@@ -62,7 +460,7 @@
     "삼성전자"
    ],
    "id": "f72ac5257512",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자 반도체 협력사 해킹…개인정보 천6백여 건 유출",
@@ -73,7 +471,7 @@
     "삼성전자"
    ],
    "id": "36ec963e46cc",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 실외기 하나로 냉방·난방·온수 'EHS 올인원' 출시...'히트펌프' 포스팅 80%가 소비자 글",
@@ -84,7 +482,7 @@
     "삼성전자"
    ],
    "id": "9401f1640967",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "'HBM 1위' 엔비디아 천하 끝나나...삼성전자 '턱끝' 추격, 7세대 속도전 총력",
@@ -121,7 +519,7 @@
     "삼성전자"
    ],
    "id": "61d8e39c9e32",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "실외기 한 대로 냉난방·온수까지…삼성전자, 가정용 히트펌프 출시",
@@ -137,6 +535,19 @@
    "summaryBy": "lead"
   },
   {
+   "title": "실외기 한 대로 냉난방·온수까지…삼성전자, 가정용 히트펌프 출시",
+   "link": "https://www.koreadaily.com/article/20261226225158139",
+   "source": "미주중앙일보",
+   "published": "2026-12-27T06:51:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2abf19755647",
+   "summary": "삼성전자가 고효율 가정용 히트펌프 시스템 ‘EHS 올인원’을 국내에 출시한다고 27일 밝혔다.",
+   "brief": "삼성전자가 고효율 가정용 히트펌프 시스템 ‘EHS 올인원’을 국내에 출시한다고 27일 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자, 실외기 1대로 냉방·난방·온수…'EHS 올인원' 국내 출시",
    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099590",
    "source": "신아일보",
@@ -145,7 +556,7 @@
     "삼성전자"
    ],
    "id": "02e3b3167d14",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "HBM 큰손 엔비디아 몫 내년 43%…삼성전자 고객 넓힌다",
@@ -226,6 +637,19 @@
    "summaryBy": "lead"
   },
   {
+   "title": "[KHARN칸] 삼성전자, 국내 최초 글로벌 스마트빌딩인증 최고등급 획득",
+   "link": "https://www.kharn.kr/news/article.html?no=32927",
+   "source": "냉난방공조 신재생 녹색건축 전문저널",
+   "published": "2026-12-27T06:10:22Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4e6716ec98a7",
+   "summary": "삼성전자는 최근 서울 R&D 캠퍼스가 글로벌 스마트빌딩인증 기관인 와이어드스코어(WiredScore)로부터 ‘스마트스코어(SmartScore)’인증 최고 등급인 ‘플래티넘(Platinum)’을 국내 최초로 획득했다고 밝혔다.",
+   "brief": "",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자, 히트펌프 ‘EHS 올인원’ 국내 출시",
    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518077",
    "source": "핀포인트뉴스",
@@ -273,7 +697,7 @@
     "삼성전자"
    ],
    "id": "6e62cc7f05ba",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "칩보다 사람이 흔든 반도체 1년…젠슨황부터 삼성전자 노조까지",
@@ -338,6 +762,16 @@
    "summary": "삼성전자가 여름에는 집 안을 식히고 겨울에는 바닥을 데우는 가정용 냉난방 기기를 국내에 내놓는다.",
    "brief": "삼성전자가 여름에는 집 안을 식히고 겨울에는 바닥을 데우는 가정용 냉난방 기기를 국내에 내놓는다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "이재용 삼성전자 회장, 주말에 사장단 부른다..19조 공조·로봇 앞세워 새해 '새 판'",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50NmY4ZXE0WUVheU9VcFdNY3JtcmdlUHkxRHd0cElTWTB1VHhOUHJSb2ZZaUJLODB3TU8xcDhXY25oZlNic255RkZneXJ2S1FwLVE?oc=5",
+   "source": "한국정경신문",
+   "published": "2026-12-27T05:04:21Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1cd9e3aee796"
   },
   {
    "title": "SK하이닉스, 7세대 HBM4E 양산 시작 … 내년 삼성전자와 AI메모리 주도권 경쟁",
