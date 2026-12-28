@@ -2,6 +2,975 @@
  "month": "2026-12",
  "items": [
   {
+   "title": "삼성전자 “다음 TV는 집 안의 AI 비서”",
+   "link": "https://www.ekn.kr/web/view.php?key=20261228021138550",
+   "source": "에너지경제신문",
+   "published": "2026-12-28T00:54:29Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "699a8db57641",
+   "summary": "삼성전자 TV 사업 수장은 이 물음에 `초개인화`와 `신뢰`라는 두 단어로 답했다.",
+   "brief": "삼성전자 TV 사업 수장은 이 물음에 `초개인화`와 `신뢰`라는 두 단어로 답했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 목표가 37만→29만원 하향…밸류에이션·주주환원 여력 주목-iM",
+   "link": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219651",
+   "source": "인포스탁데일리",
+   "published": "2026-12-28T00:54:19Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "04fdfabdbdd1",
+   "summary": "iM증권은 28일 삼성전자에 대해 2028년 중심의 이익 추정치 하향과 목표 멀티플 조정을 반영해 목표주가를 기존 37만원에서 29만원으로 하향 조정했다고 밝혔다. 다만 현 주가에는 비관론이 상당 부분 선반영돼 있어 리스크 대비 기대수익이 크다며 투자의견 '매수'를 유지했다.",
+   "brief": "iM증권은 28일 삼성전자에 대해 2028년 중심의 이익 추정치 하향과 목표 멀티플 조정을 반영해 목표주가를 기존 37만원에서 29만원으로 하향 조정했다고 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "이원진 삼성전자 사장 \"AI로 TV 진화, 개인의 일상까지 이해\"",
+   "link": "https://www.mt.co.kr/industry/2026/12/28/2026122808364789326",
+   "source": "머니투데이",
+   "published": "2026-12-28T00:53:03Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "fdcecf0e7afc",
+   "summary": "이원진 삼성전자 VD(영상디스플레이)사업부장 사장이 에이전틱 AI(인공지능)가 TV의 역할을 재정의할 것으로 봤다. 시청자 취향에 맞는 콘텐츠를 추천하는 수준을 넘어 사용자에게 필요한 행동까지 대신하는 '초개인화 TV' 시대가 열릴 것으로 전망했다.",
+   "brief": "이원진 삼성전자 VD(영상디스플레이)사업부장 사장이 에이전틱 AI(인공지능)가 TV의 역할을 재정의할 것으로 봤다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 새해 '삼세페'에 스마트폰 추가…소상공인 혜택도 강화",
+   "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213699",
+   "source": "라이센스뉴스",
+   "published": "2026-12-28T00:52:32Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b9886cc11a4b",
+   "summary": "삼성전자는 내년 1월 1일부터 2월 15일까지 '2027 삼성전자 세일 페스타(삼세페)'를 진행한다고 28일 밝혔다. 7회째인 올해 행사는 전국 오프라인 매장과 삼성닷컴 등 온라인 채널에서 열린다.",
+   "brief": "삼성전자는 내년 1월 1일부터 2월 15일까지 '2027 삼성전자 세일 페스타(삼세페)'를 진행한다고 28일 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, CES 2027서 차세대 AI TV 비전 공개…‘초개인화’에 방점",
+   "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=243274",
+   "source": "이지경제",
+   "published": "2026-12-28T00:48:32Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f8feeb61119b",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 29일 배당락… 기관 매도 물량 외국인이 받아낼까",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3461086",
+   "source": "천지일보",
+   "published": "2026-12-28T00:45:57Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7daad607475c",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자·하이닉스 특별배당 효과…월배당 ETF도 '두둑'",
+   "link": "https://www.g-enews.com/article/Economy/2026/12/202612280944028588153ddfb15a_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-28T00:45:41Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e63ac4a964b3",
+   "summary": "삼성전자와 SK하이닉스의 특별배당이 월배당 상장지수펀드(ETF) 투자자들의 연말 현금흐름 확대로 이어지고 있다.",
+   "brief": "삼성전자와 SK하이닉스의 특별배당이 월배당 상장지수펀드(ETF) 투자자들의 연말 현금흐름 확대로 이어지고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 새해맞이 '2027 세일 페스타' 1월 1일 개막",
+   "link": "https://datanews.co.kr/news/article.html?no=148362",
+   "source": "데이터뉴스",
+   "published": "2026-12-28T00:45:41Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9732ad997c73",
+   "summaryTries": 1
+  },
+  {
+   "title": "이원진 삼성전자 사장 \"에이전틱 AI로 TV 초개인화 시대 연다\"",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735270",
+   "source": "www.ebn.co.kr",
+   "published": "2026-12-28T00:44:23Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f531d3a3d455",
+   "summary": "이원진 삼성전자 영상디스플레이(VD)사업부장 사장이 차세대 TV 시장의 핵심 경쟁력으로 '초개인화'를 꼽았다. 사용자의 요구를 사전에 파악하고 필요한 작업까지 스스로 수행하는 에이전틱 인공지능(AI)을 통해 TV의 역할을 일상 전반으로 확장하겠다는 구상이다.",
+   "brief": "이원진 삼성전자 영상디스플레이(VD)사업부장 사장이 차세대 TV 시장의 핵심 경쟁력으로 '초개인화'를 꼽았다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "이원진 삼성전자 사장 \"차세대 TV, 사용자 이해하는 초개인화 기기로\"",
+   "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213698",
+   "source": "라이센스뉴스",
+   "published": "2026-12-28T00:43:38Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "58af78e4aa5a",
+   "summary": "화질과 콘텐츠 경쟁을 넘어 인공지능(AI)을 통해 TV의 역할을 새롭게 정의하겠다는 구상이다. 이원진 삼성전자 VD사업부장 사장은 28일 삼성전자 뉴스룸 기고문에서 \"'세상을 집 안으로 가져오는 TV'에서 '집 안의 세상을 깊이 이해하는 TV'로 진화해야 한다\"고 밝혔다.",
+   "brief": "화질과 콘텐츠 경쟁을 넘어 인공지능(AI)을 통해 TV의 역할을 새롭게 정의하겠다는 구상이다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
+   "link": "https://www.g-enews.com/article/Economy/2026/12/20261228093029356844093b5d4e_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-28T00:43:34Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "03781f66fedf",
+   "summary": "삼성전자와 SK하이닉스가 동반 하락하고 있다. 28일 한국거래소에 따르면 오전 9시 30분 현재 삼성전자는 전 거래일 대비 3100원(1.69%) 내린 18만600원에 거래되고 있다.",
+   "brief": "삼성전자와 SK하이닉스가 동반 하락하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 내년 1월부터 ‘세일 페스타’…스마트폰도 대상·소상공인 이벤트도",
+   "link": "https://www.khan.co.kr/article/202612280942001",
+   "source": "경향신문",
+   "published": "2026-12-28T00:42:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0a0a4787dbc7",
+   "summary": "삼성전자는 내년 ‘2027 삼성전자 세일 페스타’를 진행한다고 28일 밝혔다. 올해 7회째인 이번 행사는 내년 1월1일부터 2월15일까지 전국 오프라인 매장과 삼성닷컴 등 온라인몰에서 진행된다.",
+   "brief": "삼성전자는 내년 ‘2027 삼성전자 세일 페스타’를 진행한다고 28일 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "이원진 삼성전자 사장 \"AI 시대, TV 역할 새롭게 정의할 기회\"",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BXzlscW0wc0hleUlncEd0UkY1TDZuRm9ORDlmU052WlltSkpZMjFiWHlOUkNYbGVORk9CdG1ySGk0aTZjS0dKYVV0Z255ZERyLUVGTi1wb2JlbXRvVlZfZ3JJU0Q?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-28T00:41:30Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "645c8b96cf02",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 새해 맞아 ‘세일 페스타’ 개최…최대 700만원 혜택",
+   "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=243273",
+   "source": "이지경제",
+   "published": "2026-12-28T00:41:10Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1bfa71d30616",
+   "summaryTries": 1
+  },
+  {
+   "title": "이원진 삼성전자 사장 “TV, AI 기반 일상 동반자로 진화”",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010767",
+   "source": "아시아투데이",
+   "published": "2026-12-28T00:40:34Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8d270c56d6a0",
+   "summary": "이원진 삼성전자 영상디스플레이(VD)사업부장(사장)이 TV의 새 방향을 제시했다. 화질이나 디자인 등의 하드웨어 중심 기술 혁신은 성숙기에 접어든 만큼, 인공지능(AI)을 활용한 초개인화 서비스로 차별화에 나선다는 구상이다.",
+   "brief": "이원진 삼성전자 영상디스플레이(VD)사업부장(사장)이 TV의 새 방향을 제시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[특징주] 美 대중 반도체 수출통제 강화 우려에 삼성전자·SK하이닉스 동반 하락",
+   "link": "https://www.newspim.com/news/view/20261228000192",
+   "source": "뉴스핌",
+   "published": "2026-12-28T00:40:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6a88d2d33b43",
+   "summary": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. 미국 의회가 21일 대중 반도체·제조장비 수출통제 강화 법안을 통과시켰다.",
+   "brief": "본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 스마트폰까지 할인 혜택 확대···'2027 삼세페' 내달 1일 개막",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=163580",
+   "source": "스마트비즈",
+   "published": "2026-12-28T00:39:13Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "dd81e6c3d135",
+   "summaryTries": 1
+  },
+  {
+   "title": "[공급망 보안강화]삼성전자 해킹 사고, 협력사 보안 허점이 기업 보안망 흔들었다",
+   "link": "https://www.jeonguknews.co.kr/news/articleView.html?idxno=88992",
+   "source": "전국뉴스",
+   "published": "2026-12-28T00:35:18Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ff1081e0d10e",
+   "summary": "기업의 정보보호 수준은 더 이상 자체 보안 시스템의 규모나 투자액만으로 평가하기 어려워졌다.",
+   "brief": "기업의 정보보호 수준은 더 이상 자체 보안 시스템의 규모나 투자액만으로 평가하기 어려워졌다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "이원진 삼성전자 사장 “AI로 TV 역할 재정립”",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004240",
+   "source": "IT조선",
+   "published": "2026-12-28T00:32:50Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c45a4ed05b06",
+   "summary": "삼성전자가 ‘에이전틱 인공지능(AI)’을 앞세워 TV의 역할을 재정립한다.",
+   "brief": "삼성전자가 ‘에이전틱 인공지능(AI)’을 앞세워 TV의 역할을 재정립한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 새해부터 ‘삼세페’ 진행⋯ 스마트폰까지 혜택 넓혀",
+   "link": "https://www.viva100.com/article/20261228500201",
+   "source": "브릿지경제",
+   "published": "2026-12-28T00:31:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "876f25d4bcd2",
+   "summary": "삼성전자가 새해를 맞아 가전과 IT 제품, 스마트폰 대상 대규모 할인 행사를 진행한다. 삼성전자는 내달 1일부터 2월 15일까지 ’2027 삼성전자 세일 페스타(삼세페)’를 진행한다고 28일 밝혔다.",
+   "brief": "삼성전자가 새해를 맞아 가전과 IT 제품, 스마트폰 대상 대규모 할인 행사를 진행한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 해킹, 협력사 통해 빠져나간 ‘접속 인증서’로 뚫렸다… “위탁 감독 기준 국회서 논의”",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001256",
+   "source": "www.intn.co.kr",
+   "published": "2026-12-28T00:29:11Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "533155d7e285",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 ‘2027 세일 페스타’ 진행·‘EHS 올인원’ 국내 출시",
+   "link": "https://www.wsobi.com/news/articleView.html?idxno=400892",
+   "source": "여성소비자신문",
+   "published": "2026-12-28T00:27:18Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "881f610881cc",
+   "summary": "삼성전자가 새해를 맞아 세일 페스타를 진행하는 가운데 가정용 히트펌프 시스템 ‘EHS 올인원’을 국내 출시한다.",
+   "brief": "삼성전자가 새해를 맞아 세일 페스타를 진행하는 가운데 가정용 히트펌프 시스템 ‘EHS 올인원’을 국내 출시한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "이원진 삼성전자 사장 \"차세대 TV 핵심, 에이전틱 AI와 초개인화\"",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308994",
+   "source": "파이낸셜포스트",
+   "published": "2026-12-28T00:25:53Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "18799819375c",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 내년 1월 ‘삼세페’ 개최…스마트폰·소상공인으로 대상 확대",
+   "link": "https://thetracker.co.kr/View.aspx?No=4375986",
+   "source": "더트래커",
+   "published": "2026-12-28T00:24:38Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7d3809934fe6",
+   "summary": "삼성전자가 연초 정기 할인 행사인 ‘삼성전자 세일 페스타(삼세페)’에 스마트폰을 추가하고 소상공인 등 기업 간 거래(B2B) 고객으로 대상을 확대한다. 28일 삼성전자는 내년 1월 1일부터 2월 15일까지 전국 오프라인 매장과 삼성닷컴 등 온라인 채널에서 ‘2027 삼세페’를 진행한다고 밝혔다.",
+   "brief": "삼성전자가 연초 정기 할인 행사인 ‘삼성전자 세일 페스타(삼세페)’에 스마트폰을 추가하고 소상공인 등 기업 간 거래(B2B) 고객으로 대상을 확대한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 새해 첫날부터 세일 페스타...스마트폰 포함 대상 품목 23개 확대",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=208091",
+   "source": "생생비즈플러스",
+   "published": "2026-12-28T00:24:17Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3b3710be47b3",
+   "summary": "삼성전자가 내년 1월 1일부터 2월 15일까지 전국 오프라인 매장과 온라인 채널에서 '2027 삼성전자 세일 페스타'를 진행한다고 28일 밝혔다.",
+   "brief": "삼성전자가 내년 1월 1일부터 2월 15일까지 전국 오프라인 매장과 온라인 채널에서 '2027 삼성전자 세일 페스타'를 진행한다고 28일 밝혔다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 신년맞이 '세일 페스타'…최대 700만원 상당 혜택",
+   "link": "https://view.asiae.co.kr/article/2026122809173783677",
+   "source": "아시아경제",
+   "published": "2026-12-28T00:17:37Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7be9796809f3",
+   "summary": "삼성전자가 새해를 맞아 가전과 정보기술(IT), 스마트폰 등을 대상으로 대규모 할인 행사에 나선다.",
+   "brief": "삼성전자가 새해를 맞아 가전과 정보기술(IT), 스마트폰 등을 대상으로 대규모 할인 행사에 나선다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·우리은행 등 한국기업 39곳 뭉쳤다…베트남 학생 99명에 장학금",
+   "link": "https://www.dongponews.net/news/articleView.html?idxno=62557",
+   "source": "재외동포신문",
+   "published": "2026-12-28T00:17:09Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ee6c1bf3087c",
+   "summary": "삼성전자와 우리은행 등 베트남에 진출한 한국 기업 39개사가 현지 학생 99명에게 장학금 9억9000만 동을 전달했다. 어려운 환경에서도 학업에 힘쓰는 베트남 학생들을 지원하고, 현지 지역사회와의 상생을 이어가기 위한 사회공헌 활동이다.",
+   "brief": "삼성전자와 우리은행 등 베트남에 진출한 한국 기업 39개사가 현지 학생 99명에게 장학금 9억9000만 동을 전달했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "iM증권 “삼성전자 2028년 이익 전망, 목표주가 하향….저평가는 여전”",
+   "link": "https://m.ekn.kr/view.php?key=20261228025158564",
+   "source": "에너지경제신문",
+   "published": "2026-12-28T00:16:25Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2d3a8f39c2e9",
+   "summary": "iM증권은 28일 삼성전자에 대해 2028년 이익 전망과 목표주가를 낮췄다. 다만 현 주가는 악재를 이미 상당 부분 반영했다고 분석했다.",
+   "brief": "iM증권은 28일 삼성전자에 대해 2028년 이익 전망과 목표주가를 낮췄다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 VD 사업부장 \"TV의 새로운 지평은 초개인화\"",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451420",
+   "source": "연합인포맥스",
+   "published": "2026-12-28T00:15:57Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "014b9738296a",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 VD사업부장 사장 \"AI 시대 TV, 초개인화로 역할 재정의해야\"",
+   "link": "https://www.imsn.kr/news/articleView.html?idxno=18536",
+   "source": "매일산업뉴스",
+   "published": "2026-12-28T00:15:32Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "15ab48900989",
+   "summary": "삼성전자 VD사업부 이원준 사장이 28일 삼성전자 뉴스룸에 기고문을 통해 인공지능(AI) 시대 TV의 미래 방향을 제시했다. 그는 TV가 더 이상 세상을 집으로 가져오는 창에 그치지 않고, 집 안의 일상을 깊이 이해하는 존재로 진화해야 한다고 밝혔다.",
+   "brief": "삼성전자 VD사업부 이원준 사장이 28일 삼성전자 뉴스룸에 기고문을 통해 인공지능(AI) 시대 TV의 미래 방향을 제시했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "이원진 삼성전자 사장 \"에이전틱 AI, TV 역할 재정의할 기회\"",
+   "link": "https://www.ddaily.co.kr/page/view/2026122809115755436",
+   "source": "디지털데일리",
+   "published": "2026-12-28T00:14:41Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "eeaaeb298d8f",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 2027년 `삼세페` 진행…스마트폰·소상공인까지 혜택 확대",
+   "link": "https://www.ddaily.co.kr/page/view/2026122808380524595",
+   "source": "디지털데일리",
+   "published": "2026-12-28T00:11:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "299d21038ee1",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 새해 맞이 ’세일 페스타’…스마트폰도 포함",
+   "link": "https://www.yonhapnewstv.co.kr/news/AKR20261228091109TMC",
+   "source": "연합뉴스TV",
+   "published": "2026-12-28T00:11:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "45aaefe249b8",
+   "summary": "삼성전자가 내년 1월 1일부터 2월 15일까지 전국 오프라인 매장과 삼성닷컴 등에서 ’2027 삼성전자 세일 페스타’를 엽니다. 7회째를 맞는 이번 행사에는 스마트폰이 추가되면서 대상 품목은 가전과 IT 기기를 포함해 전체 23개로 늘었습니다.",
+   "brief": "삼성전자가 내년 1월 1일부터 2월 15일까지 전국 오프라인 매장과 삼성닷컴 등에서 ’2027 삼성전자 세일 페스타’를 엽니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "가전에 갤럭시까지 묶었다…삼성전자, 새해 다품목 구매 최대 700만원 혜택",
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307795",
+   "source": "뉴스퀘스트",
+   "published": "2026-12-28T00:09:32Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2a7380b39261",
+   "summary": "삼성전자가 새해 할인 행사 ‘삼성전자 세일 페스타’의 다품목 구매 혜택을 스마트폰까지 확대한다.",
+   "brief": "삼성전자가 새해 할인 행사 ‘삼성전자 세일 페스타’의 다품목 구매 혜택을 스마트폰까지 확대한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, AI로 TV 패러다임 바꾼다…CES 2027서 차세대 전략 공개",
+   "link": "http://www.jemin.com/news/articleView.html?idxno=855671",
+   "source": "제민일보",
+   "published": "2026-12-28T00:09:31Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "3b2408f6d0d6",
+   "summary": "삼성전자가 에이전틱 인공지능(AI)을 중심으로 TV 사업의 새로운 방향을 제시하며 글로벌 프리미엄 가전시장 공략에 나선다. 삼성전자가 주목하는 에이전틱 AI는 사용자의 명령에 반응하는 기존 인공지능에서 한 단계 발전한 기술이다.",
+   "brief": "삼성전자가 에이전틱 인공지능(AI)을 중심으로 TV 사업의 새로운 방향을 제시하며 글로벌 프리미엄 가전시장 공략에 나선다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "이원진 삼성전자 사장 \"에이전틱 AI 시대, TV 경쟁력은 초개인화\"",
+   "link": "https://www.g-enews.com/article/Economy/2026/12/20261228090436837727fa31d75c_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-28T00:08:55Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "80041bb1a851",
+   "summaryTries": 1
+  },
+  {
+   "title": "iM證 \"삼성전자, 이익 전망 하향에도 수익성 견조…목표가 29만원\"",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908197",
+   "source": "뉴스웍스",
+   "published": "2026-12-28T00:08:54Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "463133d7b8b3",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 스마트폰·소상공인 품은 '2027 삼세페' 출격…최대 700만원 혜택",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92311",
+   "source": "인더스트리뉴스",
+   "published": "2026-12-28T00:08:20Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bd4eca6550e2",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자 이원진 \"TV 역할 새롭게 정의\"···에이전틱 AI로 초개인화 시대 연다",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=163566",
+   "source": "스마트비즈",
+   "published": "2026-12-28T00:07:23Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8eaf1758ca5d",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 내년 세일 페스타 대상 스마트폰 등 23개 품목으로 확대",
+   "link": "https://www.lawissue.co.kr/view.php?ud=2026122808435532559817d053b9_12",
+   "source": "로이슈",
+   "published": "2026-12-28T00:03:15Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e59adc4b428a",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, CES 2027서 에이전틱 AI 기반 차세대 TV 비전 공개 예고",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FTS1pM1htUno0azBTZlJDZXRLcS1oa3dwZURVYzB3cGxUanNVd1NxRTdyODV5YUNtSzV5UnA2QUZySk5tQlAxNnVTTzNOdDJnU3dHckI5MDBUU3NGMXN0Mi1ET3UzTEFGLXQ0cGJjMDNCX19Zc0dMQjh3?oc=5",
+   "source": "로이슈",
+   "published": "2026-12-28T00:03:10Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "be1198c9b6d4"
+  },
+  {
+   "title": "삼성전자 해킹, 협력사 인증서 유출이 원인...위탁업체 보안관리 도마 위",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBudm5CVEZWdFVlSmJianFzX2V4ODY1cHVlSkZ3NlktZFphOE1LdExKVXNJNTU4SHpDUHRyY29sYlRlSGF1MDBNYnBicnlFVXdxbnhnYkZZcXZIaFdMMUtVODZXUkR2V3ZFeWVhM0JzNmt6VjVuYUE?oc=5",
+   "source": "파이낸셜리뷰",
+   "published": "2026-12-28T00:02:15Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5faf8fc82bbe"
+  },
+  {
+   "title": "삼성전자, 새해 맞이 '세일 페스타'…가전부터 스마트폰까지 23개 품목",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJdFhMYTBIRDFZTU94cEsxQm9JSUZ2d2kxcUtYSXkzVE5YbXBuZnoxLUhBU3RpSjNCUlB1STRoMFJZOVZYcmRLY1lpV19zX3RpeGd0bGR0RGtQc3hXY0k2NEV1Rmc?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-27T23:59:25Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "27f20f40d7db"
+  },
+  {
+   "title": "코스피 프리마켓, 반도체 대형주 하락 출발…삼성전자·SK하이닉스 약세",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1dG5SYjZWNGVqNnBzd2d5LV8xSGhZNWM0cEhZbUhvTFI1UDkyR21Rdzc2TXNIdHlfZ0xqTmJYOWc4OGhxenFJbHU3czB6dENvS2dvdkxWVHFfU3ctWHVnMDhjQWp2dw?oc=5",
+   "source": "제민일보",
+   "published": "2026-12-27T23:55:44Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "45ed9a0e9505"
+  },
+  {
+   "title": "삼성전자, ‘2027 삼성전자 세일 페스타’ 개최…\"최대 700만원 포인트 지급\"",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15dEFvWjdtMGs2aEgxSFZkU2RWTDJOUVdMc254UVloeVNKdUNCNDZVZzZmSVdOV1BuT19mZjdmS2lfTnFqZXl6Nnh2Qzk3OTlhWXVUMmdsbWJWMWxNMmw5ZTVxaVc?oc=5",
+   "source": "서울경제TV",
+   "published": "2026-12-27T23:55:26Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5c77794fb23c"
+  },
+  {
+   "title": "[리포트 브리핑]삼성전자, '타이밍보다는 밸류에이션으로 접근' 목표가 290,000원 - iM증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QS21qWlNPWmxXVlBfRGxmcUpiNXhSVjVUYjhBNU1kd05RVHJjRE4xSDBKN080ZTRDbFVZX3cteVVxREp1MEpfNGxNT3RNUXo1d1NiUXQ2NnVVZF82?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-27T23:53:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9dde7dfc2a19"
+  },
+  {
+   "title": "미국 반도체 수출 규제 강화에 코스피 하락? '삼성전자-SK하이닉스 매도 우위'",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0T1V2RE1pdWp0R2FKWHBjRXVfdTRRMk15TXhQdjlYZG5ROFRxWWY2LUJBQ3lsTm1BUFNBNDdReEFmVU5rbTJlWDRhMXVBVGN0ZjUxSkxNdUVtTUhSclNNb0pBU0JUX1V4eng3TA?oc=5",
+   "source": "베이비타임즈",
+   "published": "2026-12-27T23:53:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9403d1239f25"
+  },
+  {
+   "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5",
+   "source": "한양경제",
+   "published": "2026-12-27T23:52:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4a0bb3b95f79"
+  },
+  {
+   "title": "삼성전자, 새해 '삼세페' 개최⋯스마트폰·소상공인 혜택 확대",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tdXV0bDVycnN5UnFvdjFHRkg0bnAyUUFFaHpLd0QwajN3ODVoYndOUDFzMGp5WVBrNUl4cWxadDNuQXE0YjZzMVEyNA?oc=5",
+   "source": "아이뉴스24",
+   "published": "2026-12-27T23:47:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "59f75a22c272"
+  },
+  {
+   "title": "노태문의 삼성전자, 1월 1일 '2027 삼세페' 시작…스마트폰 포함 23개 품목",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TZV9hSFU5eENXUU5URUMyREJXbnhHN2RrbXVJd0RDUnVkSXhydVZmNXlMOVJNdk1fSERMVEZOTlhad2Q3MHNoQzVBU0MxQkZYQ1dHdnNGN3lsUjdUeG9ZNDl6MUFyUG8?oc=5",
+   "source": "팍스경제TV",
+   "published": "2026-12-27T23:44:43Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a6fbfb4fd0e1"
+  },
+  {
+   "title": "이원진 삼성전자 사장 “AI가 TV 역할 재정의⋯ ‘초개인화 경험’ 구현“",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DVThyMzd3bTY1dGFJR2Z6VjkwOXVucU13TjVPYTEwaUc4SHpmdUppMmY2UGwyMjA1TzRLWVFUclhpamZYcDRLXy1fZ0U3dnRGWWxzaVN4dTBQZw?oc=5",
+   "source": "브릿지경제",
+   "published": "2026-12-27T23:42:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a123c17e8694"
+  },
+  {
+   "title": "삼성전자, 데이터센터 지연에 D램 공급부족 완화 전망…목표가↓-iM",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW14NWk1cjNwcW5sSWxuUDhzMVJYTlE5bW9KeVJUVElTZ1pOTXZSS1lpRFp4UWVNNmJ2aU1zSlRRVlY1eE1HR1JWei1OVUZhSURvQ29yek1oejU4djVrYVg5djJJdjgtRG5GVl95Y25nT2JEamE3TUZwdlZYZXJ5aw?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-27T23:41:33Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ebaeb459b14c"
+  },
+  {
+   "title": "이원진 삼성전자 사장 “AI 에이전틱 기반 TV, 능동형 기기로 진화”",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByNmFMdDVXdnFUU1Nrd2lNUWlkWVp3OVFZYXU3VV9XSTlwR19OQXZOV3RIRHVJa2ZoNVNLTm5EY3ZoYzkyalk4WmtZMnB3R1BrZTkxSFQ5UUJUOURvTkE?oc=5",
+   "source": "뉴스투데이",
+   "published": "2026-12-27T23:41:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "701c15e8bd35"
+  },
+  {
+   "title": "‘배당 막차’ 삼성전자도 1% 하락…美 반도체 규제 여진 [마켓시그널]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2aUZwRjFWNGFqNXNhU3ZXaGpXR3U3MlYtd2Z3RVpCOUpoeTUtZVJkVFpOQkwyVFRwQmNJc0FORGRvVEl0OE53TExJLU1mQk14NlHSAVNBVV95cUxNS1NoSVY1QWhyS1c1cXEtMGxrQjZRVnJXNE5qYnNOSDR3SVdtZXF0VmdPUk44aXY4eVlmN3daaFlneUxET3d1ZDJDQzNJQ0RkZ0t6cw?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-27T23:40:43Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "237da8ef2568"
+  },
+  {
+   "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTg?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-27T23:39:54Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "86efd50c98ee"
+  },
+  {
+   "title": "삼성전자 이원진 \"에이전틱 AI, TV 재정의…개인 맞춤화 핵심\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vamtGbWY0Z0xiMzhydTg2R3BpTzJqT3JxcTVZV3ZOVTVLRWJObUJmNUhtejdkZVpIVkJpSjZQd3lFX0tIMXNvZzk2bzZKeWVKNmx0YnVUMjMxRTjSAWBBVV95cUxPcDA1a29YYmlBcWhyaHVvWHBvTVBOM21EdWlucUtmTVlrblE5ck9jV0R3Q09EQTEyelFCVmdLNURVMmFDa05sNmEtWktjTXVLb0xZWW1hQjYySmVMTGNaaVo?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-27T23:38:19Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1053883f1d3a"
+  },
+  {
+   "title": "[오늘의 증권가 콜]증권가, 반도체·원전 종목 눈높이 낮춰…삼성전자·한전기술 목표주가 하향",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxUzVjbnNfRmRYQkI2bkJRTlRjWlQxcXdTMnhWbHY1Q0gyVEhVWmZ6RGtNRkEwS2VORDZpWjliZElENWVhSmRHdHBpWkFHbGZvTTQyUmlnenlwZw?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-27T23:37:31Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1900418ebc00"
+  },
+  {
+   "title": "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvQ3drenRqWm1ob0VXWTlGU0NVMUVGR1dlYUROd1dYa21ITHVrNi1iMHdtU0Fpd1hzUHY5dTkyY3pMcTJZeGNTRFNkaUtqcWZjUGtmOG9n?oc=5",
+   "source": "지디넷코리아",
+   "published": "2026-12-27T23:36:07Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "b81049d179b9"
+  },
+  {
+   "title": "[데스크칼럼] 8K TV, 지금은 접을 때가 아니다...삼성전자가 지켜가는 미래의 불씨",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94OW1uYVJhWEdJdVRjM0pTV2I3R0E5M1JOZ1BvblpiUHhycWpHVGNPN1E5aHZ3S2I2V3gxa1UxdjhXYk83by11bGwzMHI2WEcyNXE4REtkZU1qVTY2QkNWMkRaLVRIanFmdE9BRHY2Wi0?oc=5",
+   "source": "코리아리포트",
+   "published": "2026-12-27T23:35:44Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9435558673e5"
+  },
+  {
+   "title": "삼성전자, 내년 1월 '삼세페' 개최…스마트폰 추가하고 혜택 확대",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGpuQnlCU0dyendaY1NnX0JhamZBd1B2dEU3b3RIclVLaEpPUnFsZnpSYnNGWWx2VjNhbXRHeU9pUk0zZjJjY2hBcmJYd0VBT1NtT0poMmR0U2hXMjlaSnNRV0MyTVAxU1ZTb3FqeWtLcHVCcGNYSnBkZENkTWlQT085cw?oc=5",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-27T23:33:21Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "faaa94d8393d"
+  },
+  {
+   "title": "삼성전자, 실적 추정치 하향에도 밸류에이션 매력 유효-iM證",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85V3dCckNfMmExYzhER2ZtV1VMUFpMUElYcElyZDUxR3JDb2VwUkQwZUR6dlNCdmV1ajZfMG9rc2g5cmJGSWtYOEdwWjdWZGhuc2pNcWFVQUdxQWE1cnBRbC1xVlBRQQ?oc=5",
+   "source": "PRESS9",
+   "published": "2026-12-27T23:32:34Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "45db9b15da43"
+  },
+  {
+   "title": "삼성전자 세일 페스타 1월 1일 시작…가전에서 스마트폰까지",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85UWxfdWZxcGN3bGtvMFNjUEN6eldLQVI4cXVENzlNbHdCVXhIUkVncWNaa2RVY1F5bHlmckxZTDhzek9MajlMWjZhSDJXSlZ5QllGZlJweTFHVU0tS2ZRdDdyVDdYZw?oc=5",
+   "source": "PRESS9",
+   "published": "2026-12-27T23:32:29Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5b9c44cd333f"
+  },
+  {
+   "title": "이원진 삼성전자 VD사업부장 \"TV 역할 새롭게 정의할 역사적 기회\"",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EWFZveEdMWUhFb2xJVmQ3eXlaYUFVaUlNTGQ5dHEyemZiZDN3ZWNsamg0Y0ZSMjhaOWxaV1JuamRIV29SekhkNWNiVmRPck9iaTZfWWtFTFk3bnF2?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-27T23:32:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8e895ba64209"
+  },
+  {
+   "title": "'갖고 싶은 갤럭시'…새해 벽두 '2027 삼성전자 세일 페스타'",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RS1zbDhzTGhlUmJBeHNGYVhaTFg4bFdJVVduTVg4RllteDNzQmhuTEpoZXZaX1NnVWMzekZtai1ueVFnd1JtZEZtbEJDVWNFZXBtUDhqQ3Roa29GcnBvY2NZLTgzMFVRMG5jam95RTI?oc=5",
+   "source": "연합인포맥스",
+   "published": "2026-12-27T23:31:22Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "15f02ebbb80b"
+  },
+  {
+   "title": "삼성전자, '2027 삼성전자 세일 페스타' …스마트폰 더하고 소상공인 혜택 추가",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uWUZVbnFyS0c3VHV4ODV5Ql9YdzFRRm1NOERKY3hoVUEzaE5qUHJsNUZ3LUtIOFZOakFFVmRlQWF5em5IZWw3VmswZE9zZw?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-27T23:31:11Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e45d9cc79d01"
+  },
+  {
+   "title": "이원진 삼성전자 사장, 에이전틱 AI 시대 TV의 새로운 역할 제시…초개인화·신뢰 강조",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tajZSc21zNUVjRU41T3NTLVNWbXhUanp0bjBFZGJmUktiejk1NzhLZVpJbTlMNkI4a1JLNERrUXVMYzZORGlIQ1ByOE5iQ1U1ZlhLRi05MTRHRnhGd1VaNlJ5bzJTRHZ1MmVMYW01UQ?oc=5",
+   "source": "이코노뉴스",
+   "published": "2026-12-27T23:30:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "839aab073a1e"
+  },
+  {
+   "title": "삼성전자, 2027 세일페스타 진행…갤럭시폰 첫 합류",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSFBSaTNZRmFQdTdNWDV5ZVgxRE9qbEdIVDFTbldwaW9Sejhqb19GMWJuZzA4cVpOaHQ4ZkFJbk4tLWRtYVdEdmlEdVBINU9zcW53OXhWQzZxUFcwUUlEclV0ZE9FU0FLOHUzSEtiRkxvZkZISHZPUDdzbDFrYVl6RA?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-27T23:28:46Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d34dfe112b79"
+  },
+  {
+   "title": "삼성전자, 에이전틱 AI로 TV 역할 재정의…초개인화 시대 연다",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94TlJnM0NfblVpb0l3THNDalBoeXVIdGltbVc1MEVsaVhxVXMwZm9DZVdqcXlhWU9KdWdBMzFRUlhKenFETW12VG50ZTBPVFMyaC1YbFFPM3g0d1JjaWthbzlpRFpGUQ?oc=5",
+   "source": "PRESS9",
+   "published": "2026-12-27T23:27:49Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "f25b71db4beb"
+  },
+  {
+   "title": "삼성전자 DS 임직원 개인정보 1600여건 유출…협력사 해킹 여파",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EUHRvc3Rfb0g4ZzN2SDdFYXBhRnl0VlVPOVduZGtKRjdmaUJqbG5aMjNoX2hQSlFybU1uYXZ2VFdFSEJVeFFfYU5BSDNyX1RpZ3dmYi12eE1obkt6V1RpbDl0Mjg?oc=5",
+   "source": "매일일보",
+   "published": "2026-12-27T23:27:48Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "231d0e85c5e2"
+  },
+  {
+   "title": "삼성전자, 새해 최대 700만원 혜택…‘삼세페’ 진행",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUdGg5eEpQdjZteDRVUjJzYW4yZ1RqcnRaR25NNDNpU1NfaDVsaGkzQ0tId2FpNlVrTFh5Zk4xNXljU1R0R3J4ZHcybVVfLXlyNjF3VjFHRF8xYU8wbVA0NFk0TVFEODJRdGVXeA?oc=5",
+   "source": "서울뉴스통신",
+   "published": "2026-12-27T23:27:09Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "a70700ba18be"
+  },
+  {
+   "title": "'2026' 삼성전자, 분기 영업익 107조…99%를 반도체가 벌었다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IOEdmMzlQSENsbWExSy1hc2hBRVdqQ2Z6RUo2eVNUMUZpS1ZDR09XenVNWDc3WHB1QXFuaDRfOXFOQWRXcFlmcVhBY0lZdnVPS3BURTBtaFZvUlhfZGJUQ2NYbGZ4VlF5bEE?oc=5",
+   "source": "OBC 뉴스",
+   "published": "2026-12-27T23:25:48Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "27d5dc67cb41"
+  },
+  {
+   "title": "\"최대 700만원 할인받자\"...삼성전자, 새해부터 '세일 페스타' 진행",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oa3BrdjNwUnliVVMzaVZfekhFT3J4c2N3cDRxaXdTcXB4cG9VRTZHaFlUbERMWUR4TGR5Ym1CcUxpZkJERFQ4MDZjQ1d0VzlzVmhiTGJqa1VJQ1lTNVpQVC1Hal9BV1RnclVXN1YyTUJMR2M?oc=5",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-27T23:25:30Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "83d8b63079d9"
+  },
+  {
+   "title": "이원진 삼성전자 사장 \"TV의 미래는 에이전틱 AI…사용자 일상까지 이해\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1WUstNjFPM1B4ZkxRV0NwUG8wcURqS3dnU0NfYllsYkpuclU5SDBOdnJnNHJZYXQ4ZE1DNVNXeU1EbWRTcVVZQ0xWVWxEVDg3SVZPRENOSEFqQWJ4SVl2OQ?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-27T23:22:54Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "66ac3bd83361"
+  },
+  {
+   "title": "삼성전자, ‘2027 세일 페스타’ 개막",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tLTRiNENwcFd6Y0Nzb2RfQ0tUbm1aZVJwMGFxdlEtX0lTamFiaW12Ymo5YV9aZmxCSU5seDh3NEdIWDlXdDRfbEJXeDN2SEF4WFQ1cWdXUW1DM0ptOURMRWJWMTQ5OHVHeVBVd1FjQ0pfQ29V?oc=5",
+   "source": "부산일보",
+   "published": "2026-12-27T23:22:50Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "be0e6fd2b811"
+  },
+  {
+   "title": "가전부터 최신 갤럭시까지…삼성전자, '2027 삼세페' 연다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxT1dteXVEcGE1c1ZPQ0ZOS1NDRllvY2VxNHJZYzFOV1luMkx2UGtlX3FQRDJOdzVOd3lPa2IxbEo0S0VuTUo3eW83d0xydzllWW5JTldMODdIZw?oc=5",
+   "source": "아주경제",
+   "published": "2026-12-27T23:22:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0ebdbd51cfda"
+  },
+  {
+   "title": "삼성전자, 새해 '삼세페' 진행…스마트폰까지 최대 700만원 혜택",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVeXlWVVVUZXd3MWpRNFlsUFhkM2Z2Q1NWaEFzN3JyS09IZkVhYTJwYjdKZFNiWDJ6cE1iaGFnbEhPNTZqX1ZsQXBVbEhzeUczb0F5T01DVWlFdFo3?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-27T23:19:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "30cba015cddf"
+  },
+  {
+   "title": "삼성전자까지 옥죄는 해킹 위협…전화번호 1617건 유출",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxdzFGUGE3MlhlLXVudDRXSF9teVgtaXY4WldCaXBvQkxSeVdROEphODh6VmRDdFFUZzdMYXhsbUsxbGZzT2xFRWNwOGdaQXkyQi04b2c0bEtJTmtMUWpxZ0Y2NE9fMW5rMVl6US1pNHJXQThv?oc=5",
+   "source": "파이낸셜포스트",
+   "published": "2026-12-27T23:16:01Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "21cb9b75f076"
+  },
+  {
+   "title": "삼성전자, '2027 삼성전자 세일 페스타' 진행…\"최대 700만원 혜택\"",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Zbnl5RENPdE9SeVdqbFBwdzlfc0dVWWZRejNzNmpjX29YSThRb3l3Y2FrcEc5ZEZJU0ZrTmhzdDVMT1dSbTlJZFIxblM4TmVzTlB5elZRTHlHcVQ4aXYtdG01SHhuSDRJckdN?oc=5",
+   "source": "뉴스드림",
+   "published": "2026-12-27T23:12:32Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "89a862518fe3"
+  },
+  {
+   "title": "삼성전자 '2027 세일 페스타', 최대 700만원 구매 혜택 제공",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ma21PVGx4SW9VY0l4dUcxN2JTc2xhckt6aF9RMWhzR0xFQWgwajJXci1ZdkpiZlVJYkNxSkRWcElIMEpyUFhENndGbWZVRm42N01BLW5xQ1FzTDdoUGN0TDB3ZHpjVEV6M1VPTXVB?oc=5",
+   "source": "뉴스후플러스",
+   "published": "2026-12-27T23:09:23Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9e9d422fdebf"
+  },
+  {
+   "title": "시청 넘어 일상까지…삼성전자, CES서 AI TV의 미래 제시",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CYWJ3LVpHdWZuVXFuVzNVc1dxdXBHTmZxQ3M0VEE4M1ZveG1KTVF0OWx4eDNMSXJTT3pJaTR3RVRsTE5XOFpVOVZCX3REZE9NOVZWZTZrWWNnTUFNRV9ZbENTb21pQlppdVBz0gFvQVVfeXFMTlZtOTNETTBhQlpnYXc3X0JDQTRPaEUyT2dRM01vMjR5azNCdV8xUGFfOGtrT2JSYlZ6VnZTZ1pKTDZqODI4QXUwRWZzRDhMdDdtTGVJWVNZdV96M0xtbjJBQW94cmdSUDJHWmhfUlNJ?oc=5",
+   "source": "한스경제",
+   "published": "2026-12-27T23:08:59Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "352f01028857"
+  },
+  {
+   "title": "[삼성 DS노조 해부] ⑩ 단독 독주 ’권력 사유화’…초기업노조 1년이 남긴 뼈아픈 자화상 By FinancialPost",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PUXJwUFNuVHZab0pIazEtOXpSSTl3aHRKakdLUFFzbnpQZEt5c0cwMXNvS0F5dkNWVjJFWmFTV1QxbGphV0dvc3ZlalJQd1hBRTRBdV9jdHhPWGJUMUpPNkxxMENpZ0J3eGd5bGlldDk?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-27T22:52:00Z",
+   "keywords": [
+    "삼성전자 노동조합"
+   ],
+   "id": "ada260b82e86"
+  },
+  {
+   "title": "NH證 \"삼성전자, CES 2027서 첫 휴머노이드 공개…내년 하반기 시생산 주목\"",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMlh5c04tVklPNlVISS14WnY0LUlkUWRBOUVzT1hkZF9tTmlXTnF1Q2lDNEw0VDZJekFFdVpWcUdlOVpfZzlPLV91VFFvQ3FFMFpIT3Y1WXZzTnkyeHF4SEs1ZzJKS0NjR0NwQXE3aw?oc=5",
+   "source": "팝콘뉴스",
+   "published": "2026-12-27T22:48:17Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0baffa2db527"
+  },
+  {
+   "title": "[국장방향예측] 코스피 0.11%↑ 삼성전자 0.42%↑",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ySG9XVUVxaFdlUnpKdk5lZkNTOTRGTC1ZM1pKb1NmUWQ0VVF2QXNnX1F5cTVfaW5mQkwxWnVneUxpeUQ2SU9oQ2FYSnhPSnc1R2IzX1JyWnhuVG5EajNvdHBHN2J1TlU2WV9tcWpEcXlYdw?oc=5",
+   "source": "디지털애셋",
+   "published": "2026-12-27T22:05:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "6f75e219674e"
+  },
+  {
+   "title": "김준형 “엔비디아 독주 흔들려… 삼성전자 조정 시 저가 매수 기회”",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IeVFNcXljM2RwRW41WXZ3YmZ1N0hid0kyZVpxLVh3dHFqdUFYRm82TFFSRjBLeFhqWFpqaFRYS1p4TWxPTGZUZ0pfSFNDMXBtZEQ3NWZHN1hzUktweVl5TERKVXUtVlBvSXc?oc=5",
+   "source": "천지일보",
+   "published": "2026-12-27T22:01:17Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "910297e5a529"
+  },
+  {
+   "title": "삼성전자 반도체 협력사 해킹에 임직원 개인정보 1,625건 유출…토스도 4,507명 피해",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hY1p0RUs2T3NabVpSc1ZkYWxvOE9KZG9Xc09TemZjdVpfLUxSc2NaMS1SU1ZqeEEtX25taS0zVUQzV0dqalZ3d2FJNjl5dHdkcE9wSWFfTlNZNHNnclkzb25kUTJMVzNMTTBsZ3dSZw?oc=5",
+   "source": "톱뉴스",
+   "published": "2026-12-27T21:55:09Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "ae8079beb3c8"
+  },
+  {
+   "title": "[2026년 올해의 인물] 삼성전자 노조, 초과이익성과급 논쟁 불붙였다",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ibWdIOW45TjVCb0tTSTVCbEN5QVZSY21KOXBsU2hzckhGVHhGRi1NakhTQ2lHNUV1SDU5dkdpQzZROG5SdWRKcXRkR1BxT1lJY2Nucy1RdzRBSXU1cVc2N2xZLVlsVVNmbTVKY3VIUmQ?oc=5",
+   "source": "매일노동뉴스",
+   "published": "2026-12-27T21:30:03Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "77d1e93d4366"
+  },
+  {
+   "title": "삼성전자 내년 임단협 시동…노조 자율적 교섭창구 단일화 오늘 마감",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtWG54ekh6YmtqcENqOEZXSWFlRG1WMmpQU0d5MGVfNGozLUhheU44VTVfVUFMbTdYWExQQVdFRHhWbWZjZjBkUVM5Z3FSSzlZdUloZTNqUFpuZUxvNFNwalVubkY?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-27T21:15:00Z",
+   "keywords": [
+    "삼성전자 노동조합"
+   ],
+   "id": "4887b40b7c3b"
+  },
+  {
+   "title": "외국인 코스피 비중 8개월來 최저…삼성전자는 17년 만에 최저 [이런국장 저런주식]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05cGt0Z21ua3RPOGd4ZTR4aFA5dmVSVG1qYlBFelhkNHY1YjdXSl80Slg5ekhZcGJJS3hNeGY0cW5NSWRVcFYwY1VfelJ0d1E3ZFHSAVNBVV95cUxQbV9iSTlwRVAyUHpmU2NDdFprQXg5aWhzNVRmS1ZQVGtNQm84cWR3N1ZtVDF5a0xSdmpDMDU2SmhtejF5WEZBbXNQWWhyQ0c3UDJlNA?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-27T21:01:10Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9d434cee2386"
+  },
+  {
    "title": "삼성전자 제친 연세대·고려대·가톨릭대…의료정보기기 특허출원 6.9배로",
    "link": "https://www.sanhaknews.kr/news/articleView.html?idxno=22177",
    "source": "산학뉴스",
