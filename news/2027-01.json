@@ -2,26 +2,417 @@
  "month": "2027-01",
  "items": [
   {
+   "title": "`사상 초유` CES까지 번지는 노사 갈등… 삼성 DX노조 원정행에 `글로벌 리스크` 우려",
+   "link": "https://m.ddaily.co.kr/page/view/2026123114112640300",
+   "source": "디지털데일리",
+   "published": "2027-01-01T08:00:00Z",
+   "keywords": [
+    "삼성전자 노동조합"
+   ],
+   "id": "3e106fd62838",
+   "summaryTries": 1
+  },
+  {
+   "title": "노태문 삼성전자 사장, KEA 회장 취임…AI 융합 신산업 육성",
+   "link": "https://m.ddaily.co.kr/page/view/2027010115294023412",
+   "source": "디지털데일리",
+   "published": "2027-01-01T07:51:28Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d264a9608344",
+   "summary": "삼성전자 대표이사 노태문 DX부문 사장이 22일(현지시간) 영국에서 열린 갤럭시 언팩에서 발표하고 있다.",
+   "brief": "삼성전자 대표이사 노태문 DX부문 사장이 22일(현지시간) 영국에서 열린 갤럭시 언팩에서 발표하고 있다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "노태문 삼성전자 사장, KEA 회장 취임…전자산업 AI 전환 이끈다",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20270101010000023",
+   "source": "아시아투데이",
+   "published": "2027-01-01T07:16:29Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c7263461fd8f",
+   "summary": "/삼성전자 노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 인공지능(AI) 융합 신산업 육성과 제조 현장의 AI 전환을 중심으로 국내 전자·정보기술(IT) 산업의 글로벌 경쟁력 강화에 나설 예정이다.",
+   "brief": "/삼성전자 노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "노태문 삼성전자 사장, KEA 신임 회장 취임",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2037528",
+   "source": "매일일보",
+   "published": "2027-01-01T06:06:30Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d828bacc7e9b",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 기업대상 16개월 연속 1위…현대자동차와 1,149표 차 [연말 결선]",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640507",
+   "source": "CBC뉴스",
+   "published": "2027-01-01T05:41:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bd8bf341efed",
+   "summary": "삼성전자가 12월 네티즌 어워즈 기업부문 기업대상에서 1,554표(59.4%)를 얻어 1위에 올랐다. 표수는 11월 1,545표와 9표 차이에 그쳤지만, 2위 이하 후보들의 표가 줄면서 득표율은 50.8%에서 59.4%로 8.6%포인트 올랐다.",
+   "brief": "삼성전자가 12월 네티즌 어워즈 기업부문 기업대상에서 1,554표(59.4%)를 얻어 1위에 올랐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 美 테일러 2나노 양산 채비…승부처는 수율",
+   "link": "https://www.solnews.co.kr/news/articleView.html?idxno=85468",
+   "source": "솔루션뉴스",
+   "published": "2027-01-01T05:31:44Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e53df348f983",
+   "summary": "공정 안정화와 수율 개선에 필요한 엔지니어를 모집 중이다.",
+   "brief": "공정 안정화와 수율 개선에 필요한 엔지니어를 모집 중이다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자·SK하이닉스, 2027년 이익 1,066조원 전망",
+   "link": "https://news.jkn.co.kr/post/1219410",
+   "source": "재경일보",
+   "published": "2027-01-01T05:31:16Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "7e42bd3d239b",
+   "summaryTries": 1
+  },
+  {
+   "title": "노태문 삼성전자 대표, KEA 회장 취임…AI 결합 신시장 창출",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=763137",
+   "source": "ER 이코노믹리뷰",
+   "published": "2027-01-01T04:36:17Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2b7bc9af32a0",
+   "summary": "노태문 삼성전자 대표가 국내 전자·정보통신업계를 대표하는 단체를 이끈다.",
+   "brief": "노태문 삼성전자 대표가 국내 전자·정보통신업계를 대표하는 단체를 이끈다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "노태문 삼성전자 사장, KEA 회장 취임…AI 대전환 속도",
+   "link": "https://www.fnnews.com/news/202701011256022879",
+   "source": "파이낸셜뉴스",
+   "published": "2027-01-01T04:01:16Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "9725113a3328",
+   "summary": "[파이낸셜뉴스] 노태문 삼성전자 대표(사장)가 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 노 회장은 AI 가전, 로봇, 반도체 등 미래 신산업을 육성하고 국내 전자·제조기업의 인공지능(AI) 전환을 가속화해 글로벌 경쟁력을 강화한다는 방침이다.",
+   "brief": "[파이낸셜뉴스] 노태문 삼성전자 대표(사장)가 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "인도 세무당국, 삼성전자 임원 소환…OLED 부품 관세 15% 쟁점",
+   "link": "https://www.senmoney.co.kr/news/100755",
+   "source": "센머니",
+   "published": "2027-01-01T03:06:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4eb56dd4b09d",
+   "summary": "10101배1분 뉴스1분 6초전체 기사4분 37초취재 기록17초기사 너머1분 47초1분 뉴스를 글로 보기인도 세무당국이 삼성전자 고위 임원을 소환했습니다. 프리미엄 OLED TV 부품 수입 관세 적용이 문제입니다.",
+   "brief": "10101배1분 뉴스1분 6초전체 기사4분 37초취재 기록17초기사 너머1분 47초1분 뉴스를 글로 보기인도 세무당국이 삼성전자 고위 임원을 소환했습니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "노태문 삼성전자 사장, KEA 회장 취임…“AI로 신시장 창출”",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900475",
+   "source": "한스경제",
+   "published": "2027-01-01T03:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c739445a3e43",
+   "summaryTries": 1
+  },
+  {
+   "title": "노태문 삼성전자 사장, KEA 신임 회장 취임…“가전·모바일·반도체에 AI 결합”",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=574628",
+   "source": "중앙이코노미뉴스",
+   "published": "2027-01-01T02:59:35Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8ae44bcfe659",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자, 새해 첫날 '삼세페' 돌입…트레이더스 20개점에 삼성스토어 모바일 동시 오픈",
+   "link": "https://www.pennmike.com/news/articleView.html?idxno=135798",
+   "source": "펜앤마이크",
+   "published": "2027-01-01T02:53:41Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "61d256ae4bf0",
+   "summaryTries": 1
+  },
+  {
+   "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임",
+   "link": "https://zdnet.co.kr/view/?no=20270101110407",
+   "source": "지디넷코리아",
+   "published": "2027-01-01T02:44:40Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2f85b9f1ff4d",
+   "summary": "노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장직에 올랐다.",
+   "brief": "노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장직에 올랐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "“삼성전자도 SK하이닉스도 아니었다”…‘킹산직’ 만족도 1위는 기아",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=333996",
+   "source": "더퍼블릭",
+   "published": "2027-01-01T02:39:21Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c28797e928bd",
+   "summary": "[더퍼블릭=김미희 기자]삼성전자도 SK하이닉스도 아니었다. 높은 연봉과 고용 안정성으로 취업준비생들 사이에서 이른바 ‘최고’로 불리는 대기업 생산직 가운데 직원 만족도가 가장 높은 기업은 기아로 나타났다.",
+   "brief": "[더퍼블릭=김미희 기자]삼성전자도 SK하이닉스도 아니었다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "노태문 삼성전자 사장, KEA 신임 회장 취임 “AI 결합해 전자·제조 새 시장 창출”",
+   "link": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202701011049187680573",
+   "source": "대한경제",
+   "published": "2027-01-01T02:09:07Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "87048d0eabef",
+   "summary": "전임 한종희 부회장 이어 지휘봉…창립 50주년 넘긴 KEA, 올해 AI 전환·생태계 협력 집중AI 가전·로봇·반도체 육성 및 중견·중소기업 실증·사업화 지원 확대[대한경제=심화영 기자] 노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다.",
+   "brief": "",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 노태문 사장, 한국전자정보통신산업진흥회장 취임",
+   "link": "https://m.busan.com/view/busan/view.php?code=2027010111021376856",
+   "source": "부산일보",
+   "published": "2027-01-01T02:02:53Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "95b86b4709c5",
+   "summaryTries": 1
+  },
+  {
+   "title": "노태문 삼성전자 사장, KEA 회장 취임…\"기업 간 협력 구심점 될 것\"",
+   "link": "https://www.ajunews.com/view/20270101104939085",
+   "source": "아주경제",
+   "published": "2027-01-01T01:52:15Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2d965d96da71",
+   "summary": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장으로 취임했다.",
+   "brief": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장으로 취임했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "노태문 삼성전자 사장, KEA 회장 취임...‘AI 융합 신산업’ 육성 나선다",
+   "link": "https://www.cwn.kr/news/articleView.html?idxno=65494",
+   "source": "CWN",
+   "published": "2027-01-01T01:46:12Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "0b956cc4d2f8",
+   "summaryTries": 1
+  },
+  {
+   "title": "노태문 삼성전자 사장, 전자산업진흥회 회장 취임",
+   "link": "https://www.inews24.com/view/9994349",
+   "source": "아이뉴스24",
+   "published": "2027-01-01T01:44:55Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "4ff6971964f2",
+   "summary": "AX) 정책과 연계해 중소·중견기업의 AI 전환을 지원할 계획이다. [아이뉴스24 박지은 기자] 노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장으로 취임했다.",
+   "brief": "AX) 정책과 연계해 중소·중견기업의 AI 전환을 지원할 계획이다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=159289",
+   "source": "직썰",
+   "published": "2027-01-01T01:44:48Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "d0136f37ac7e",
+   "summary": "노태문 삼성전자 대표이사 사장이 국내 전자·정보통신산업의 인공지능(AI) 전환과 기업 간 협력 확대를 이끈다. 노 회장은 AI 기술의 확산이 국내 전자산업에 새로운 성장 기회를 제공한다고 진단했다.",
+   "brief": "노태문 삼성전자 대표이사 사장이 국내 전자·정보통신산업의 인공지능(AI) 전환과 기업 간 협력 확대를 이끈다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임",
+   "link": "https://biz.chosun.com/topics/law_firm/2027/01/01/33E7B4HQB5GVNIVV4IR3BOWQS4/",
+   "source": "Chosunbiz",
+   "published": "2027-01-01T01:38:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "c8a5c49672a6",
+   "summary": "노태문 삼성전자(005930) 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 노 회장은 \"인공지능(AI) 경쟁이 디지털 공간을 넘어 제품과 일상생활, 산업 현장으로 빠르게 확장되고 있다\"며 \"가전·모바일·반도체 등 우리가 강점을 가진 산업에 AI를 결합해 새로운 시장과 부가가치를 창출하겠다\"고 밝혔다.",
+   "brief": "노태문 삼성전자(005930) 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "노태문 삼성전자 사장, KEA 회장 취임…“AI 융합으로 새로운 시장 창출”",
+   "link": "https://biz.heraldcorp.com/article/10985920",
+   "source": "헤럴드경제",
+   "published": "2027-01-01T01:27:11Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5a817234189b",
+   "summaryTries": 1
+  },
+  {
+   "title": "삼성전자·SK하이닉스, 중국 팹 장비 반입 ’건별 허가 체제’ 가나 By FinancialPost",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtTDdYVmxQRVNsMzR6eHRfSWxuNGJWdXlxd3J5QXViTzFUOEJMYXdITi1SbjB4dmxpU25fSXcwWUgtRF9yaFp6VVBfd0V2R0hrV1hGcVo5cVN5YUFCYWM3OWl5NEpadGlRamJNYlgxeGw?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2027-01-01T01:18:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "067df2b4da2f",
+   "summaryTries": 1
+  },
+  {
+   "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
+   "link": "https://www.yna.co.kr/view/AKR20270101030600003",
+   "source": "연합뉴스",
+   "published": "2027-01-01T01:10:52Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "e6a31ae657f6",
+   "summary": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다.",
+   "brief": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도",
+   "link": "https://www.etnews.com/20270101000046",
+   "source": "전자신문",
+   "published": "2027-01-01T01:02:36Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "5edd452ca4d8",
+   "summary": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 인공지능(AI) 가전과 로봇 등 신산업 육성부터 제조 현장의 AI 전환(AX)까지 국내 전자·IT 산업 전반의 경쟁력 강화에 나선다.",
+   "brief": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
+   "link": "https://www.hankyung.com/article/202612313642i",
+   "source": "한국경제",
+   "published": "2027-01-01T01:00:02Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "79e9fc2db88f",
+   "summaryTries": 1
+  },
+  {
+   "title": "노태문 삼성전자 사장, KEA 신임 회장 취임…\"전자·IT 글로벌 AI 주역 도약\"",
+   "link": "https://www.hankookilbo.com/news/article/A2027010109470000060",
+   "source": "한국일보",
+   "published": "2027-01-01T00:51:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "8066bed35799",
+   "summary": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 노 회장은 인공지능(AI) 대전환 시대를 맞아 국내 전자·IT산업의 미래 성장동력 확보와 글로벌 경쟁력 강화를 이끌게 된다.",
+   "brief": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 올해 이익 600조시대 연다⋯스마트폰·가전은 적자폭 확대",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603312",
+   "source": "엠투데이",
+   "published": "2027-01-01T00:41:54Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "bd727b5deb4a",
+   "summaryTries": 1
+  },
+  {
    "title": "CES 개막·美 고용보고서·삼성전자 실적 주목 [다음주 주요변수 미리보기]",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5udXdEM2tJZEZZSDJWaGpVYUJGV0xLc05hYkhQUUZwbkNUalhFRHpfeXVKT2g2TVRoeHJneks5MDluVUZ6NzhxUV9pdkxtT21lb1lTRGFTVXdGUQ?oc=5",
+   "link": "https://www.hankyung.com/article/202612313947i",
    "source": "한국경제",
    "published": "2027-01-01T00:00:02Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "9a631cc07edd",
+   "summaryTries": 2
+  },
+  {
+   "title": "삼성전자 DX 직원들, 새해 첫 주말부터 노조 집회···강경투쟁 돌입",
+   "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426144",
+   "source": "시사저널e",
+   "published": "2027-01-01T00:00:00Z",
+   "keywords": [
+    "삼성전자",
+    "삼성전자 노동조합"
+   ],
+   "id": "40a13a3880a3",
+   "summary": "[시사저널e=고명훈 기자] 삼성전자가 새해 첫 주말부터 노동조합의 강경투쟁 예고에 부담을 안게 됐다. DX(세트사업)부문 직원들을 중심으로 구성된 삼성전자노동조합 동행(이하 동행노조)이 지난해말 사측과의 보상안 합의에 실패하면서 단체행동에 나선다.",
+   "brief": "[시사저널e=고명훈 기자] 삼성전자가 새해 첫 주말부터 노동조합의 강경투쟁 예고에 부담을 안게 됐다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "삼성전자, 트레이더스 20개점에 ‘삼성스토어 모바일’ 개점… 삼세페·블랙원데이 연계",
+   "link": "https://www.fnnews.com/news/202612310931584368",
+   "source": "파이낸셜뉴스",
+   "published": "2027-01-01T00:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "2fc15017c435",
+   "summary": "[파이낸셜뉴스] 삼성스토어 모바일이 2027년 1월 1일 전국 트레이더스 20개점에 동시 오픈한다. 같은 날 시작되는 제7회 ‘삼성전자 세일페스타(삼세페)’와 트레이더스 하루 특별 행사인 ‘블랙원데이(BLACK ONE DAY)’ 일정에 맞춰 신규 매장을 열고 모바일 제품 접점을 넓힌다는 취지다.",
+   "brief": "[파이낸셜뉴스] 삼성스토어 모바일이 2027년 1월 1일 전국 트레이더스 20개점에 동시 오픈한다는 기사",
+   "summaryBy": "lead"
+  },
+  {
+   "title": "[증시 PICK] 삼성전자·SK하이닉스 고점에 산 개미들 어쩌나…본전 찾으려면 각각 106%·160% 올라야",
+   "link": "https://www.daily25news.com/news/articleView.html?idxno=10751",
+   "source": "데일리25",
+   "published": "2026-12-31T23:47:10Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "40ca432808f8",
    "summaryTries": 1
   },
   {
    "title": "삼성전자는 하루 1조씩 버는데…내 지갑만 얇아진 이유 [박종관의 정책관통]",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMblVheGt6SllNbDVubTl6VEo0NVc2TnlkNEVFOXprR0JjN3phZXU1aHNYZndPZ0NHdzJwUmhGOHVVWXlYNHpRd3NMV1c0S3ptVm5jSGUxM1hLZw?oc=5",
+   "link": "https://www.hankyung.com/article/202612313468i",
    "source": "한국경제",
    "published": "2026-12-31T23:40:00Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "f4e262d02cbf",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "위드텍, 삼성전자와 맺은 2026년 AMC 설비 유지보수 계약 33억으로 확정",
@@ -63,6 +454,17 @@
    "summaryBy": "lead"
   },
   {
+   "title": "[2027 정미년 전망] 갤럭시 구독 2년차 맞은 삼성전자…장기 가입자 유지 '시험대'",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCdXl5UVZ1bFkwUXFodmJVMmZERFNrcWoyVmVMMDVIaTEyMENxRnBmY3ZiN1VKekRpajJQa0xzZU1lekkybmJwTEs2MEtnRzA?oc=5",
+   "source": "딜사이트",
+   "published": "2026-12-31T23:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "38a1b898a94d",
+   "summaryTries": 1
+  },
+  {
    "title": "한국증시 전망, 코스피 5000선 위협받나…삼성전자·SK하이닉스에 겹친 악재",
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315749",
    "source": "톱스타뉴스",
@@ -90,14 +492,17 @@
   },
   {
    "title": "“로봇산업은 이제 제조업… 자금력 갖춘 삼성전자 승산 있다”",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ielRsM3owODEteG0zTTRVMllsb09aazhUWGhhYUZwdHNuaWRabEpKUGV0RDFrZnQ0SG1wbEF4Yk01LXUyTnBWNVJYNExMLUZQdHhCYnhjWjc4cXQ5Uk96cmd4TWRjUVQ4?oc=5",
+   "link": "https://weekly.donga.com/economy/article/all/11/6521299/1",
    "source": "주간동아",
    "published": "2026-12-31T22:00:02Z",
    "keywords": [
     "삼성전자"
    ],
    "id": "d10d6e026d15",
-   "summaryTries": 1
+   "summaryTries": 1,
+   "summary": "“다들 로봇을 하이테크로 생각하는 경향이 있는데, 이제 로봇은 제조업이다.",
+   "brief": "“다들 로봇을 하이테크로 생각하는 경향이 있는데, 이제 로봇은 제조업이다는 기사",
+   "summaryBy": "lead"
   },
   {
    "title": "삼성전자·SK하이닉스 미국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
@@ -108,7 +513,7 @@
     "삼성전자"
    ],
    "id": "3d8f55eff424",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
@@ -124,6 +529,30 @@
    "summaryBy": "lead"
   },
   {
+   "title": "삼성전자·SK하이닉스 미국의 중국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQzdmSGl5OUhWWGZvTFBXR3FkTzUtanBHM0t5bmlOeWY3QTdkd04wd1ItanJnMVZZS2Zoc25iT1lzRF9JeFlDRXJHalVUUDF3dlZBd1NYcDFmUkc0Q1MxREp0Tk9ZT0diOFFlZV8ycF9JSlE?oc=5",
+   "source": "비즈니스포스트",
+   "published": "2026-12-31T21:00:00Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1d051a885de5",
+   "summaryTries": 1
+  },
+  {
+   "title": "중고폰 리퍼폰 공기계 자급제, 삼성전자 갤럭시 A32, S급, 64GB, 블랙, 1개",
+   "link": "https://toss.shopping/t/83931121?k=7416e9c4-daa3-4ae4-b71a-646b912b9d5c&referrer=affiliate",
+   "source": "toss.im",
+   "published": "2026-12-31T20:02:32Z",
+   "keywords": [
+    "삼성전자"
+   ],
+   "id": "1d032ed87286",
+   "summary": "㈜비바리퍼블리카는 통신판매중개자이며, 통신판매의 당사자가 아닙니다. 상품, 상품정보, 주문, 배송 및 환불 등 거래에 관한 의무와 책임은 판매자에게 있고, ㈜비바리퍼블리카는 책임을 지지 않습니다.",
+   "brief": "㈜비바리퍼블리카는 통신판매중개자이며, 통신판매의 당사자가 아닙니다는 기사",
+   "summaryBy": "lead"
+  },
+  {
    "title": "삼성전자·아이멕·ASML, 18nm 곡선 배선 한 번에 형성",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ybFBIckxMMld1WnZVQWY1SGVyVTVTMGpIUnVXWDByaTRGWHpIZHpkMHFxWEZKQ05VZnRrVXMtTkt6SW1OanJNVHJJR2dpS0hZODA40gFYQVVfeXFMT0hSRmZPX1NNSkdfY2VENHY1Xzh0eGJpSUxhOVk3aEs0bVhaZHZDcnVHRzEyckNWWkpISnlFd0ZWTV84dndrTlVEc0hwcjZISVItRVNueU93TA?oc=5",
    "source": "토큰포스트",
@@ -132,7 +561,7 @@
     "삼성전자"
    ],
    "id": "7de168f206ea",
-   "summaryTries": 1
+   "summaryTries": 2
   },
   {
    "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
@@ -146,6 +575,16 @@
    "summary": "삼성전자의 올해 영업이익이 지난해보다 약 9배 증가할 전망이다. AI(인공지능) 인프라 투자 확대로 HBM(고대역폭메모리) 판매가 늘어난 데다 범용 D램 가격까지 급등하면서다.",
    "brief": "삼성전자의 올해 영업이익이 지난해보다 약 9배 증가할 전망이다는 기사",
    "summaryBy": "lead"
+  },
+  {
+   "title": "삼성 준감위·박학규 사장 첫 간담회…“노조와 실질적 대화할 것”",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmtvd0tQXy1ZdGo2ZXJOYm9TQjljYXFDMk9KRjk5TXpjTmZLRjVQamFsUnZaWXF3NHJGdGtQNzN6ZFZsUzNZMy1sT3N0VXRXQ2hzM2xTeV96MmtGOXh3YkpFbkpMU25IZkwwSzU2bzZmVDZOX01ZbXd6Um92bmtXTUhTM2dybnJkN3ZuQ0U2TmVRcUk5WjczeDV2T0gyeWxTUDNvMkpfdmRvNDhOOGg2VExXbE8?oc=5",
+   "source": "뉴스통",
+   "published": "2026-12-31T17:26:15Z",
+   "keywords": [
+    "삼성전자 노동조합"
+   ],
+   "id": "3ec73ce2f9e3"
   },
   {
    "title": "새해 첫날 서울 아침 영하 14도 강추위… 10대 증권사 8곳, 2027년 유망주로 ‘삼성전자’ 지목",
